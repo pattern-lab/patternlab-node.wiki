@@ -1,1 +1,1 @@
-Welcome to the patternlab-node wiki!
+[Upgrade Instructions](https://github.com/pattern-lab/patternlab-node/wiki/Upgrading)
