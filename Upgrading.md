@@ -11,6 +11,15 @@ If you encounter trouble - make sure your npm devDependencies are up to date. As
 
 ###### Addendum:
 
+
+* Upgraded to [v0.14.0]() requires:
+  * Adding the following to `config.json`:
+     ```
+"styleGuideExcludes": [
+    "templates",
+    "pages"
+]
+     ```
 * Upgrading to [v0.13.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.13.0) requires:
   * Overwriting `/source/_patternlab-files/styleguide.mustache`
   * Overwriting `/source/_patternlab-files/viewall.mustache`
