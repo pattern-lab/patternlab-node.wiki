@@ -12,7 +12,7 @@ If you encounter trouble - make sure your npm devDependencies are up to date. As
 ###### Addendum:
 
 
-* Upgraded to [v0.14.0]() requires:
+* Upgraded to [v0.14.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.14.0) requires:
   * Adding the following to `config.json`:
      ```
 "styleGuideExcludes": [
