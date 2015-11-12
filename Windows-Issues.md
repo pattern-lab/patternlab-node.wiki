@@ -1,4 +1,12 @@
-If you encounter issues installing patternlab node, please check your version of node and look into whether or not you can upgrade.
+If you encounter issues installing patternlab node...
+
+such as
+
+```
+npm ERR! Failed at the contextify@0.1.14 install script 'node-gyp rebuild'.
+```
+
+Please first  check your version of node and look into whether or not you can upgrade.
 
 `node -v`
 
