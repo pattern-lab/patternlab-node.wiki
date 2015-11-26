@@ -36,7 +36,7 @@
 ## v1.0.0 (end 2015) - [Issue Filter](https://github.com/pattern-lab/patternlab-node/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0.0)
 - [ ] ADD: [Document pl node features on patternlab.io](https://github.com/pattern-lab/patternlab-node/issues/70)
 - [ ] ADD: [Consider support for pattern links inside base data object](https://github.com/pattern-lab/patternlab-node/issues/171)
-- [ ] FIX: [Hiding patterns not working](https://github.com/pattern-lab/patternlab-node/issues/165)
+- [X] FIX: [Hiding patterns not working](https://github.com/pattern-lab/patternlab-node/issues/165)
 - [ ] FINISH: [Add More Unit Tests](https://github.com/pattern-lab/patternlab-node/issues/97)
 - [ ] FIX: [Look to see if example pattern vendor js needs to be updated ](https://github.com/pattern-lab/patternlab-node/issues/85)
 
