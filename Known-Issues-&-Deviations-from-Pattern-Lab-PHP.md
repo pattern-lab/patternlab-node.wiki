@@ -1,8 +1,9 @@
 #Known Issues
-A known issue may or may not have an associated issue - it could just be a documented "quirk" of the current system
+A known issue may or may not have an associated issue - it could just be a documented "quirk," gap, or oddity of the current system.
 * 
 
 
 #Deviations from Pattern Lab PHP
-Conscious decisions that are different. Because it's okay to be different.
-* 
+Conscious decisions that are different. Because it's okay to be different. Pattern Lab Node still attempts to adhere to the [published spec](https://github.com/pattern-lab/the-spec/blob/draft/SPEC.md) wherever possible.
+* Pattern Lab Node has not implemented [the CSS Rule Saver Feature](http://patternlab.io/docs/advanced-generating-css.html)
+
