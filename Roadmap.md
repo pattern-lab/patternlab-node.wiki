@@ -51,3 +51,4 @@
 - [ ] ADD Plugin support
 - [ ] ADD: [Support HTML entities within pattern parameters](https://github.com/pattern-lab/patternlab-node/issues/145)
 - [ ] DEL: Remove https://github.com/pattern-lab/patternlab-node/blob/master/public/data/annotations.js from initial installs.
+- [ ] ADD: Add a Thanks for https://github.com/pattern-lab/patternlab-node/pull/200
