@@ -50,3 +50,4 @@
 - [ ] ADD Figure out how to hook into the [styleguidekit-assets-default](https://github.com/pattern-lab/styleguidekit-assets-default) and [starterkit-mustache-default](https://github.com/pattern-lab/starterkit-mustache-default)
 - [ ] ADD Plugin support
 - [ ] ADD: [Support HTML entities within pattern parameters](https://github.com/pattern-lab/patternlab-node/issues/145)
+- [ ] DEL: Remove https://github.com/pattern-lab/patternlab-node/blob/master/public/data/annotations.js from initial installs.
