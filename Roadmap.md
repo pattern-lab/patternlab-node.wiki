@@ -39,6 +39,7 @@
 - [X] FIX: [Hiding patterns not working](https://github.com/pattern-lab/patternlab-node/issues/165)
 - [ ] FINISH: [Add More Unit Tests](https://github.com/pattern-lab/patternlab-node/issues/97)
 - [ ] FIX: [Look to see if example pattern vendor js needs to be updated ](https://github.com/pattern-lab/patternlab-node/issues/85)
+- [ ] ADD: [Add note about running some installation commands with admin rights](https://github.com/pattern-lab/patternlab-node/pull/197)
 
 ## v1.X.0
 - [ ] ADD: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133)
