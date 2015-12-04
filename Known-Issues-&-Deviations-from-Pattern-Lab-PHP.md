@@ -1,6 +1,6 @@
 #Known Issues
 A known issue may or may not have an associated issue - it could just be a documented "quirk," gap, or oddity of the current system.
-* 
+* [Verify/Implement Fuzzy Pattern Inclusion](https://github.com/pattern-lab/patternlab-node/issues/202)
 
 
 #Deviations from Pattern Lab PHP
