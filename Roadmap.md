@@ -12,7 +12,7 @@ The following is Brian's attempt to forecast future development.
 - [ ] ADD: [Support HTML entities within pattern parameters](https://github.com/pattern-lab/patternlab-node/issues/145)
 
 ## v1.X.0 (beginning 2016)
-- [ ] DEL: Remove https://github.com/pattern-lab/patternlab-node/blob/master/public/data/annotations.js from initial installs.
+
 - [ ] ADD: [Verify/Implement support for fuzzy pattern partials](https://github.com/pattern-lab/patternlab-node/issues/202)
 - [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
 
@@ -24,6 +24,7 @@ The following is Brian's attempt to forecast future development.
 - [ ] FIX: [Look to see if example pattern vendor js needs to be updated ](https://github.com/pattern-lab/patternlab-node/issues/85)
 - [ ] FIX: [ctrl+shift+0 does not set viewport to 320px per documentation](https://github.com/pattern-lab/patternlab-node/issues/201)
 - [X] ADD: [Add note about running some installation commands with admin rights](https://github.com/pattern-lab/patternlab-node/pull/197)
+- [ ] DEL: Remove https://github.com/pattern-lab/patternlab-node/blob/master/public/data/annotations.js from initial installs.
 
 ## v0.15.0 (Mid November 2015)
 - [x] SUPPORT: Node v4.X and v5.X
