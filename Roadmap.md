@@ -21,8 +21,8 @@ The following is Brian's attempt to forecast future development.
 - [ ] ADD: [Consider support for pattern links inside base data object](https://github.com/pattern-lab/patternlab-node/issues/171)
 - [X] FIX: [Hiding patterns not working](https://github.com/pattern-lab/patternlab-node/issues/165)
 - [ ] FINISH: [Add More Unit Tests](https://github.com/pattern-lab/patternlab-node/issues/97)
-- [ ] FIX: [Look to see if example pattern vendor js needs to be updated ](https://github.com/pattern-lab/patternlab-node/issues/85)
-- [ ] FIX: [ctrl+shift+0 does not set viewport to 320px per documentation](https://github.com/pattern-lab/patternlab-node/issues/201)
+- [X] FIX: [Look to see if example pattern vendor js needs to be updated ](https://github.com/pattern-lab/patternlab-node/issues/85)
+- [X] FIX: [ctrl+shift+0 does not set viewport to 320px per documentation](https://github.com/pattern-lab/patternlab-node/issues/201)
 - [X] ADD: [Add note about running some installation commands with admin rights](https://github.com/pattern-lab/patternlab-node/pull/197)
 - [ ] DEL: Remove https://github.com/pattern-lab/patternlab-node/blob/master/public/data/annotations.js from initial installs.
 
