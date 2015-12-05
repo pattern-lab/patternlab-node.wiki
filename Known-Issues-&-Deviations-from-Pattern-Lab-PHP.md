@@ -1,6 +1,6 @@
 #Known Issues
 A known issue may or may not have an associated issue - it could just be a documented "quirk," gap, or oddity of the current system.
-* 
+* [Some keyboard shortcuts may not work, depending on browser](https://github.com/pattern-lab/patternlab-node/issues/201) 
 
 
 #Deviations from Pattern Lab PHP
