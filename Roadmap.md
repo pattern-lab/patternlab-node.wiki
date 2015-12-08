@@ -10,6 +10,7 @@ The following is Brian's attempt to forecast future development.
 - [ ] ADD PLUGIN [Theme Support](https://github.com/pattern-lab/patternlab-node/issues/136)
 - [ ] ADD Figure out how to hook into the [styleguidekit-assets-default](https://github.com/pattern-lab/styleguidekit-assets-default) and [starterkit-mustache-default](https://github.com/pattern-lab/starterkit-mustache-default)
 - [ ] ADD: [Support HTML entities within pattern parameters](https://github.com/pattern-lab/patternlab-node/issues/145)
+- [ ] ADD: Add more unit tests!
 
 ## v1.X.0 (beginning 2016)
 
