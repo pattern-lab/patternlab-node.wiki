@@ -11,6 +11,9 @@ The following is Brian's attempt to forecast future development.
 - [ ] ADD Figure out how to hook into the [styleguidekit-assets-default](https://github.com/pattern-lab/styleguidekit-assets-default) and [starterkit-mustache-default](https://github.com/pattern-lab/starterkit-mustache-default)
 - [ ] ADD: [Support HTML entities within pattern parameters](https://github.com/pattern-lab/patternlab-node/issues/145)
 - [ ] ADD: Add more unit tests!
+  - [ ] Nav Building / Front end
+  - [ ] Rendering Pattern with pattern-specific data
+  - [ ] Rendering Pattern with default data
 
 ## v1.X.0 (beginning 2016)
 
