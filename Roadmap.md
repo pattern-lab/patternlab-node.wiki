@@ -1,7 +1,7 @@
 #PATTERN LAB NODE ROADMAP
 The following is Brian's attempt to forecast future development.
 
-## v2.X.0 (further future, if at all, unless you [contribute!](https://github.com/pattern-lab/patternlab-node/blob/master/CONTRIBUTING.md))
+## v2.X.X (further future, if at all, unless you [contribute!](https://github.com/pattern-lab/patternlab-node/blob/master/CONTRIBUTING.md))
 - [ ] **IN PROGRESS**: [Pattern Engines](https://github.com/pattern-lab/patternlab-node/tree/pattern-engines)
 - [ ] ADD: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133)
    - [ ] ADD: [meta patterns missing?](https://github.com/pattern-lab/patternlab-node/issues/169)
@@ -15,7 +15,7 @@ The following is Brian's attempt to forecast future development.
   - [ ] Rendering Pattern with pattern-specific data
   - [ ] Rendering Pattern with default data
 
-## v1.X.0 (beginning 2016)
+## v1.X.X (beginning 2016)
 
 - [ ] ADD: [Verify/Implement support for fuzzy pattern partials](https://github.com/pattern-lab/patternlab-node/issues/202)
 - [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
