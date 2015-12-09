@@ -22,9 +22,9 @@ The following is Brian's attempt to forecast future development.
 
 ## v1.0.0 (end 2015) - [Issue Filter](https://github.com/pattern-lab/patternlab-node/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0.0)
 - [X] ADD: [Document pl node features on patternlab.io](https://github.com/pattern-lab/patternlab-node/issues/70)
-- [ ] ADD: [Consider support for pattern links inside base data object](https://github.com/pattern-lab/patternlab-node/issues/171)
+- [X] ADD: [Consider support for pattern links inside base data object](https://github.com/pattern-lab/patternlab-node/issues/171)
 - [X] FIX: [Hiding patterns not working](https://github.com/pattern-lab/patternlab-node/issues/165)
-- [ ] FINISH: [Add More Unit Tests](https://github.com/pattern-lab/patternlab-node/issues/97)
+- [X] FINISH: [Add More Unit Tests](https://github.com/pattern-lab/patternlab-node/issues/97)
 - [X] FIX: [Look to see if example pattern vendor js needs to be updated ](https://github.com/pattern-lab/patternlab-node/issues/85)
 - [X] FIX: [ctrl+shift+0 does not set viewport to 320px per documentation](https://github.com/pattern-lab/patternlab-node/issues/201)
 - [X] ADD: [Add note about running some installation commands with admin rights](https://github.com/pattern-lab/patternlab-node/pull/197)
