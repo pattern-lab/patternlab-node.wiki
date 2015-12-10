@@ -1,7 +1,7 @@
 #PATTERN LAB NODE ROADMAP
-The following is Brian's attempt to forecast future development.
+The following is Brian's attempt to forecast future development. This is my internal work direction, so please provide feedback if something needs to be differently prioritized, or [contribute!](https://github.com/pattern-lab/patternlab-node/blob/master/CONTRIBUTING.md)
 
-## v2.X.X (further future, if at all, unless you [contribute!](https://github.com/pattern-lab/patternlab-node/blob/master/CONTRIBUTING.md))
+## v2.X.X (further future)
 - [ ] **IN PROGRESS**: [Pattern Engines](https://github.com/pattern-lab/patternlab-node/tree/pattern-engines)
 - [ ] ADD: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133)
    - [ ] ADD: [meta patterns missing?](https://github.com/pattern-lab/patternlab-node/issues/169)
