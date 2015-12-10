@@ -19,6 +19,7 @@ The following is Brian's attempt to forecast future development.
 
 - [ ] ADD: [Verify/Implement support for fuzzy pattern partials](https://github.com/pattern-lab/patternlab-node/issues/202)
 - [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
+- [ ] ADD: [Native controls](https://github.com/pattern-lab/patternlab-node/issues/10)
 
 ## v1.0.0 (end 2015) - [Issue Filter](https://github.com/pattern-lab/patternlab-node/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0.0)
 - [X] ADD: [Document pl node features on patternlab.io](https://github.com/pattern-lab/patternlab-node/issues/70)
