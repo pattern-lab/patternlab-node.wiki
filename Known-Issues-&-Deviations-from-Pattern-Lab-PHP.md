@@ -9,3 +9,4 @@ Conscious decisions that are different. Because it's okay to be different. Patte
 * Pattern Lab Node has not implemented [the QR Code Generator](http://patternlab.io/docs/pattern-mobile-view.html). Use BrowserSync!
 * [Verify/Implement Fuzzy Pattern Inclusion](https://github.com/pattern-lab/patternlab-node/issues/202)
 * Pattern States are applied through `config.json` and not specified by changing file names.
+* Pattern Parameter values that are a string are expected to be wrapped in quotes under most circumstances.
