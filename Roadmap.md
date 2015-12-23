@@ -14,6 +14,7 @@ The following is Brian's attempt to forecast future development. This is my inte
   - [ ] Nav Building / Front end
   - [ ] Rendering Pattern with pattern-specific data
   - [ ] Rendering Pattern with default data
+  - [ ] more coverage of getpatternbykey()
 
 ## v1.X.X (beginning 2016)
 
