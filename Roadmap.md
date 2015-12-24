@@ -15,6 +15,7 @@ The following is Brian's attempt to forecast future development. This is my inte
   - [ ] Rendering Pattern with pattern-specific data
   - [ ] Rendering Pattern with default data
   - [ ] more coverage of getpatternbykey()
+- [ ] ADD: Official demo version off of github pages branch?
 
 ## v1.X.X (beginning 2016)
 
