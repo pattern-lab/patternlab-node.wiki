@@ -16,13 +16,14 @@ The following is Brian's attempt to forecast future development. This is my inte
   - [ ] Rendering Pattern with default data
   - [ ] more coverage of getpatternbykey()
 - [ ] ADD: Official demo version off of github pages branch?
+- [ ] ADD: [Native controls](https://github.com/pattern-lab/patternlab-node/issues/10)
 
 ## v1.X.X (beginning 2016)
 
 - [ ] ADD: [Implement support for fuzzy pattern partials](https://github.com/pattern-lab/patternlab-node/issues/202)
 - [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
-- [ ] ADD: [Native controls](https://github.com/pattern-lab/patternlab-node/issues/10)
 - [ ] ADD: [Configurable paths galore](https://github.com/pattern-lab/patternlab-node/pull/216)
+- [ ] ADD: [Patterns incorrectly inheriting styleModifier when it has not been set](https://github.com/pattern-lab/patternlab-node/issues/190)
 
 ## v1.0.0 (end 2015) - [Issue Filter](https://github.com/pattern-lab/patternlab-node/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0.0)
 - [X] ADD: [Document pl node features on patternlab.io](https://github.com/pattern-lab/patternlab-node/issues/70)
