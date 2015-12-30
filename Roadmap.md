@@ -20,7 +20,7 @@ The following is Brian's attempt to forecast future development. This is my inte
 
 ## v1.X.X (beginning 2016)
 
-- [ ] **IN PROGRESS** ADD: [Implement support for fuzzy pattern partials](https://github.com/pattern-lab/patternlab-node/issues/202)
+- [x] ADD: [Implement support for fuzzy pattern partials](https://github.com/pattern-lab/patternlab-node/issues/202)
 - [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
 - [ ] **IN REVIEW** ADD: [Configurable paths galore](https://github.com/pattern-lab/patternlab-node/pull/216)
 - [x] FIX: [Patterns incorrectly inheriting styleModifier when it has not been set](https://github.com/pattern-lab/patternlab-node/issues/190)
