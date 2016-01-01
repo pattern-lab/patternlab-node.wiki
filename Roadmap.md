@@ -21,9 +21,10 @@ The following is Brian's attempt to forecast future development. This is my inte
 ## v1.X.X (beginning 2016)
 
 - [x] ADD: [Implement support for fuzzy pattern partials](https://github.com/pattern-lab/patternlab-node/issues/202)
-- [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
-- [ ] **IN REVIEW** ADD: [Configurable paths galore](https://github.com/pattern-lab/patternlab-node/pull/216)
 - [x] FIX: [Patterns incorrectly inheriting styleModifier when it has not been set](https://github.com/pattern-lab/patternlab-node/issues/190)
+- [ ] **IN PROGRESS** ADD: [Support Flexible Pattern Lab Filesystem](https://github.com/pattern-lab/patternlab-node/issues/220)
+- [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
+- [ ] ADD: [Support for Pattern Type View All Pages](https://github.com/pattern-lab/patternlab-node/issues/217)
 
 ## v1.0.0 (end 2015) - [Issue Filter](https://github.com/pattern-lab/patternlab-node/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0.0)
 - [X] ADD: [Document pl node features on patternlab.io](https://github.com/pattern-lab/patternlab-node/issues/70)
