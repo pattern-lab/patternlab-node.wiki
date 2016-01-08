@@ -18,7 +18,12 @@ The following is Brian's attempt to forecast future development. This is my inte
 - [ ] ADD: Official demo version off of github pages branch?
 - [ ] ADD: [Native controls](https://github.com/pattern-lab/patternlab-node/issues/10)
 
-## v1.X.X (beginning 2016)
+## v1.2.0 (Early 2016)
+- [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
+- [ ] ADD: [Support for Pattern Type View All Pages](https://github.com/pattern-lab/patternlab-node/issues/217)
+...
+
+## v1.1.0 (January 2016)
 
 - [x] ADD: [Implement support for fuzzy pattern partials](https://github.com/pattern-lab/patternlab-node/issues/202)
 - [x] FIX: [Patterns incorrectly inheriting styleModifier when it has not been set](https://github.com/pattern-lab/patternlab-node/issues/190)
@@ -27,8 +32,7 @@ The following is Brian's attempt to forecast future development. This is my inte
 - [ ] **IN PROGRESS** ADD: [Support Flexible Pattern Lab Filesystem](https://github.com/pattern-lab/patternlab-node/issues/220)
   - [ ] FIX: [Config Paths only work with `./` prefix](https://github.com/pattern-lab/patternlab-node/issues/222)
 - [ ] **IN PROGRESS** ADD: [Become `require()`-able by allowing to become a dependency](https://github.com/pattern-lab/patternlab-node/issues/221)
-- [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
-- [ ] ADD: [Support for Pattern Type View All Pages](https://github.com/pattern-lab/patternlab-node/issues/217)
+
 
 
 ## v1.0.0 (end 2015) - [Issue Filter](https://github.com/pattern-lab/patternlab-node/issues?q=is%3Aopen+is%3Aissue+milestone%3Av1.0.0)
