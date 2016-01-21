@@ -3,8 +3,6 @@ The following is Brian's attempt to forecast future development. This is my inte
 
 ## v2.X.X (further future)
 - [ ] **IN PROGRESS**: [Pattern Engines](https://github.com/pattern-lab/patternlab-node/tree/pattern-engines)
-- [ ] ADD: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133)
-   - [ ] ADD: [meta patterns missing?](https://github.com/pattern-lab/patternlab-node/issues/169)
 - [ ] ADD Plugin support
 - [ ] ADD PLUGIN: [Show "CSS" and "JS" tabs in code section](https://github.com/pattern-lab/patternlab-node/issues/113)
 - [ ] ADD PLUGIN [Theme Support](https://github.com/pattern-lab/patternlab-node/issues/136)
@@ -22,6 +20,8 @@ The following is Brian's attempt to forecast future development. This is my inte
 - [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
 - [ ] ADD: [Support for Pattern Type View All Pages](https://github.com/pattern-lab/patternlab-node/issues/217)
 ...
+- [ ] ADD: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133)
+   - [ ] ADD: [meta patterns missing?](https://github.com/pattern-lab/patternlab-node/issues/169)
 
 ## v1.1.0 (January 2016)
 
