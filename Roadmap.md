@@ -29,8 +29,8 @@ The following is Brian's attempt to forecast future development. This is my inte
 - [x] FIX: [Patterns incorrectly inheriting styleModifier when it has not been set](https://github.com/pattern-lab/patternlab-node/issues/190)
 - [x] FIX: [Fuzzy partial matching should prefer exact match](https://github.com/pattern-lab/patternlab-node/issues/226)
 - [x] FIX: [gulpfile: style.css not copied after clean install & browser-sync watching wrong css directory](https://github.com/pattern-lab/patternlab-node/issues/227)
-- [ ] **IN PROGRESS** ADD: [Support Flexible Pattern Lab Filesystem](https://github.com/pattern-lab/patternlab-node/issues/220)
-  - [ ] FIX: [Config Paths only work with `./` prefix](https://github.com/pattern-lab/patternlab-node/issues/222)
+- [x] ADD: [Support Flexible Pattern Lab Filesystem](https://github.com/pattern-lab/patternlab-node/issues/220)
+  - [x] FIX: [Config Paths only work with `./` prefix](https://github.com/pattern-lab/patternlab-node/issues/222)
 - [ ] **IN PROGRESS** ADD: [Become `require()`-able by allowing to become a dependency](https://github.com/pattern-lab/patternlab-node/issues/221)
 
 
