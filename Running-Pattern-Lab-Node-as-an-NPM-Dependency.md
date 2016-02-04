@@ -75,7 +75,6 @@ Often, Pattern Lab is used in conjunction with other design and development tool
 
     grunt.registerTask('patternlab', function (done) {
       pl.build(true);
-      done();
     });
     ```
  4. Run it and see if it works!
