@@ -82,3 +82,9 @@ Often, Pattern Lab is used in conjunction with other design and development tool
     ```bash
     grunt serve
     ```
+
+
+
+---
+
+A reference example of a parent grunt project running Pattern Lab Node as a dependency can be found [at this repository].(https://github.com/bmuenzenmeyer/patternlab-node-grunt-dependency-example)
