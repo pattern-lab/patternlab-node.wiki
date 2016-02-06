@@ -1,4 +1,4 @@
-## Installing and running Pattern Lab as an NPM dependency
+## Installing and running Pattern Lab Node as an NPM dependency
 
 **_(Following is for the upcoming version of Pattern Lab Node, only live in the `dev` branch currently.)_**
 
