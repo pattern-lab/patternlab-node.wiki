@@ -15,12 +15,12 @@ Often, Pattern Lab is used in conjunction with other design and development tool
 5. **Copy the Gulpfile or Gruntfile**: Either `cp node_modules/patternlab-node/gulpfile.js .` or `cp node_modules/patternlab-node/Gruntfile.js .`
 6. **Edit your patternlab-config.json file**: 
  1. In the `paths` object at the top, tell Pattern Lab where to build its static HTML site; the default is `[project root]/public`. Notice if you change the root you will likely have to change other entries to mirror the structure. You'll likely want to point it up to the `source` directory and `public` directory you just copied. Absolute or relative paths should suffice. If you intend to house your source and public folders as a parent of the node_modules/patternlab-node module, you will have to specify this now.
-7. Edit the `paths()` function to point to `patternlab-config.json` or whatever you chose to call your custom config file.
-8. **(Gulp Only)** Install additional dependencies to harness Pattern Lab Node
- 1. Install NPM dependencies needed for the gulpfile: `npm install --save-dev del gulp-strip-banner gulp-header gulp-nodeunit gulp-load browser-sync`
-9. **(Gulp only)** Edit your gulpfile**
- 1. Comment out this line, currently at or near line 28: `gulp.loadTasks(__dirname+'/builder/patternlab_gulp.js');` We need our own version of the `patternlab` task, not the default that's included.
- 2. Create a custom `patternlab` task that loads your project's pattern lab config and passes it in. Something like:
+7. **Edit the `paths()` function** to point to `patternlab-config.json` or whatever you chose to call your custom config file.
+
+###### **(Gulp Only)** Install additional dependencies to harness Pattern Lab Node
+ 1. **Install NPM dependencies** needed for the gulpfile: `npm install --save-dev del gulp-strip-banner gulp-header gulp-nodeunit gulp-load browser-sync`
+ 2. **Edit your gulpfile** Comment out this line, currently at or near line 28: `gulp.loadTasks(__dirname+'/builder/patternlab_gulp.js');` We need our own version of the `patternlab` task, not the default that's included.
+ 3. **Create a custom `patternlab` task** inside your gulpfile that loads your project's pattern lab config and passes it in. Something like:
 
     ```javascript
     // The config and the Pattern Lab itself
@@ -33,16 +33,16 @@ Often, Pattern Lab is used in conjunction with other design and development tool
     });
     ```
 
- 3. Run it and see if it works!
+ 4. **Run** it and see if it works!
 
     ```bash
     gulp serve
     ```
-8. **(Grunt Only)** Install additional dependencies to harness Pattern Lab Node
- 1. Install NPM dependencies needed for the gruntfile: `npm install --save-dev bs-html-injector grunt-browser-sync grunt-contrib-concat grunt-contrib-copy grunt-contrib-nodeunit grunt-contrib-watch`
-9. **(Grunt only)** Edit your Gruntfile
- 1. Comment out this line, currently at or near line 128: `grunt.task.loadTasks('./builder/');` We need our own version of the `patternlab` task, not the default that's included.
- 2. Create a custom `patternlab` task that loads your project's pattern lab config and passes it in. Something like:
+
+###### **(Grunt Only)** Install additional dependencies to harness Pattern Lab Node
+ 1. **Install NPM dependencies** needed for the gruntfile: `npm install --save-dev bs-html-injector grunt-browser-sync grunt-contrib-concat grunt-contrib-copy grunt-contrib-nodeunit grunt-contrib-watch`
+ 2. **Edit your Gruntfile** Comment out this line, currently at or near line 128: `grunt.task.loadTasks('./builder/');` We need our own version of the `patternlab` task, not the default that's included.
+ 3. **Create a custom `patternlab` task** in your gruntfil that loads your project's pattern lab config and passes it in. Something like:
 
     ```javascript
     // The config and the Pattern Lab itself
@@ -53,7 +53,7 @@ Often, Pattern Lab is used in conjunction with other design and development tool
       pl.build(true);
     });
     ```
- 3. Run it and see if it works!
+ 4. **Run** it and see if it works!
 
     ```bash
     grunt serve
