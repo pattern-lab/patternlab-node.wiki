@@ -1,4 +1,4 @@
-## Installing and running Pattern Lab Node as an NPM dependency
+## Installing and running Pattern Lab Node as an npmdependency
 
 **_(Following is for the upcoming version of Pattern Lab Node, only live in the `dev` branch currently.)_**
 
@@ -6,7 +6,7 @@ Often, Pattern Lab is used in conjunction with other design and development tool
 
 **Note** The following steps describe in general how a user could integrate Pattern Lab Node as an npm dependency to a parent system which houses the source and generated patterns. The steps are generalized and cannot possibly cover every consumption scenario. Incorporating Pattern Lab Node as a dependency into a larger parent system will likely invalidate a lot of the following documentation, because you will likely already have similar or competing tasks for copying file, hosting files, etc and will therefore not be able to use the shipped Grunt/Gulpfile. If this is the case, use their contents to guide what files need to move where. Support for this configuration is still young, and is still being actively worked on. Expect a few bumps in the road and feel free to report any issues you have along with a thorough writeup.
 
-**Prerequisites**: Node/NPM, and a project with gulp and/or grunt installed. Commands are given in bash.
+**Prerequisites**: Node/npm, and a project with gulp and/or grunt installed. Commands are given in bash.
 
 1. **Install Pattern Lab**: Go to your project root and run `npm install --save-dev patternlab-node`
 2. **Copy the default config**: you can call it whatever you want, but in this example, we do `cp node_modules/patternlab-node/config.json patternlab-config.json`
@@ -18,7 +18,7 @@ Often, Pattern Lab is used in conjunction with other design and development tool
 7. **Edit the `paths()` function** to point to `patternlab-config.json` or whatever you chose to call your custom config file.
 
 ###### **(Gulp Only)** Install additional dependencies to harness Pattern Lab Node
- 1. **Install NPM dependencies** needed for the gulpfile: `npm install --save-dev del gulp-strip-banner gulp-header gulp-nodeunit gulp-load browser-sync`
+ 1. **Install npm dependencies** needed for the gulpfile: `npm install --save-dev del gulp-strip-banner gulp-header gulp-nodeunit gulp-load browser-sync`
  2. **Edit your gulpfile** Comment out this line, currently at or near line 28: `gulp.loadTasks(__dirname+'/builder/patternlab_gulp.js');` We need our own version of the `patternlab` task, not the default that's included.
  3. **Create a custom `patternlab` task** inside your gulpfile that loads your project's pattern lab config and passes it in. Something like:
 
@@ -40,7 +40,7 @@ Often, Pattern Lab is used in conjunction with other design and development tool
     ```
 
 ###### **(Grunt Only)** Install additional dependencies to harness Pattern Lab Node
- 1. **Install NPM dependencies** needed for the gruntfile: `npm install --save-dev bs-html-injector grunt-browser-sync grunt-contrib-concat grunt-contrib-copy grunt-contrib-nodeunit grunt-contrib-watch`
+ 1. **Install npm dependencies** needed for the gruntfile: `npm install --save-dev bs-html-injector grunt-browser-sync grunt-contrib-concat grunt-contrib-copy grunt-contrib-nodeunit grunt-contrib-watch`
  2. **Edit your Gruntfile** Comment out this line, currently at or near line 128: `grunt.task.loadTasks('./builder/');` We need our own version of the `patternlab` task, not the default that's included.
  3. **Create a custom `patternlab` task** in your gruntfil that loads your project's pattern lab config and passes it in. Something like:
 
