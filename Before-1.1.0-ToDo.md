@@ -1,7 +1,7 @@
 # Pattern Lab Node 1.1.0 Preparation
 - [x] Regen banners for 1.1.0
-- [ ] Update any documentation on using Pattern Lab Node as a dependency in README
-- [ ] Update any documentation on using Pattern Lab Node as a dependency on patternlab.io
+- [x] Update any documentation on using Pattern Lab Node as a dependency in README (inside the wiki for now)
+- [x] Update any documentation on using Pattern Lab Node as a dependency on patternlab.io
 - [ ] Update upgrade instructions
 - [x] Thank you for https://github.com/pattern-lab/patternlab-node/pull/232
 - [x] Thank you for https://github.com/pattern-lab/patternlab-node/pull/230
