@@ -3,7 +3,7 @@
 To upgrade the Node version of Pattern Lab do the following:
 
 1. **Important:** Make a back-up of `source/` and `config.json` and your `Gruntfile`|`Gulpfile`. 
-2. [Download the latest release](https://github.com/pattern-lab/patternlab-node/releases) of the Node version of Pattern Lab, or use `npm update patternlab-node` if you originally [installed](/docs/node/installation.html) Pattern Lab via `npm.`
+2. [Download the latest release](https://github.com/pattern-lab/patternlab-node/releases) of the Node version of Pattern Lab and run `npm install` from your project directory, or use `npm update patternlab-node` if you originally [installed](/docs/node/installation.html) Pattern Lab via `npm.`
 3. Restore files in `source/` and `config.json` if needed.
 4. Be mindful of whether you need to merge any customizations to `config.json` or your `Gruntfile`|`Gulpfile` 
 
@@ -11,6 +11,26 @@ If you encounter trouble - make sure your npm devDependencies are up to date. As
 
 ###### Addenda:
 
+* Upgrading to [v1.1.0]() requires: 
+  * Major changes have occurred in the shipped `Gruntfile`|`Gulpfile`. It's recommended to take the new versions's file and manually merge any customizations you have. The good news is configurable paths make for a ton more flexibility into the future.
+  * Add the following to the `config.json`:
+
+  ``` javascript
+  "paths" : {
+    "source" : {
+      "root": "./source/",
+      "patterns" : "./source/_patterns/",
+      "data" : "./source/_data/",
+      "styleguide" : "./core/styleguide/",
+      "patternlabFiles" : "./source/_patternlab-files/",
+      "js" : "./source/js",
+      "images" : "./source/images",
+      "fonts" : "./source/fonts",
+      "css" : "./source/css/"
+    },
+  ```
+  * All `.scss` files have been removed from the filesystem and `Gruntfile`|`Gulpfile`. They caused confusion of sorts and added complexity for little benefit, as the styleguide doesn't change significantly and the shipped pattern styling is not intended to be used. With the [roadmap](https://github.com/pattern-lab/patternlab-node/wiki/Roadmap) point to other kits, for patterns and the styleguide, this feels like good preparation and aligned with the theme of this release to be about future-consumption.
+ 
 
 * Upgraded to [v0.14.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.14.0) requires:
   * Adding the following to `config.json`:
