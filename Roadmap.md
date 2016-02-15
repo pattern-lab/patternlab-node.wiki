@@ -31,7 +31,7 @@ The following is Brian's attempt to forecast future development. This is my inte
 - [x] FIX: [gulpfile: style.css not copied after clean install & browser-sync watching wrong css directory](https://github.com/pattern-lab/patternlab-node/issues/227)
 - [x] ADD: [Support Flexible Pattern Lab Filesystem](https://github.com/pattern-lab/patternlab-node/issues/220)
   - [x] FIX: [Config Paths only work with `./` prefix](https://github.com/pattern-lab/patternlab-node/issues/222)
-- [ ] **IN PROGRESS** ADD: [Become `require()`-able by allowing to become a dependency](https://github.com/pattern-lab/patternlab-node/issues/221)
+- [x] ADD: [Become `require()`-able by allowing to become a dependency](https://github.com/pattern-lab/patternlab-node/issues/221)
 - [x] FIX: [Parameter submission broken](https://github.com/pattern-lab/patternlab-node/issues/240)
 - [x] FIX: [Bug fix #171 - pattern links inside base data object](https://github.com/pattern-lab/patternlab-node/pull/239)
 
