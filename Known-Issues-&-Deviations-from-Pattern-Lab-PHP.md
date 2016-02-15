@@ -7,6 +7,5 @@ A known issue may or may not have an associated issue - it could just be a docum
 Conscious decisions that are different. Because it's okay to be different. Pattern Lab Node still attempts to adhere to the [published spec](https://github.com/pattern-lab/the-spec/blob/draft/SPEC.md) wherever possible.
 * Pattern Lab Node has not implemented [the CSS Rule Saver Feature](http://patternlab.io/docs/advanced-generating-css.html)
 * Pattern Lab Node has not implemented [the QR Code Generator](http://patternlab.io/docs/pattern-mobile-view.html). Use BrowserSync!
-* [Verify/Implement Fuzzy Pattern Inclusion](https://github.com/pattern-lab/patternlab-node/issues/202)
 * Pattern States are applied through `config.json` and not specified by changing file names.
 * Pattern Parameter values that are a string are expected to be wrapped in quotes under most circumstances.
