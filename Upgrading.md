@@ -9,6 +9,10 @@ To upgrade the Node version of Pattern Lab do the following:
 
 If you encounter trouble - make sure your npm devDependencies are up to date. Assuming you have the latest `package.json` file, you can delete the contents of `./node_modules` and run `npm cache clear` before running `npm install` to pull down everything anew.
 
+
+###### Dependency Notes
+* Gulpfile\Gruntfile changes occurred in [v1.1.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.0) and [v1.1.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.2). Check out the diffs if yo need to merge your configuration.
+
 ###### Addenda:
 
 * Upgrading to [v1.1.0]() requires: 
