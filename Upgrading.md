@@ -11,6 +11,7 @@ If you encounter trouble - make sure your npm devDependencies are up to date. As
 
 
 ###### Dependency Notes
+If running Pattern Lab Node as a [dependency](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
 * Gulpfile\Gruntfile changes occurred in [v1.1.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.0) and [v1.1.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.2). Check out the diffs if you need to merge your configuration.
 
 ###### Addenda:
