@@ -18,10 +18,12 @@ The following is Brian's attempt to forecast future development. This is my inte
 
 ## v1.2.0 (Early 2016)
 - [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
-- [ ] ADD: [Support for Pattern Type View All Pages](https://github.com/pattern-lab/patternlab-node/issues/217)
-...
 - [ ] ADD: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133)
    - [ ] ADD: [meta patterns missing?](https://github.com/pattern-lab/patternlab-node/issues/169)
+
+## v1.1.3
+- [x] ADD: [Support for Pattern Type View All Pages](https://github.com/pattern-lab/patternlab-node/issues/217)
+...
 
 ## v1.1.0 (January 2016)
 
