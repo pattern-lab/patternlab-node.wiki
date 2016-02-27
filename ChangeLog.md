@@ -1,0 +1,99 @@
+###### v1.1.4
+WIP on `dev` not yet released
+- [ ] Item
+
+<h2></h2>   
+ 
+###### [v1.1.3](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.3)
+February 26th, 2016 
+- [x] ADD: [Support for Pattern Type View All Pages](https://github.com/pattern-lab/patternlab-node/issues/217)
+
+<h2></h2>   
+ 
+###### [v1.1.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.2)
+February 22nd, 2016 
+- [x] ADD: [Support for Pattern Type View All Pages](https://github.com/pattern-lab/patternlab-node/issues/217)
+- [x] FIX: [Update destination of fonts to public.fonts](https://github.com/pattern-lab/patternlab-node/pull/262)
+- [x] ADD: [Better regex and tests for pattern parameter parsing](https://github.com/pattern-lab/patternlab-node/pull/263)
+
+<h2></h2>  
+
+###### [v1.1.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.1)
+February 15th, 2016 
+- [x] FIX: [Alternate Patterns Are Added to the End of Styleguide and not Inline with their Parent Pattern](https://github.com/pattern-lab/patternlab-node/issues/242)
+
+<h2></h2>  
+
+###### [v1.1.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.0)
+February 8th, 2016 
+
+- [x] ADD: [Implement support for fuzzy pattern partials](https://github.com/pattern-lab/patternlab-node/issues/202)
+- [x] FIX: [Patterns incorrectly inheriting styleModifier when it has not been set](https://github.com/pattern-lab/patternlab-node/issues/190)
+- [x] FIX: [Fuzzy partial matching should prefer exact match](https://github.com/pattern-lab/patternlab-node/issues/226)
+- [x] FIX: [gulpfile: style.css not copied after clean install & browser-sync watching wrong css directory](https://github.com/pattern-lab/patternlab-node/issues/227)
+- [x] ADD: [Support Flexible Pattern Lab Filesystem](https://github.com/pattern-lab/patternlab-node/issues/220)
+  - [x] FIX: [Config Paths only work with `./` prefix](https://github.com/pattern-lab/patternlab-node/issues/222)
+- [x] ADD: [Become `require()`-able by allowing to become a dependency](https://github.com/pattern-lab/patternlab-node/issues/221)
+- [x] FIX: [Parameter submission broken](https://github.com/pattern-lab/patternlab-node/issues/240)
+- [x] FIX: [Bug fix #171 - pattern links inside base data object](https://github.com/pattern-lab/patternlab-node/pull/239)
+
+<h2></h2>
+
+####### [v1.0.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.0.0)
+December 8th, 2015
+
+- [X] ADD: [Document pl node features on patternlab.io](https://github.com/pattern-lab/patternlab-node/issues/70)
+- [X] ADD: [Consider support for pattern links inside base data object](https://github.com/pattern-lab/patternlab-node/issues/171)
+- [X] FIX: [Hiding patterns not working](https://github.com/pattern-lab/patternlab-node/issues/165)
+- [X] FINISH: [Add More Unit Tests](https://github.com/pattern-lab/patternlab-node/issues/97)
+- [X] FIX: [Look to see if example pattern vendor js needs to be updated ](https://github.com/pattern-lab/patternlab-node/issues/85)
+- [X] FIX: [ctrl+shift+0 does not set viewport to 320px per documentation](https://github.com/pattern-lab/patternlab-node/issues/201)
+- [X] ADD: [Add note about running some installation commands with admin rights](https://github.com/pattern-lab/patternlab-node/pull/197)
+- [X] DEL: Remove https://github.com/pattern-lab/patternlab-node/blob/master/public/data/annotations.js from initial installs.
+
+<h2></h2>
+
+###### [v0.15.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.15.1)
+November 25th, 2015
+- FIX: Resolve issue with styleModifiers not being replaced when the partial has spaces in it.
+- ADD: Support multiple styleModifier classes using the | pipe syntax
+- FIX: Resolve issue with styleModifiers not being applied correctly when mixed with pattern parameters
+
+<h2></h2>
+
+###### [v0.15.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.15.0)
+November 12th, 2015
+- [x] SUPPORT: Node v4.X and v5.X
+- [x] CLOSE: [PSA: Pattern Lab Node may have trouble installing on Windows with Node 4.X](https://github.com/pattern-lab/patternlab-node/issues/162)
+- [x] FIX: [Failed at the contextify@0.1.14 install script 'node-gyp rebuild'](https://github.com/pattern-lab/patternlab-node/issues/180)
+
+<h2></h2>
+
+###### [v0.14.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.14.0)
+
+- [x] ADD: [Support for style modifiers](https://github.com/pattern-lab/patternlab-node/issues/95)
+- [x] ADD: [Support for styleGuideExcludes](https://github.com/pattern-lab/patternlab-node/issues/158)
+- [X] FIX: [ListItems blocks are only parsed when they contain a partial themselves](https://github.com/pattern-lab/patternlab-node/issues/177)
+
+## v0.13.0 (mid October 2015)
+- [x] FIX: [Pattern directories with spaces do not display anything after first word](https://github.com/pattern-lab/patternlab-node/issues/138)
+- [X] CHG: [Update property priority during of object merge function](https://github.com/pattern-lab/patternlab-node/issues/150)
+- [X] ADD: [Support for recursive partial inclusion](https://github.com/pattern-lab/patternlab-node/issues/156)
+- [X] FIX: [Improve capitalization across generated menu and styleguide](https://github.com/pattern-lab/patternlab-node/issues/160)
+
+## v0.12.0 (mid September 2015)
+- [x] ADD: [Gulp support](https://github.com/pattern-lab/patternlab-node/issues/57)
+- [x] ADD: [Reinvestigate page-follow](https://github.com/pattern-lab/patternlab-node/issues/103)
+- [x] FIX: [Support the auto-reload and page follow options as part of BrowserSync support ](https://github.com/pattern-lab/patternlab-node/issues/102)
+- [x] ADD: [Allow more flexible Mustache partial syntax](https://github.com/pattern-lab/patternlab-node/issues/146)
+
+## v0.11.0 (mid/late August 2015)
+- [x] ADD: [Support List Item Data](https://github.com/pattern-lab/patternlab-node/issues/92)
+- [x] ADD: [Support for ignoring _directories](https://github.com/pattern-lab/patternlab-node/issues/128)
+- [x] ADD: [Support a fluid viewport](https://github.com/pattern-lab/patternlab-node/issues/122)
+- [x] FIX: [Found pattern parameter data bleeding into global data object](https://github.com/pattern-lab/patternlab-node/issues/139)
+
+## v0.10.1
+- [x] CHECK FOR ANY OTHER MAJOR GAPS TO [PL PHP V1](https://github.com/pattern-lab/patternlab-php)
+- [x] BUG: [Lineage not working for patterns with pattern parameters](https://github.com/pattern-lab/patternlab-node/issues/135)
+- [x] ADD: Unit test coverage of some of the newer features / newly modular code
