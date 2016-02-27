@@ -26,5 +26,5 @@ The following is our attempt to forecast future development. Please provide feed
 
 ----
 
-####### Looking for history?
+###### Looking for history?
 Check out the [CHANGELOG](https://github.com/pattern-lab/patternlab-node/wiki/CHANGELOG) for what's been done recently.
