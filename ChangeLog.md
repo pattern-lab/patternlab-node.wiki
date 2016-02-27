@@ -115,3 +115,7 @@ August 9th, 2015
 - [x] CHECK FOR ANY OTHER MAJOR GAPS TO [PL PHP V1](https://github.com/pattern-lab/patternlab-php)
 - [x] BUG: [Lineage not working for patterns with pattern parameters](https://github.com/pattern-lab/patternlab-node/issues/135)
 - [x] ADD: Unit test coverage of some of the newer features / newly modular code
+
+<h2></h2>
+
+[Prior to v0.10.1 releases](https://github.com/pattern-lab/patternlab-node/releases?after=v0.10.1)
