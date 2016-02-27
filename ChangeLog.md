@@ -39,7 +39,7 @@ February 8th, 2016
 
 <h2></h2>
 
-####### [v1.0.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.0.0)
+###### [v1.0.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.0.0)
 December 8th, 2015
 
 - [X] ADD: [Document pl node features on patternlab.io](https://github.com/pattern-lab/patternlab-node/issues/70)
@@ -75,25 +75,43 @@ November 12th, 2015
 - [x] ADD: [Support for styleGuideExcludes](https://github.com/pattern-lab/patternlab-node/issues/158)
 - [X] FIX: [ListItems blocks are only parsed when they contain a partial themselves](https://github.com/pattern-lab/patternlab-node/issues/177)
 
-## v0.13.0 (mid October 2015)
+<h2></h2>
+
+###### [v0.13.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.13.1)
+October 14th, 2015
+- FIX: Allow verbose partials for list items
+
+<h2></h2>
+
+###### [v0.13.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.13.0)
+October 6th, 2015
 - [x] FIX: [Pattern directories with spaces do not display anything after first word](https://github.com/pattern-lab/patternlab-node/issues/138)
 - [X] CHG: [Update property priority during of object merge function](https://github.com/pattern-lab/patternlab-node/issues/150)
 - [X] ADD: [Support for recursive partial inclusion](https://github.com/pattern-lab/patternlab-node/issues/156)
 - [X] FIX: [Improve capitalization across generated menu and styleguide](https://github.com/pattern-lab/patternlab-node/issues/160)
 
-## v0.12.0 (mid September 2015)
+<h2></h2>
+
+###### [v0.12.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.12.0)
+September 20th, 2015
 - [x] ADD: [Gulp support](https://github.com/pattern-lab/patternlab-node/issues/57)
 - [x] ADD: [Reinvestigate page-follow](https://github.com/pattern-lab/patternlab-node/issues/103)
 - [x] FIX: [Support the auto-reload and page follow options as part of BrowserSync support ](https://github.com/pattern-lab/patternlab-node/issues/102)
 - [x] ADD: [Allow more flexible Mustache partial syntax](https://github.com/pattern-lab/patternlab-node/issues/146)
 
-## v0.11.0 (mid/late August 2015)
+<h2></h2>
+
+###### [v0.11.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.11.0)
+August 25th, 2015
 - [x] ADD: [Support List Item Data](https://github.com/pattern-lab/patternlab-node/issues/92)
 - [x] ADD: [Support for ignoring _directories](https://github.com/pattern-lab/patternlab-node/issues/128)
 - [x] ADD: [Support a fluid viewport](https://github.com/pattern-lab/patternlab-node/issues/122)
 - [x] FIX: [Found pattern parameter data bleeding into global data object](https://github.com/pattern-lab/patternlab-node/issues/139)
 
-## v0.10.1
+<h2></h2>
+
+###### [v0.10.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v0.10.1)
+August 9th, 2015
 - [x] CHECK FOR ANY OTHER MAJOR GAPS TO [PL PHP V1](https://github.com/pattern-lab/patternlab-php)
 - [x] BUG: [Lineage not working for patterns with pattern parameters](https://github.com/pattern-lab/patternlab-node/issues/135)
 - [x] ADD: Unit test coverage of some of the newer features / newly modular code
