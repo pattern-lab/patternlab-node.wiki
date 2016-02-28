@@ -2,6 +2,7 @@
 WIP on `dev` not yet released
 - [x] DEL: [Remove CHANGELOG in favor of Wiki](https://github.com/pattern-lab/patternlab-node/issues/268) | @bmuenzenmeyer
 - [ ] FIX: [Whitespace is not consistent across files](https://github.com/pattern-lab/patternlab-node/issues/274) | @geoffp
+- [x] FIX: [BrowserSync still happens on the outer frame after full refresh on pattern](https://github.com/pattern-lab/patternlab-node/issues/273)
 
 <h2></h2>   
  
