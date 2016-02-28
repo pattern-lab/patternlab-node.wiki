@@ -1,6 +1,6 @@
 ###### v1.1.4
 WIP on `dev` not yet released
-- [ ] Item
+- [x] DEL: [Remove CHANGELOG in favor of Wiki](https://github.com/pattern-lab/patternlab-node/issues/268)
 
 <h2></h2>   
  
