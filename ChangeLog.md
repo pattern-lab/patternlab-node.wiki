@@ -1,7 +1,7 @@
 ###### v1.1.4
 WIP on `dev` not yet released
-- [x] DEL: [Remove CHANGELOG in favor of Wiki](https://github.com/pattern-lab/patternlab-node/issues/268) | [@bmuenzenmeyer](https://github.com/bmuenzenmeyer)
-- [ ] FIX: [Whitespace is not consistent across files](https://github.com/pattern-lab/patternlab-node/issues/274) | [@geoffp](https://github.com/geoffp)
+- [x] DEL: [Remove CHANGELOG in favor of Wiki](https://github.com/pattern-lab/patternlab-node/issues/268) | @bmuenzenmeyer
+- [ ] FIX: [Whitespace is not consistent across files](https://github.com/pattern-lab/patternlab-node/issues/274) | @geoffp
 
 <h2></h2>   
  
