@@ -1,7 +1,7 @@
 ###### v1.1.4
 WIP on `dev` not yet released
 - [x] DEL: [Remove CHANGELOG in favor of Wiki](https://github.com/pattern-lab/patternlab-node/issues/268) | @bmuenzenmeyer
-- [ ] FIX: [Whitespace is not consistent across files](https://github.com/pattern-lab/patternlab-node/issues/274) | @geoffp
+- [ ] FIX: [Whitespace is not consistent across files](https://github.com/pattern-lab/patternlab-node/issues/274) | @geoffp & @bmuenzenmeyer
 - [x] FIX: [BrowserSync still happens on the outer frame after full refresh on pattern](https://github.com/pattern-lab/patternlab-node/issues/273) | @geoffp
 - [X] CHG: [More robust pattern parameter to json conversion](https://github.com/pattern-lab/patternlab-node/pull/276) | @e2tha-e
 
