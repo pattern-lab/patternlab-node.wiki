@@ -2,7 +2,7 @@
 
 [Roadmap](https://github.com/pattern-lab/patternlab-node/wiki/Roadmap)
 
-[Running Pattern Lab Node as a Dependency]https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
+[Running Pattern Lab Node as a Dependency](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
 
 [Upgrade Instructions](https://github.com/pattern-lab/patternlab-node/wiki/Upgrading)
 
