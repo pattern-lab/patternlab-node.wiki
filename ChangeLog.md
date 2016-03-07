@@ -9,6 +9,7 @@ WIP on `dev` not yet released
 - [x] CHG: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133) | @bmuenzenmeyer
 - [x] ADD: [Support for configuring a default pattern in config.json](https://github.com/pattern-lab/patternlab-node/pull/270) | @geoffp
 - [x] CHG: [Namespacing config settings](https://github.com/pattern-lab/patternlab-node/issues/192) | @bmuenzenmeyer
+- [ ] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203)
 - [ ] @bmuenzenmeyer: Update [wiki](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency) with new instructions for copying `patternlab-config.json`
 - [ ] @bmuenzenmeyer: Decide on 1.2.0 or 2.0.0 semver. Generate build.
 
