@@ -1,3 +1,7 @@
+
+**Update**: this is live as of https://github.com/pattern-lab/patternlab-node/commit/a8f83ced0355cf7f1d0c477c481ba4fdd3de156d
+
+------
 _The goal is to most closely align with the filesystem of PL PHP when it makes sense_, as part of [#133](https://github.com/pattern-lab/patternlab-node/issues/133)
 
 ```
