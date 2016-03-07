@@ -8,6 +8,8 @@ WIP on `dev` not yet released
 - [x] ADD: [Added cacheBuster support](https://github.com/pattern-lab/patternlab-node/commit/d167a97b694d73987a2de43f58f07fcfb2a38b58) | @bmuenzenmeyer
 - [x] CHG: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133) | @bmuenzenmeyer
 - [x] ADD: [Support for configuring a default pattern in config.json](https://github.com/pattern-lab/patternlab-node/pull/270) | @geoffp
+- [ ] @bmuenzenmeyer: Update [wiki](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency) with new instructions for copying `patternlab-config.json`
+- [ ] @bmuenzenmeyer: Decide on 1.2.0 or 2.0.0 semver.
 
 <h2></h2>   
  
