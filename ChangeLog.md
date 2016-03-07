@@ -1,4 +1,4 @@
-###### v1.2.0
+###### v1.2.0 or v2.0.0
 WIP on `dev` not yet released
 - [x] DEL: [Remove CHANGELOG in favor of Wiki](https://github.com/pattern-lab/patternlab-node/issues/268) | @bmuenzenmeyer
 - [x] FIX: [Whitespace is not consistent across files](https://github.com/pattern-lab/patternlab-node/issues/274) | @geoffp & @bmuenzenmeyer
@@ -8,8 +8,9 @@ WIP on `dev` not yet released
 - [x] ADD: [Added cacheBuster support](https://github.com/pattern-lab/patternlab-node/commit/d167a97b694d73987a2de43f58f07fcfb2a38b58) | @bmuenzenmeyer
 - [x] CHG: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133) | @bmuenzenmeyer
 - [x] ADD: [Support for configuring a default pattern in config.json](https://github.com/pattern-lab/patternlab-node/pull/270) | @geoffp
+- [x] CHG: [Namespacing config settings](https://github.com/pattern-lab/patternlab-node/issues/192) | @bmuenzenmeyer
 - [ ] @bmuenzenmeyer: Update [wiki](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency) with new instructions for copying `patternlab-config.json`
-- [ ] @bmuenzenmeyer: Decide on 1.2.0 or 2.0.0 semver.
+- [ ] @bmuenzenmeyer: Decide on 1.2.0 or 2.0.0 semver. Generate build.
 
 <h2></h2>   
  
