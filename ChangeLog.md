@@ -5,7 +5,7 @@ WIP on `dev` not yet released
 - [x] FIX: [BrowserSync still happens on the outer frame after full refresh on pattern](https://github.com/pattern-lab/patternlab-node/issues/273) | @geoffp
 - [X] CHG: [More robust pattern parameter to json conversion](https://github.com/pattern-lab/patternlab-node/pull/276) | @e2tha-e
 - [x] ADD: [Added meta patterns](https://github.com/pattern-lab/patternlab-node/issues/169) | @bmuenzenmeyer
-- [x] ADD: Added cacheBuster support | @bmuenzenmeyer
+- [x] ADD: [Added cacheBuster support](https://github.com/pattern-lab/patternlab-node/commit/d167a97b694d73987a2de43f58f07fcfb2a38b58) | @bmuenzenmeyer
 - [x] CHG: [Restructure filesystem to better align concerns and support upgrades](https://github.com/pattern-lab/patternlab-node/issues/133) | @bmuenzenmeyer
 
 <h2></h2>   
