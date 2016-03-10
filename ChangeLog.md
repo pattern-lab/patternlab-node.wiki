@@ -23,7 +23,7 @@ February 26th, 2016
  
 ###### [v1.1.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.2)
 February 22nd, 2016 
-- [x] ADD: [Support for Pattern Type View All Pages](https://github.com/pattern-lab/patternlab-node/issues/217)
+- [x] ADD: [BrowserSync still happens on the outer frame after full refresh on pattern](https://github.com/pattern-lab/patternlab-node/issues/273)
 - [x] FIX: [Update destination of fonts to public.fonts](https://github.com/pattern-lab/patternlab-node/pull/262)
 - [x] ADD: [Better regex and tests for pattern parameter parsing](https://github.com/pattern-lab/patternlab-node/pull/263)
 
