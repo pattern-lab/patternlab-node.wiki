@@ -9,7 +9,7 @@ Often, Pattern Lab is used in conjunction with other design and development tool
 **Prerequisites**: Node/npm, and a project with gulp and/or grunt installed. Commands are given in bash.
 
 1. **Install Pattern Lab**: Go to your project root and run `npm install --save-dev patternlab-node`
-2. **Copy the default config**: you can call it whatever you want, but in this example, we do `cp node_modules/patternlab-node/config.json patternlab-config.json`
+2. **Copy the default config**: you can call it whatever you want, but in this example, we do `cp node_modules/patternlab-node/patternlab-config.json patternlab-config.json`
 3. **Copy the default source**: you need a basic copy of the patternlab source files to get started. Do `cp -r node_modules/patternlab-node/source .`
 4. **Create the public and public/patterns folders**: on a Unix machine, that's `mkdir public; mkdir public/patterns`
 5. **Copy the Gulpfile or Gruntfile**: Either `cp node_modules/patternlab-node/gulpfile.js .` or `cp node_modules/patternlab-node/Gruntfile.js .`
