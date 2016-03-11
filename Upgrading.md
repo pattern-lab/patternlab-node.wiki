@@ -10,11 +10,18 @@ To upgrade the Node version of Pattern Lab do the following:
 If you encounter trouble - make sure your npm devDependencies are up to date. Assuming you have the latest `package.json` file, you can delete the contents of `./node_modules` and run `npm cache clear` before running `npm install` to pull down everything anew.
 
 
-###### Dependency Notes
+##### Dependency Notes
 If running Pattern Lab Node as a [dependency](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
 * Gulpfile\Gruntfile changes occurred in [v1.1.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.0) and [v1.1.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.2). Check out the diffs if you need to merge your configuration.
 
-###### Addenda:
+##### Addenda:
+
+*Upgrading to v1.2.0 includes a bunch of file re-arranging, and therefore it's more important than ever to take a fresh copy of the source code. Notable changes, if you should attempt to merge manually:
+  * Renaming `config.json` to `patternlab-config.json`
+  * Migration of `./source/_patternlab-files/*` to locations under `./core/`
+  * Optional inclusion of two new mustache files
+    * `./source/_patterns/00-atoms/00-meta/_00-head.mustache`
+    * `./source/_patterns/00-atoms/00-meta/_00-foot.mustache`
 
 * Upgrading to [v1.1.0]() requires: 
   * Major changes have occurred in the shipped `Gruntfile`|`Gulpfile`. It's recommended to take the new versions's file and manually merge any customizations you have. The good news is configurable paths make for a ton more flexibility into the future.
