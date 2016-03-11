@@ -16,7 +16,7 @@ If running Pattern Lab Node as a [dependency](https://github.com/pattern-lab/pat
 
 ##### Addenda:
 
-*Upgrading to v1.2.0 includes a bunch of file re-arranging, and therefore it's more important than ever to take a fresh copy of the source code. Notable changes, if you should attempt to merge manually:
+*Upgrading to v1.2.0 includes a bunch of file re-arranging, and therefore it's more important than ever to take a fresh copy of the source code. Here's the [whole diff](https://github.com/pattern-lab/patternlab-node/pull/290/files).Notable changes, if you should attempt to merge manually:
   * Renaming `config.json` to `patternlab-config.json`
   * Migration of `./source/_patternlab-files/*` to locations under `./core/`
   * Optional inclusion of two new mustache files
