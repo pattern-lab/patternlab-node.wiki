@@ -11,8 +11,8 @@ WIP on `dev` not yet released
 - [x] CHG: [Namespacing config settings](https://github.com/pattern-lab/patternlab-node/issues/192) | @bmuenzenmeyer
 - [x] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203) | @bmuenzenmeyer
 - [x] CHG: [`.gitignore` changes: `Thumbs.db` and `public` directory (with all subdirectories and files)](https://github.com/pattern-lab/patternlab-node/pull/283) | @zacanger
+- [x] ADD: [Add js directory to watch:all grunt task](https://github.com/pattern-lab/patternlab-node/commit/c53440a73838fa4bdef97624ae2d8ef42e6cdd71)
 - [ ] @bmuenzenmeyer: Update [wiki](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency) with new instructions for copying `patternlab-config.json`
-- [ ] Generate build.
 
 <h2></h2>   
  
