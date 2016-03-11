@@ -1,5 +1,9 @@
-###### v1.2.0
+###### vX.X.X
 WIP on `dev` not yet released
+
+
+###### [v1.2.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.2.0)
+March 11th, 2016
 - [x] DEL: [Remove CHANGELOG in favor of Wiki](https://github.com/pattern-lab/patternlab-node/issues/268) | @bmuenzenmeyer
 - [x] FIX: [Whitespace is not consistent across files](https://github.com/pattern-lab/patternlab-node/issues/274) | @geoffp & @bmuenzenmeyer
 - [x] FIX: [BrowserSync still happens on the outer frame after full refresh on pattern](https://github.com/pattern-lab/patternlab-node/issues/273) | @geoffp
