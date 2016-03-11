@@ -6,6 +6,7 @@ To upgrade the Node version of Pattern Lab do the following:
 2. [Download the latest release](https://github.com/pattern-lab/patternlab-node/releases) of the Node version of Pattern Lab and run `npm install` from your project directory, or use `npm update patternlab-node` if you originally [installed](/docs/node/installation.html) Pattern Lab via `npm.`
 3. Restore files in `source/` and `patternlab-config.json` if needed.
 4. Be mindful of whether you need to merge any customizations to `patternlab-config.json` or your `Gruntfile`|`Gulpfile` 
+
 **Note** `patternlab-config.json` was named `config.json` until version 1.2.0
 
 If you encounter trouble - make sure your npm devDependencies are up to date. Assuming you have the latest `package.json` file, you can delete the contents of `./node_modules` and run `npm cache clear` before running `npm install` to pull down everything anew.
