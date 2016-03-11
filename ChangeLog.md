@@ -10,6 +10,7 @@ WIP on `dev` not yet released
 - [x] ADD: [Support for configuring a default pattern in config.json](https://github.com/pattern-lab/patternlab-node/pull/270) | @geoffp
 - [x] CHG: [Namespacing config settings](https://github.com/pattern-lab/patternlab-node/issues/192) | @bmuenzenmeyer
 - [x] ADD: [Implement pattern state lowest common denominator](https://github.com/pattern-lab/patternlab-node/issues/203) | @bmuenzenmeyer
+- [x] CHG: [`.gitignore` changes: `Thumbs.db` and `public` directory (with all subdirectories and files)](https://github.com/pattern-lab/patternlab-node/pull/283) | @zacanger
 - [ ] @bmuenzenmeyer: Update [wiki](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency) with new instructions for copying `patternlab-config.json`
 - [ ] Generate build.
 
