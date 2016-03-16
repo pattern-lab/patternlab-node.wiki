@@ -1,6 +1,6 @@
 ###### vX.X.X
 WIP on `dev` not yet released
-
+- [x] FIX: [Remove extra '>' from body tag](https://github.com/pattern-lab/patternlab-node/pull/294)
 
 ###### [v1.2.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.2.0)
 March 11th, 2016
