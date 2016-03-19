@@ -9,7 +9,8 @@ The following is our attempt to forecast future development. Please provide feed
     - all engines? (or below)
     - tests/*
     - master instructions
-  - patternengine-node-\[engine] (if not included in patternlab-node)
+    - some sort of CLI generator like [281](https://github.com/pattern-lab/patternlab-node/issues/281) 
+  - patternengine-node-\[engine] (if not included in patternlab-node) mentions or [edition-php-thin](https://github.com/pattern-lab/edition-php-thin) is doing. Could npm do this? I know yeoman exists too, but I want to avoid even more dependencies. Could we just let the community build this?
   - edition-node-grunt
     - patternlab-node as dependency
     - patternengine-node-mustache as a default engine dependency (if not included in patternlab-node)
