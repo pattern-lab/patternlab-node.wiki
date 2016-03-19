@@ -6,17 +6,20 @@ The following is our attempt to forecast future development. Please provide feed
 - [ ] CHG: [Split up patternlab-node for better inclusion in existing projects and add a cli.](https://github.com/pattern-lab/patternlab-node/issues/281)
   - patternlab-node
     - core/*
-    - engines?
+    - all engines? (or below)
     - tests/*
     - master instructions
+  - patternengine-node-<<engine>> (if not included in patternlab-node)
   - edition-node-grunt
     - patternlab-node as dependency
+    - patternengine-node-mustache as a default engine dependency (if not included in patternlab-node)
     - namespaced config
     - basic namespaced grunt tasks
     - styleguidekit-assets-default
     - starterkit-mustache-* support
   - edition-node-gulp
     - patternlab-node as dependency
+    - patternengine-node-mustache as a default engine dependency (if not included in patternlab-node)
     - namespaced config
     - basic namespaced gulp tasks
     - styleguidekit-assets-default
