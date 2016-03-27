@@ -18,7 +18,7 @@ The following is our attempt to forecast future development. Please provide feed
     - basic namespaced grunt tasks
     - styleguidekit-assets-default
     - starterkit-mustache-* support
-  - edition-node-gulp
+  - **IN PROGRESS** [edition-node-gulp](https://github.com/pattern-lab/edition-node-gulp)
     - patternlab-node as dependency
     - patternengine-node-mustache as a default engine dependency (if not included in patternlab-node)
     - namespaced config
