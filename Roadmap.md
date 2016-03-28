@@ -19,12 +19,12 @@ The following is our attempt to forecast future development. Please provide feed
     - styleguidekit-assets-default
     - starterkit-mustache-* support
   - **IN PROGRESS** [edition-node-gulp](https://github.com/pattern-lab/edition-node-gulp)
-    - patternlab-node as dependency
-    - patternengine-node-mustache as a default engine dependency (if not included in patternlab-node)
-    - namespaced config
-    - basic namespaced gulp tasks
-    - styleguidekit-assets-default
-    - starterkit-mustache-* support
+    - [x] patternlab-node as dependency
+    - [ ] patternengine-node-mustache as a default engine dependency (if not included in patternlab-node)
+    - [x] namespaced config
+    - [x] basic namespaced gulp tasks
+    - [ ] **IN PROGRESS** styleguidekit-assets-default | @bmuenzenmeyer
+    - [ ] starterkit-mustache-* support
 - [ ] ADD Figure out how to hook into the [styleguidekit-assets-default](https://github.com/pattern-lab/styleguidekit-assets-default) and [starterkit-mustache-default](https://github.com/pattern-lab/starterkit-mustache-default)
 - [ ] [Show "CSS" and "JS" tabs in code section](https://github.com/pattern-lab/patternlab-node/issues/113)
 - [ ] ADD: Official demo version off of github pages branch?
