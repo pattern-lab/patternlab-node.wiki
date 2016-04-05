@@ -7,6 +7,12 @@ WIP on `dev` not yet released
 
 -->
 
+###### [v1.2.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.2.2)
+April 4th, 2016
+- [x] FIX: [Underscored Patterns are being built on the UI](https://github.com/pattern-lab/patternlab-node/issues/300) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v1.2.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.2.1)
 March 27th, 2016
 - [x] FIX: [Remove extra '>' from body tag](https://github.com/pattern-lab/patternlab-node/pull/294) | @tannerhodges
