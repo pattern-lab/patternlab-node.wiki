@@ -1,11 +1,8 @@
-<!--###### vX.X.X
+###### vX.X.X
 WIP on `dev` not yet released
-- 
-
+- [x] CHG: [Improvements to paramtoJson](https://github.com/pattern-lab/patternlab-node/pull/293) | @e2tha-e
 
 <h2></h2>
-
--->
 
 ###### [v1.2.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.2.2)
 April 4th, 2016
