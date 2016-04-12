@@ -1,6 +1,7 @@
 ###### vX.X.X
 WIP on `dev` not yet released
 - [x] CHG: [Improvements to paramtoJson](https://github.com/pattern-lab/patternlab-node/pull/293) | @e2tha-e
+- [x] ADD: [Test to show support for #145 - Support HTML entities within pattern parameters](https://github.com/pattern-lab/patternlab-node/pull/307) | @james-nash
 
 <h2></h2>
 
