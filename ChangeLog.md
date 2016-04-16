@@ -2,6 +2,7 @@
 WIP on `dev` not yet released
 - [x] CHG: [Improvements to paramtoJson](https://github.com/pattern-lab/patternlab-node/pull/293) | @e2tha-e
 - [x] ADD: [Test to show support for #145 - Support HTML entities within pattern parameters](https://github.com/pattern-lab/patternlab-node/pull/307) | @james-nash
+- [x] FIX: [Pattern States Should Always Inherit to Consuming Patterns, Not Just When The Consuming Pattern Has a State](https://github.com/pattern-lab/patternlab-node/issues/313) | @bmuenzenmeyer via Jesse
 
 <h2></h2>
 
