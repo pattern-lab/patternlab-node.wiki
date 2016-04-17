@@ -17,7 +17,7 @@ If running Pattern Lab Node as a [dependency](https://github.com/pattern-lab/pat
 * Gulpfile\Gruntfile changes occurred in [v1.1.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.0) and [v1.1.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.2). Check out the diffs if you need to merge your configuration.
 
 ##### Addenda:
-
+* Upgrading to [v.1.3.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.3.0_ requires a new dependency, so make sure to run `npm update` or `npm install` to get JSON5.
 * Upgrading to [v1.2.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.2.0) includes a bunch of file re-arranging, and therefore it's more important than ever to take a fresh copy of the source code. Here's the [whole diff](https://github.com/pattern-lab/patternlab-node/pull/290/files). Notable changes, if you should attempt to merge manually:
   * Renaming `config.json` to `patternlab-config.json`
   * Migration of `./source/_patternlab-files/*` to locations under `./core/`
