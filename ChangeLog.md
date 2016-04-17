@@ -1,5 +1,10 @@
-###### vX.X.X
+<!--###### vX.X.X
 WIP on `dev` not yet released
+
+<h2></h2>-->
+
+###### [v1.3.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.3.0)
+April 16th, 2016
 - [x] CHG: [Improvements to paramtoJson](https://github.com/pattern-lab/patternlab-node/pull/293) | @e2tha-e
 - [x] ADD: [Test to show support for #145 - Support HTML entities within pattern parameters](https://github.com/pattern-lab/patternlab-node/pull/307) | @james-nash
 - [x] FIX: [Pattern States Should Always Inherit to Consuming Patterns, Not Just When The Consuming Pattern Has a State](https://github.com/pattern-lab/patternlab-node/issues/313) | @bmuenzenmeyer via Jesse
