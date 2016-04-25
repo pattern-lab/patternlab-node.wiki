@@ -1,7 +1,14 @@
 <!--###### vX.X.X
 WIP on `dev` not yet released
+<h2></h2>
+-->
 
-<h2></h2>-->
+###### v1.X.X
+WIP on `dev` not yet released
+- [x] FIX: [View all pages are not completely rendered](https://github.com/pattern-lab/patternlab-node/pull/323) | @hinok
+
+
+<h2></h2>
 
 ###### [v1.3.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.3.0)
 April 16th, 2016
