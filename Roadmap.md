@@ -23,7 +23,7 @@ The following is our attempt to forecast future development. Please provide feed
     - [x] namespaced config
     - [x] basic namespaced gulp tasks
     - [ ] **IN PROGRESS** styleguidekit-assets-default | @bmuenzenmeyer
-    - [ ] starterkit-mustache-* support
+    - [x] starterkit-mustache-* support
 - [ ] [Show "CSS" and "JS" tabs in code section](https://github.com/pattern-lab/patternlab-node/issues/113)
 - [ ] ADD: Official demo version off of github pages branch?
 
