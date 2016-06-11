@@ -4,36 +4,33 @@ WIP on `dev` not yet released
 -->
 
 ###### v2.0.0-alpha - [relevant pull request](https://github.com/pattern-lab/patternlab-node/pull/361)
-- ADD: Template rendering extracted into Pattern Engines | @geoffp
+WIP on `dev` not yet released
+- [x] ADD: Template rendering extracted into Pattern Engines | @geoffp
   - Mustache Engine | @geoffp
   - Handlebars Engine | @geoffp
   - Underscore Engine | @geoffp
   - Twig Engine | @geoffp
-- ADD: Patterns engines are searched for alongside core and the consumer (usually an edition) | @geoffp
-- CHG: Improved pattern object, with a better constructor and engine interface| @geoffp
-- CHG: Moved utility functions into their own file | @geoffp
-- CHG: Refactor UI builder into its own file | @geoffp
-- DEL: Removed all styleguide code | @bmuenzenmeyer
-- DEL: Removed all `public/` code | @bmuenzenmeyer
-- DEL: Removed all `source/` code | @bmuenzenmeyer
-- DEL: Removed gulp and grunt CLI tasks in favor of editions| @bmuenzenmeyer
-- CHG: Massive Refactor from pattern.key to pattern.patternPartial to align with styleguide-assets-default | @bmuenzenmeyer
-- CHG: Refactor UI navigation to align with styleguide-assets-default | @bmuenzenmeyer
-- CHG: Refactor lineage to align with styleguide-assets-default | @bmuenzenmeyer
-- CHG: Refactor patternName to align with styleguide-assets-default | @bmuenzenmeyer
-- CHG: Refactor expected location of meta patterns to align with stylguide-assets-default | @bmuenzenmeyer
-- ADD: Enhance annotations to support `.md` | @bmuenzenmeyer
-- ADD: Support `.md` pattern descriptions | @bmuenzenmeyer
-- ADD: Support starterkits | @bmuenzenmeyer
-- ADD: Support pattern breadcrumbs | @bmuenzenmeyer
-- ADD: Better error handling around expected files / engines | @bmuenzenmeyer & @geoffp
-- CHG: Hopefully improve cross-platform support by always using Node API for pathing | @bmuenzenmeyer & @geoffp
-- FIX: countless bugs! | @bmuenzenmeyer & @geoffp
-
-###### v1.X.X
-WIP on `dev` not yet released
-- [x] FIX: [View all pages are not completely rendered](https://github.com/pattern-lab/patternlab-node/pull/323) | @hinok
-
+- [x] ADD: Patterns engines are searched for alongside core and the consumer (usually an edition) | @geoffp
+- [x] CHG: Improved pattern object, with a better constructor and engine interface| @geoffp
+- [x] CHG: Moved utility functions into their own file | @geoffp
+- [x] CHG: Refactor UI builder into its own file | @geoffp
+- [x] DEL: Removed all styleguide code | @bmuenzenmeyer
+- [x] DEL: Removed all `public/` code | @bmuenzenmeyer
+- [x] DEL: Removed all `source/` code | @bmuenzenmeyer
+- [x] DEL: Removed gulp and grunt CLI tasks in favor of editions| @bmuenzenmeyer
+- [x] CHG: Massive Refactor from pattern.key to pattern.patternPartial to align with styleguide-assets-default | @bmuenzenmeyer
+- [x] CHG: Refactor UI navigation to align with styleguide-assets-default | @bmuenzenmeyer
+- [x] CHG: Refactor lineage to align with styleguide-assets-default | @bmuenzenmeyer
+- [x] CHG: Refactor patternName to align with styleguide-assets-default | @bmuenzenmeyer
+- [x] CHG: Refactor expected location of meta patterns to align with stylguide-assets-default | @bmuenzenmeyer
+- [x] ADD: Enhance annotations to support `.md` | @bmuenzenmeyer
+- [x] ADD: Support `.md` pattern descriptions | @bmuenzenmeyer
+- [x] ADD: Support starterkits | @bmuenzenmeyer
+- [x] ADD: Support pattern breadcrumbs | @bmuenzenmeyer
+- [x] ADD: Better error handling around expected files / engines | @bmuenzenmeyer & @geoffp
+- [x] CHG: Hopefully improve cross-platform support by always using Node API for pathing | @bmuenzenmeyer & @geoffp
+- [x] FIX: countless bugs! | @bmuenzenmeyer & @geoffp
+- [x] FIX: [View all pages are not completely rendered](https://github.com/pattern-lab/patternlab-node/pull/323) | reported on 1.X by @hinok - fixed manually
 
 <h2></h2>
 
