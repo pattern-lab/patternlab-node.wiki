@@ -1,10 +1,12 @@
 [ChangeLog](https://github.com/pattern-lab/patternlab-node/wiki/ChangeLog) 
 
+[Upgrade Instructions](https://github.com/pattern-lab/patternlab-node/wiki/Upgrading)
+
 [Roadmap](https://github.com/pattern-lab/patternlab-node/wiki/Roadmap)
 
-[Running Pattern Lab Node as a Dependency](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
+[Running Against Local Core](https://github.com/pattern-lab/patternlab-node/wiki/Running-an-Edition-Against-Local-Core)
 
-[Upgrade Instructions](https://github.com/pattern-lab/patternlab-node/wiki/Upgrading)
+**Deprecated:** [Running Pattern Lab Node as a Dependency](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
 
 [Windows Issues with Node](https://github.com/pattern-lab/patternlab-node/wiki/Windows-Issues)
 
