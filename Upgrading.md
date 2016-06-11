@@ -2,15 +2,31 @@
 
 To upgrade the Node version of Pattern Lab do the following:
 
+## 2.X Instructions
+
 It's highly recommended to use an [edition](https://github.com/pattern-lab?utf8=%E2%9C%93&query=edition-node) of Pattern Lab Node, which comes prepackaged with all dependencies, including this core library, and should enable simple core library upgrades.
 
 To upgrade an edition, assuming no major changes have occurred, run:
 
 `npm update`
 
+There is no automated upgrade path from Pattern Lab `1.X` to `2.X`.
 
-# 1.X Instructions Below
+### Upgrading from Pattern Lab 1.X to 2.X
 
+1. Install an [edition](https://github.com/pattern-lab?utf8=%E2%9C%93&query=edition-node) of Pattern Lab Node
+2. Move the following files:
+
+  * 1.X `source/*` to 2.X `source/`
+  * 1.X `source/_patterns/00-atoms/00-meta/` to 2.X `source/_meta/` (you can then delete these from `source/_patterns` 
+  * 1.X `source/_data/annotations.js` to 2.X `source/_annotations/`
+3. Remap the paths configured in the edition's `patternlab-config.json` file with yours, if needed.
+
+Any problems, please [open an issue](https://github.com/pattern-lab/patternlab-node/issues/new)
+
+## 1.X Instructions
+
+_1.X is no longer supported._
 
 1. **Important:** Make a back-up of `source/` and `patternlab-config.json` and your `Gruntfile`|`Gulpfile`. 
 2. [Download the latest release](https://github.com/pattern-lab/patternlab-node/releases) of the Node version of Pattern Lab and run `npm install` from your project directory, or use `npm update patternlab-node` if you originally [installed](/docs/node/installation.html) Pattern Lab via `npm.`
