@@ -1,4 +1,4 @@
-## Configuration Options
+## WIP
 
 ### Further Configuration
 
