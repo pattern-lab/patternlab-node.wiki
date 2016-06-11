@@ -2,6 +2,16 @@
 
 To upgrade the Node version of Pattern Lab do the following:
 
+It's highly recommended to use an [edition](https://github.com/pattern-lab?utf8=%E2%9C%93&query=edition-node) of Pattern Lab Node, which comes prepackaged with all dependencies, including this core library, and should enable simple core library upgrades.
+
+To upgrade an edition, assuming no major changes have occurred, run:
+
+`npm update`
+
+
+# 1.X Instructions Below
+
+
 1. **Important:** Make a back-up of `source/` and `patternlab-config.json` and your `Gruntfile`|`Gulpfile`. 
 2. [Download the latest release](https://github.com/pattern-lab/patternlab-node/releases) of the Node version of Pattern Lab and run `npm install` from your project directory, or use `npm update patternlab-node` if you originally [installed](/docs/node/installation.html) Pattern Lab via `npm.`
 3. Restore files in `source/` and `patternlab-config.json` if needed.
@@ -16,7 +26,7 @@ If you encounter trouble - make sure your npm devDependencies are up to date. As
 If running Pattern Lab Node as a [dependency](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
 * Gulpfile\Gruntfile changes occurred in [v1.1.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.0) and [v1.1.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.2). Check out the diffs if you need to merge your configuration.
 
-##### Addenda:
+##### 1.X Addenda:
 * Upgrading to [v.1.3.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.3.0_ requires a new dependency, so make sure to run `npm update` or `npm install` to get JSON5.
 * Upgrading to [v1.2.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.2.0) includes a bunch of file re-arranging, and therefore it's more important than ever to take a fresh copy of the source code. Here's the [whole diff](https://github.com/pattern-lab/patternlab-node/pull/290/files). Notable changes, if you should attempt to merge manually:
   * Renaming `config.json` to `patternlab-config.json`
