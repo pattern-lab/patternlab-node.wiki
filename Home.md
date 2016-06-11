@@ -4,6 +4,8 @@
 
 [Roadmap](https://github.com/pattern-lab/patternlab-node/wiki/Roadmap)
 
+[Configuration](https://github.com/pattern-lab/patternlab-node/wiki/Configuration)
+
 [Working with StarterKits](https://github.com/pattern-lab/patternlab-node/wiki/Importing-Starterkits)
 
 [Running Against Local Core](https://github.com/pattern-lab/patternlab-node/wiki/Running-an-Edition-Against-Local-Core)
