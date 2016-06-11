@@ -12,8 +12,8 @@
 
 [Running Against Local Core](https://github.com/pattern-lab/patternlab-node/wiki/Running-an-Edition-Against-Local-Core)
 
-**Deprecated:** [Running Pattern Lab Node as a Dependency](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
-
 [Windows Issues with Node](https://github.com/pattern-lab/patternlab-node/wiki/Windows-Issues)
 
 [Known Issues & Deviations from PL PHP](https://github.com/pattern-lab/patternlab-node/wiki/Known-Issues-&-Deviations-from-Pattern-Lab-PHP)
+
+**Deprecated:** [Running Pattern Lab Node as a Dependency](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
