@@ -23,7 +23,7 @@ To import the starterkit, execute the following commands from a prompt:
 
 ``` bash
 npm install [starterkit-name]
-gulp patternlab:starterkit-load --kit=[starterkit-name]
+gulp patternlab:loadstarterkit --kit=[starterkit-name]
 ```
 where [starterkit-name] is the name of the starterkit.
 
