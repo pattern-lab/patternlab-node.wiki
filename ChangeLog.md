@@ -1,9 +1,16 @@
-<!--###### vX.X.X
+<!--
+###### vX.X.X
 WIP on `dev` not yet released
 <h2></h2>
--->
+--> 
 
-###### v2.0.0-alpha - [relevant pull request](https://github.com/pattern-lab/patternlab-node/pull/361)
+###### v2.0.0-alpha2
+WIP on `dev` not yet released
+- [X] CHG: Added callback hooks to build and buildPatterns methods
+- [x] CHG: More explicitly deleting `paths.public.patterns/` when told to do so 
+<h2></h2>
+
+###### [v2.0.0-alpha](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.0-alpha) - [relevant pull request](https://github.com/pattern-lab/patternlab-node/pull/361)
 WIP on `dev` not yet released
 - [x] ADD: Template rendering extracted into Pattern Engines | @geoffp
   - Mustache Engine | @geoffp
