@@ -15,7 +15,7 @@ June 20th, 2016
 <h2></h2>
 
 ###### [v2.0.0-alpha](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.0-alpha) - [relevant pull request](https://github.com/pattern-lab/patternlab-node/pull/361)
-WIP on `dev` not yet released
+June 11th, 2016
 - [x] ADD: Template rendering extracted into Pattern Engines | @geoffp
   - Mustache Engine | @geoffp
   - Handlebars Engine | @geoffp
