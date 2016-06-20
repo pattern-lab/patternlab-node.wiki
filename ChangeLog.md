@@ -4,14 +4,14 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.0.0-alpha2
+###### [v2.0.0-alpha2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.0-alpha.2)
 WIP on `dev` not yet released
 - [X] CHG: Added callback hooks to build and buildPatterns methods
 - [x] CHG: More explicitly deleting `paths.public.patterns/` when told to do so 
 - [x] ADD: [Support a clean option when loading starterkits](https://github.com/pattern-lab/patternlab-node/pull/367) | @bmuenzenmeyer - note, this feature seems a bit buggy. feedback welcome
 - [X] FIX: [Support expanding link.patterPartial links inside listitems.json](https://github.com/pattern-lab/patternlab-node/pull/369) | @bmuenzenmeyer
-- [ ] DEL: [Remove baseUrl](https://github.com/pattern-lab/patternlab-node/issues/365) | @bmuenzenmeyer
-- [ ] ADD: [Core spec enhancements: `defaultPattern` and `defaultShowPatternInfo` config options](https://github.com/pattern-lab/patternlab-node/commit/49538bd93bd6cd0281dbdb1c3d7d8139fd0ce5f4) | @bmuenzenmeyer
+- [x] DEL: [Remove baseUrl](https://github.com/pattern-lab/patternlab-node/issues/365) | @bmuenzenmeyer
+- [x] ADD: [Core spec enhancements: `defaultPattern` and `defaultShowPatternInfo` config options](https://github.com/pattern-lab/patternlab-node/commit/49538bd93bd6cd0281dbdb1c3d7d8139fd0ce5f4) | @bmuenzenmeyer
 <h2></h2>
 
 ###### [v2.0.0-alpha](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.0-alpha) - [relevant pull request](https://github.com/pattern-lab/patternlab-node/pull/361)
