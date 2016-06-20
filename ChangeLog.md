@@ -5,7 +5,7 @@ WIP on `dev` not yet released
 --> 
 
 ###### [v2.0.0-alpha2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.0-alpha.2)
-WIP on `dev` not yet released
+June 20th, 2016
 - [X] CHG: Added callback hooks to build and buildPatterns methods
 - [x] CHG: More explicitly deleting `paths.public.patterns/` when told to do so 
 - [x] ADD: [Support a clean option when loading starterkits](https://github.com/pattern-lab/patternlab-node/pull/367) | @bmuenzenmeyer - note, this feature seems a bit buggy. feedback welcome
