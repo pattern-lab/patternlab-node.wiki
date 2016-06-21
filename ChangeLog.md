@@ -4,6 +4,14 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### [v2.0.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.0)
+June 21st, 2016
+
+- [X] ADD: [Better error handling around JSON](https://github.com/pattern-lab/patternlab-node/commit/b7797c78fe7ddf1ba85ec744d8589976730c4da4) | @bmuenzenmeyer 
+- [X] ADD: [Support patternBreadcrumb as object](https://github.com/pattern-lab/patternlab-node/commit/29438741a9c318e87516e87f9fc68d8d35f18d78) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v2.0.0-alpha2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.0-alpha.2)
 June 20th, 2016
 - [X] CHG: Added callback hooks to build and buildPatterns methods
