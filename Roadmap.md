@@ -3,7 +3,8 @@ The following is our attempt to forecast future development. Please provide feed
 
 ## v2.1.X (upcoming / future)
 - [ ] **IN PROGRESS**: Release all pattern engines as individual repositories
-- [ ] **IN PROGRESS** [edition-node-gulp](https://github.com/pattern-lab/edition-node-gulp)
+- [x]  [edition-node-gulp](https://github.com/pattern-lab/edition-node-gulp)
+- [x]  [edition-node-grunt](https://github.com/pattern-lab/edition-node-grunt)
 - [ ] ADD: Official demo version off of github pages branch?
 
 ## v1.X.X Things to resolve now that 2.0.0 is out 
