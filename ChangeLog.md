@@ -4,14 +4,12 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.X.X
-WIP on `dev` not yet released
+###### [v2.0.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.1)
+June 26th, 2016
 
 - [X] DEL: [Removed the media query hunter as not on spec](https://github.com/pattern-lab/patternlab-node/pull/372) | @james-nash
 
 <h2></h2>
-
-
 
 ###### [v2.0.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.0)
 June 21st, 2016
