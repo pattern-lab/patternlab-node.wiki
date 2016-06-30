@@ -8,6 +8,7 @@ The following is our attempt to forecast future development. Please provide feed
 ## v2.X.X (upcoming / future)
 - [ ] ADD: [Support foo.json files inside _data/ that are not listitems.json to be added to the global data object](Implement Pattern Subtype Documentation](https://github.com/pattern-lab/patternlab-node/issues/365)
 - [ ] ADD: [Implement post_install option that loads installed starterkit right away](https://github.com/pattern-lab/patternlab-node/issues/362)
+- [ ] ADD: [Support .yaml data in addition to .json](https://github.com/pattern-lab/patternlab-node/issues/349)
 
 
 ## v1.X.X Things to resolve now that 2.0.0 is out 
