@@ -9,7 +9,6 @@ The following is our attempt to forecast future development. Please provide feed
 
 ## v1.X.X Things to resolve now that 2.0.0 is out 
 - [ ] **In Review** FIX: [Patterns with Pattern Parameters Cannot Be Overwritten Downstream](https://github.com/pattern-lab/patternlab-node/pull/277)
-- [ ] ADD: [Pattern Lab has no useful error messages for missing meta patterns](https://github.com/pattern-lab/patternlab-node/issues/310)
 - [ ] FIX: [Fix #176 infinite reload when index.html is used and custom public/ folder](https://github.com/pattern-lab/patternlab-node/pull/309)
 
 ## Unprioritized Enhancements / Ideas
