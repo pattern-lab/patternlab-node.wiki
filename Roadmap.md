@@ -5,7 +5,7 @@ The following is our attempt to forecast future development. Please provide feed
 - [ ] ADD: [Implement Pattern Subtype Documentation](https://github.com/pattern-lab/patternlab-node/issues/360)
 - [ ] ADD: [EPIC: Implement Improved Pattern Metadata Parsing](https://github.com/pattern-lab/patternlab-node/issues/376)
 
-## v2.1.X (upcoming / future)
+## v2.X.X (upcoming / future)
 - [ ] ADD: [Support foo.json files inside _data/ that are not listitems.json to be added to the global data object](Implement Pattern Subtype Documentation](https://github.com/pattern-lab/patternlab-node/issues/365)
 - [ ] ADD: [Implement post_install option that loads installed starterkit right away](https://github.com/pattern-lab/patternlab-node/issues/362)
 
