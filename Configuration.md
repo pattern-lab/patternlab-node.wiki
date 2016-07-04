@@ -64,25 +64,16 @@ The current selection is as follows.
 ```
 
 ##### Pattern States
-You can set the state of a pattern by including its patternPartial, such as `atoms-colors`, in the `patternStates` object in `patternlab-config.json`, along with a style defined inside `patternStateCascade`. The default styles are `inprogress` (orange), in `inreview` (yellow), and `complete` (green).
-```
-"patternStates": {
-	"atoms-colors" : "complete",
-	"molecules-primary-nav" : "inreview",
-	"organisms-header" : "inprogress"
-}
-```
+You can set the state of a pattern by writing to a `state` frontmatter key inside each pattern's optional companion markdown file. States are defined in `patternlab-config.json`, inside the `patternStateCascade` object. The default styles are `inprogress` (orange), in `inreview` (yellow), and `complete` (green).
 
 Note that patterns inherit the lowest common denominator pattern state of their lineage.
-Consider:
+Consider the following patterns:
+
 ```
-"patternStates": {
-  "molecules-single-comment" : "complete",
-  "organisms-sticky-comment" : "inreview",
+  "organisms-global-nav" : "inreview",
   "templates-article" : "complete"
-}
 ```
-In this case, `templates-article` will display `inreview` since it inherits `organisms-sticky-comment`
+In this case, `templates-article` will display `inreview` since it inherits `organisms-global-nav`
 
 The `patternStateCascade` array is important in that the order is hierarchical.
 The default is below:
