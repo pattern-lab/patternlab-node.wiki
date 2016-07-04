@@ -4,7 +4,7 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### [v2.1.0]()
+###### [v2.1.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.1.0)
 July 3rd, 2016
 
 - [x] ADD: [More shields for the README](https://github.com/pattern-lab/patternlab-node/commit/a525628fa8d442759f18bd02808bc1445acb39fa) | @bmuenzenmeyer
