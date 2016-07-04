@@ -4,6 +4,15 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### [v2.1.0]()
+July 3rd, 2016
+
+- [x] ADD: [More shields for the README](https://github.com/pattern-lab/patternlab-node/commit/a525628fa8d442759f18bd02808bc1445acb39fa) | @bmuenzenmeyer
+- [x] CHG: [Refactored frontmatter / markdown parser into a shared library](https://github.com/pattern-lab/patternlab-node/commit/80c28e8d2cc08929c97e6240deabe47c739d35ab) | @bmuenzenmeyer
+- [X] ADD: [Parse patternState out of pattern.md frontmatter](https://github.com/pattern-lab/patternlab-node/commit/80c28e8d2cc08929c97e6240deabe47c739d35ab) | @bmuenzenmeyer
+- [X] WARN: [Added deprecation warning of old patternStates configuration](https://github.com/pattern-lab/patternlab-node/commit/9a33208affd25d959e7b7ffcbe8a328dc6aa2400) | @bmuenzenmeyer
+- [X] ADD: [Broke out patternengine-node-mustache tests into own file](https://github.com/pattern-lab/patternlab-node/commit/92b70538edca19d742aa387115f9dd74ed1d21af) in attempt to fix better cover a fix for #377 | @bmuenzenmeyer
+
 ###### [v2.0.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.1)
 June 26th, 2016
 
