@@ -23,6 +23,8 @@ July 3rd, 2016
 - [X] WARN: [Added deprecation warning of old patternStates configuration](https://github.com/pattern-lab/patternlab-node/commit/9a33208affd25d959e7b7ffcbe8a328dc6aa2400) | @bmuenzenmeyer
 - [X] ADD: [Broke out patternengine-node-mustache tests into own file](https://github.com/pattern-lab/patternlab-node/commit/92b70538edca19d742aa387115f9dd74ed1d21af) in attempt to fix better cover a fix for #377 | @bmuenzenmeyer
 
+<h2></h2>
+
 ###### [v2.0.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.0.1)
 June 26th, 2016
 
