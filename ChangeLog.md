@@ -4,6 +4,14 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### [v2.1.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.1.1)
+July 6th, 2016
+
+- [X] FIX: [Markdown & frontmatter parsing improvements](https://github.com/pattern-lab/patternlab-node/pull/382)
+  - Parses markdown even when no frontmatter exists 
+  - No longer attempts to strip quotes from frontmatter values
+  - Unit test coverage
+
 ###### [v2.1.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.1.0)
 July 3rd, 2016
 
