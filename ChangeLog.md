@@ -12,6 +12,8 @@ July 6th, 2016
   - No longer attempts to strip quotes from frontmatter values
   - Unit test coverage
 
+<h2></h2>
+
 ###### [v2.1.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.1.0)
 July 3rd, 2016
 
