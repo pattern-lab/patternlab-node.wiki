@@ -64,40 +64,8 @@ The current selection is as follows.
 ```
 
 ##### Pattern States
-You can set the state of a pattern by writing to a `state` frontmatter key inside each pattern's optional companion markdown file. States are defined in `patternlab-config.json`, inside the `patternStateCascade` object. The default styles are `inprogress` (orange), in `inreview` (yellow), and `complete` (green).
 
-Note that patterns inherit the lowest common denominator pattern state of their lineage.
-Consider the following patterns:
-
-```
-  "organisms-global-nav" : "inreview",
-  "templates-article" : "complete"
-```
-In this case, `templates-article` will display `inreview` since it inherits `organisms-global-nav`
-
-The `patternStateCascade` array is important in that the order is hierarchical.
-The default is below:
-
-```
-"patternStateCascade": ["inprogress", "inreview", "complete"],
-```
-
-which correspond to classes one could define inside `./css/pattern-scaffolding.scss`
-
-```
-/* pattern states */
-.inprogress:before {
-  color: #FF4136 !important;
-}
-
-.inreview:before {
-  color: #FFCC00 !important;
-}
-
-.complete:before {
-  color: #2ECC40 !important;
-}
-```
+See [Pattern State Documentation on patternlab.io](http://patternlab.io/docs/pattern-states.html#node)
 
 ##### Pattern Export
 `patternlab-config.json` also has two properties that work together to export completed patterns for use in a production environment. Provide an array of patternPartials and an output directory. Pattern Lab doesn't ship with any pattern export keys, but the default directory is `"./pattern_exports/"` created inside the install directory.
