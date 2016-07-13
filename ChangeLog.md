@@ -4,6 +4,16 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### [v2.2.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.2.0)
+July 13th, 2016
+
+- [X] ADD: [Initial support for Pattern Subtype Documentation Markdown](https://github.com/pattern-lab/patternlab-node/pull/390/commits/e0b62e4a37f6e14cb77c30cebdc6f8d0b5c6ebc4) | @bmuenzenmeyer
+  - Does not yet display on main styleguide screen
+- [x] FIX: [Fix issue with annotations not parsing correctly if already valid json](https://github.com/pattern-lab/patternlab-node/pull/390/commits/e9ed6a1afb4b47564486bf219176bd93b1ece168) | @bmuenzenmeyer
+- [X] DEL: [Remove an unused dependency](https://github.com/pattern-lab/patternlab-node/pull/390/commits/e0b62e4a37f6e14cb77c30cebdc6f8d0b5c6ebc4) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v2.1.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.1.1)
 July 6th, 2016
 
