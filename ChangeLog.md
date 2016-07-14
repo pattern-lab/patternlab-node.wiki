@@ -4,6 +4,15 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### v2.X.X
+WIP on `dev` not yet released
+
+- [X] ADD: [Parse _annotations/*.md files into a single annotations array](https://github.com/pattern-lab/patternlab-node/pull/387) | @stevemartin
+
+<h2></h2>
+
+
+
 ###### [v2.2.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.2.0)
 July 13th, 2016
 
