@@ -4,11 +4,11 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.X.X
-WIP on `dev` not yet released
+###### [v2.2.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.2.1)
+July 18th, 2016
 
 - [X] ADD: [Parse _annotations/*.md files into a single annotations array](https://github.com/pattern-lab/patternlab-node/pull/387) | @stevemartin
-- [X] FIX: [](https://github.com/pattern-lab/patternlab-node/pull/397) | @geoffp
+- [X] FIX: [styleguideExcludes excludes pattern folders from navigation](https://github.com/pattern-lab/patternlab-node/pull/397) | @geoffp
 
 <h2></h2>
 
