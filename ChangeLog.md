@@ -4,6 +4,13 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### v2.X.X
+WIP on `dev` not yet released
+
+- [X] FIX: [Allow Pattern Groups (atoms, molecules, etc...) to not be Prefixed with Two Integers and a Hyphen](https://github.com/pattern-lab/patternlab-node/commit/c35e4babbeb10ab9ad758dc13014c4cf0d4f76e1) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v2.2.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.2.1)
 July 18th, 2016
 
