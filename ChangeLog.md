@@ -10,6 +10,7 @@ WIP on `dev` not yet released
 - [X] FIX: [Allow Pattern Groups (atoms, molecules, etc...) to not be Prefixed with Two Integers and a Hyphen](https://github.com/pattern-lab/patternlab-node/commit/c35e4babbeb10ab9ad758dc13014c4cf0d4f76e1) | @bmuenzenmeyer
 - [x] ADD: [Parse _data/*.json files into a single data object, excluding listitems.json](https://github.com/pattern-lab/patternlab-node/pull/400) | @stevemartin
 - [x] ADD: [Configurable output file suffixes](https://github.com/pattern-lab/patternlab-node/pull/401) | @bmuenzenmeyer
+- [x] FIX: [Remove a typo](https://github.com/pattern-lab/patternlab-node/pull/403/commits/881737b0d86cdb45f3a73de5b05c39b225632c62) | @e2tha-e
 
 <h2></h2>
 
