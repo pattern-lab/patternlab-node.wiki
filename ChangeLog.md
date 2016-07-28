@@ -8,6 +8,7 @@ WIP on `dev` not yet released
 WIP on `dev` not yet released
 
 - [x] FIX: [Cachebuster not outputting on view-all pages](https://github.com/pattern-lab/edition-node-gulp/issues/56) | @bmuenzenmeyer, reported by @brianjhanson
+- [X] FIX: [Error Parsing link.patterns inside `.json`](https://github.com/pattern-lab/patternlab-node/issues/409) | @bmuenzenmeyer
 
 <h2></h2>
 
