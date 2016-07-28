@@ -4,8 +4,15 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### [v2.3.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.3.0))
+###### v2.3.1
 WIP on `dev` not yet released
+
+- [x] FIX: [Cachebuster not outputting on view-all pages](https://github.com/pattern-lab/edition-node-gulp/issues/56) | @bmuenzenmeyer, reported by @brianjhanson
+
+<h2></h2>
+
+###### [v2.3.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.3.0)
+Jul 25th, 2016
 
 - [X] FIX: [Allow Pattern Groups (atoms, molecules, etc...) to not be Prefixed with Two Integers and a Hyphen](https://github.com/pattern-lab/patternlab-node/commit/c35e4babbeb10ab9ad758dc13014c4cf0d4f76e1) | @bmuenzenmeyer
 - [x] ADD: [Parse _data/*.json files into a single data object, excluding listitems.json](https://github.com/pattern-lab/patternlab-node/pull/400) | @stevemartin
