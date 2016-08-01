@@ -27,6 +27,15 @@ gulp patternlab:loadstarterkit --kit=[starterkit-name]
 ```
 where [starterkit-name] is the name of the starterkit.
 
+so... a complete example:
+
+``` bash
+npm install starterkit-mustache-demo
+gulp patternlab:loadstarterkit --kit=starterkit-mustache-demo
+```
+
+
+
 **LOADING A STARTERKIT WILL OVERWRITE ANY MATCHES INSIDE `./source`**
 Users can pass another flag `--clean=true` to attempt to delete the contents of `./source`** prior to load.
 * Sometimes users will run into file permissions issues. It's recommended to run all command prompts as administrator if you can.
