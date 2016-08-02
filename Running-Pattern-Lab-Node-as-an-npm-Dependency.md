@@ -1,6 +1,6 @@
 ## Installing and running Pattern Lab Node as an npm dependency
 
-**Note** Following functionality was added in the [v1.1.0 Release](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.0) of Pattern Lab Node)
+**Note** Following functionality was added in the [v1.1.0 Release](https://github.com/pattern-lab/patternlab-node/releases/tag/v1.1.0) of Pattern Lab Node) and is no longer supported verbatim as described below.
 
 Often, Pattern Lab is used in conjunction with other design and development tools to create modular, pattern-driven designs. To these ends, Pattern Lab needs to be a reliable, durable dependency if it's to be incorporated into team workflows. 
 
