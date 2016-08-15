@@ -4,8 +4,8 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.4.0
-WIP on `dev` not yet released
+###### [v2.4.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.0)
+August 15th, 2016
 
 - [X] ADD: [Implement npm postinstall script that loads installed starterkit right away](https://github.com/pattern-lab/patternlab-node/issues/362) | @bmuenzenmeyer
 - [X] ADD: [Hide underscored directories from the navigation altogether](https://github.com/pattern-lab/patternlab-node/issues/408) | @e2tha-e
@@ -20,8 +20,6 @@ WIP on `dev` not yet released
 - [X] ADD: [Added an underscore unit test](https://github.com/pattern-lab/patternlab-node/pull/417) | @geoffp
 - [X] ADD: [Missing user-editable header / footer error handling](https://github.com/pattern-lab/patternlab-node/pull/420) | @geoffp
 - [X] FIX: [Remove dead code and correct upgrade instructions](https://github.com/pattern-lab/patternlab-node/issues/405) | @bmuenzenmeyer, reported by @josketres
-
-
 
 <h2></h2>
 
