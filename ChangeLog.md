@@ -4,11 +4,24 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.3.1
+###### v2.4.0
 WIP on `dev` not yet released
 
+- [X] ADD: [Implement npm postinstall script that loads installed starterkit right away](https://github.com/pattern-lab/patternlab-node/issues/362) | @bmuenzenmeyer
+- [X] ADD: [Hide underscored directories from the navigation altogether](https://github.com/pattern-lab/patternlab-node/issues/408) | @e2tha-e
+- [X] CHG: Rewrote `ui_builder.js` for more unit-testable, more maintainable structure. | @bmuenzenmeyer
+  - [Implement SubType Documentation](https://github.com/pattern-lab/patternlab-node/issues/360)
+  - **Known Issues**: [Subtype View all is not at the end of the menu](https://github.com/pattern-lab/patternlab-node/issues/423)
+  - **Please report** any issues you see with Pattern Lab frontend after upgrading.
+- [X] FIX: [Pattern markdown files with no description text render raw text into description field](https://github.com/pattern-lab/patternlab-node/issues/396) | @bmuenzenmeyer - includes `js-yaml` dependency for more robust annotation and frontmatter yaml parsing. Paves the way for [full yaml support](https://github.com/pattern-lab/patternlab-node/issues/349) soon!
 - [x] FIX: [Cachebuster not outputting on view-all pages](https://github.com/pattern-lab/edition-node-gulp/issues/56) | @bmuenzenmeyer, reported by @brianjhanson
 - [X] FIX: [Error Parsing link.patterns inside `.json`](https://github.com/pattern-lab/patternlab-node/issues/409) | @bmuenzenmeyer
+- [X] CHG: [Rename `findPartial` to `getPartial`](https://github.com/pattern-lab/patternlab-node/issues/407) | @e2tha-e
+- [X] ADD: [Added an underscore unit test](https://github.com/pattern-lab/patternlab-node/pull/417) | @geoffp
+- [X] ADD: [Missing user-editable header / footer error handling](https://github.com/pattern-lab/patternlab-node/pull/420) | @geoffp
+- [X] FIX: [Remove dead code and correct upgrade instructions](https://github.com/pattern-lab/patternlab-node/issues/405) | @bmuenzenmeyer, reported by @josketres
+
+
 
 <h2></h2>
 
