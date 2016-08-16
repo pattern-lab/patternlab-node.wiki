@@ -19,6 +19,8 @@ If you are using Pattern Lab Node 2.X.X, you may use `npm` to import any starter
 
 An example of a starterkit that meets these specs is [starterkit-mustache-demo](https://github.com/pattern-lab/starterkit-mustache-demo).
 
+#### Command Line
+
 To import the starterkit, execute the following commands from a prompt:
 
 ``` bash
@@ -34,7 +36,25 @@ npm install starterkit-mustache-demo
 gulp patternlab:loadstarterkit --kit=starterkit-mustache-demo
 ```
 
+#### `npm`
 
+A starterkit defined in an edition's `package.json` dependencies will be automatically loaded on `npm install`.
+Right now this feature only supported one starterkit. Here is a complete example dependencies object from a `package.json` file.
+
+```javascript
+  "dependencies": {
+    "browser-sync": "^2.11.2",
+    "gulp": "gulpjs/gulp#4.0",
+    "minimist": "^1.2.0",
+    "patternlab-node": "^2.0.0",
+    "starterkit-mustache-demo" : "^4.0.0",
+    "styleguidekit-assets-default": "^3.0.0",
+    "styleguidekit-mustache-default": "^3.0.0"
+  },
+```
+
+
+#### PSA 
 
 **LOADING A STARTERKIT WILL OVERWRITE ANY MATCHES INSIDE `./source`**
 Users can pass another flag `--clean=true` to attempt to delete the contents of `./source`** prior to load.
