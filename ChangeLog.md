@@ -5,12 +5,10 @@ WIP on `dev` not yet released
 --> 
 
 ###### [v2.4.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.1)
-August 16th, 2016 - on dev yet
+August 16th, 2016
 
 - [X] FIX: [loadstarterkit failed with "TypeError: Path must be a string.](https://github.com/pattern-lab/patternlab-node/issues/429) | @nilshartmann
-
-
-
+- [X] FIX: [Cannot navigate using data.links - again](https://github.com/pattern-lab/patternlab-node/issues/428) | @bmuenzenmeyer
 
 ###### [v2.4.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.0)
 August 15th, 2016
