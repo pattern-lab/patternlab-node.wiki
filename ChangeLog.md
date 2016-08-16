@@ -5,7 +5,7 @@ WIP on `dev` not yet released
 --> 
 
 ###### [v2.4.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.1)
-August 16th, 2016
+August 16th, 2016 - on dev yet
 
 - [X] FIX: [loadstarterkit failed with "TypeError: Path must be a string.](https://github.com/pattern-lab/patternlab-node/issues/429) | @nilshartmann
 
