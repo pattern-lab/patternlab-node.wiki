@@ -8,6 +8,7 @@ WIP on `dev` not yet released
 WIP on `dev` not yet released
 
 - [X] FIX: [Fix regression with styleguideExcludes not rendering on the menu](https://github.com/pattern-lab/patternlab-node/pull/440) | @bmuenzenmeyer
+- [X] FIX: [Fix unstable file watches by making file writes synchronous](https://github.com/pattern-lab/patternlab-node/issues/439) | @bmuenzenmeyer
 
 <h2></h2>
 
