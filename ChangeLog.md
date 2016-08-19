@@ -9,6 +9,8 @@ WIP on `dev` not yet released
 
 - [X] FIX: [Fix regression with styleguideExcludes not rendering on the menu](https://github.com/pattern-lab/patternlab-node/pull/440) | @bmuenzenmeyer
 - [X] FIX: [Fix unstable file watches by making file writes synchronous](https://github.com/pattern-lab/patternlab-node/issues/439) | @bmuenzenmeyer
+- [X] FIX: [Tests for Underscore, Handlebars, and Twig fail](https://github.com/pattern-lab/patternlab-node/issues/438) | @bmuenzenmeyer
+- [X] ADD: [Added all patternengines as part of travis pre-install](https://github.com/pattern-lab/patternlab-node/commit/80c9c97c3392f0cec270107230e08bac9c010c81) | @bmuenzenmeyer
 
 <h2></h2>
 
