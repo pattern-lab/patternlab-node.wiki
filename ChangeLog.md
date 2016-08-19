@@ -4,14 +4,19 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### [v2.4.3](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.3)
+WIP on `dev` not yet released
+
+- [X] FIX: [Fix regression with styleguideExcludes not rendering on the menu](https://github.com/pattern-lab/patternlab-node/pull/440) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v2.4.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.2)
 August 17th, 2016
 
 - [X] FIX: [Better handle missing outputfile suffixes](https://github.com/pattern-lab/patternlab-node/issues/433) | @bmuenzenmeyer
 
 <h2></h2>
-
-
 
 ###### [v2.4.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.1)
 August 16th, 2016
