@@ -8,6 +8,7 @@ WIP on `dev` not yet released
 WIP on `dev` not yet released
 
 - [X] FIX: [Attempt to single-thread pattern lab builds and clean up between them](https://github.com/pattern-lab/patternlab-node/issues/450) | @bmuenzenmeyer
+- [X] CHG: [Support patternengine name rather than file extension in the template tab](https://github.com/pattern-lab/patternlab-node/issues/447) | @geoffp
 
 <h2></h2>
 
