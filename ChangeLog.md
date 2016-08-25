@@ -4,8 +4,8 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.4.4
-WIP on `dev` not yet released
+###### [v2.4.4](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.4)
+August 25th, 2016
 
 - [X] FIX: [Attempt to single-thread pattern lab builds and clean up between them](https://github.com/pattern-lab/patternlab-node/issues/450) | @bmuenzenmeyer
 - [X] CHG: [Support patternengine name rather than file extension in the template tab](https://github.com/pattern-lab/patternlab-node/issues/447) | @geoffp
