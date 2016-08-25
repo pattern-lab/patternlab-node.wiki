@@ -4,6 +4,13 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### v2.4.4
+WIP on `dev` not yet released
+
+- [X] FIX: [Attempt to single-thread pattern lab builds and clean up between them](https://github.com/pattern-lab/patternlab-node/issues/450) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v2.4.3](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.3)
 WIP on `dev` not yet released
 
