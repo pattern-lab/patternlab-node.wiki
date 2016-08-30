@@ -7,7 +7,10 @@ WIP on `dev` not yet released
 ###### vX.X.X
 WIP on `dev` not yet released
 
-- [X] FIX : [Typo in README](https://github.com/pattern-lab/patternlab-node/pull/454) | @jeremykenedy
+- [X] FIX: [Allow pattern includes and data within pattern meta/head and meta/foot](https://github.com/pattern-lab/patternlab-node/issues/410) | @bmuenzenmeyer
+- [X] FIX: [Pattern Type View All not working](https://github.com/pattern-lab/patternlab-node/issues/452) | @bmuenzenmeyer
+- [X] FIX: [Typo in README](https://github.com/pattern-lab/patternlab-node/pull/454) | @jeremykenedy
+- [X] ADD: [Add warning about too-deep-nested patterns](https://github.com/pattern-lab/patternlab-node/commit/59dc7e35cc6735669abdefeb76ff661297a66860) | @bmuenzenmeyer
 
 
 <h2></h2>
