@@ -4,6 +4,14 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### vX.X.X
+WIP on `dev` not yet released
+
+- [X] FIX : [Typo in README](https://github.com/pattern-lab/patternlab-node/pull/454) | @jeremykenedy
+
+
+<h2></h2>
+
 ###### [v2.4.4](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.4.4)
 August 25th, 2016
 
