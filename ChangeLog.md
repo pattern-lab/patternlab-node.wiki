@@ -11,6 +11,8 @@ WIP on `dev` not yet released
 - [X] FIX: [Pattern Type View All not working](https://github.com/pattern-lab/patternlab-node/issues/452) | @bmuenzenmeyer
 - [X] FIX: [Typo in README](https://github.com/pattern-lab/patternlab-node/pull/454) | @jeremykenedy
 - [X] ADD: [Add warning about too-deep-nested patterns](https://github.com/pattern-lab/patternlab-node/commit/59dc7e35cc6735669abdefeb76ff661297a66860) | @bmuenzenmeyer
+- [X] FIX: [StyleModifier included patterns pollute other pattern inclusions](https://github.com/pattern-lab/patternlab-node/issues/444) | @bmuenzenmeyer
+- [X] FIX: [Pseudo-Pattern links 404 on the styleguide](https://github.com/pattern-lab/patternlab-node/issues/458) | @bmuenzenmeyer
 
 
 <h2></h2>
