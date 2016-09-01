@@ -4,8 +4,8 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### vX.X.X
-WIP on `dev` not yet released
+###### [v2.5.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.5.0)
+August 31st, 2016
 
 - [X] FIX: [Allow pattern includes and data within pattern meta/head and meta/foot](https://github.com/pattern-lab/patternlab-node/issues/410) | @bmuenzenmeyer
 - [X] FIX: [Pattern Type View All not working](https://github.com/pattern-lab/patternlab-node/issues/452) | @bmuenzenmeyer
