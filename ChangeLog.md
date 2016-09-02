@@ -4,6 +4,14 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### [v2.5.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.5.1)
+September 2nd, 2016
+
+- [X] REFIX: [StyleModifier included patterns pollute other pattern inclusions](https://github.com/pattern-lab/patternlab-node/commit/b0060865e633a2b011a3eee094b15235a4313cda)
+- [X] FIX: [blank page display with deep included patterns](https://github.com/pattern-lab/patternlab-node/issues/461)
+
+<h2></h2>
+
 ###### [v2.5.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.5.0)
 August 31st, 2016
 
