@@ -4,6 +4,13 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### vX.X.X
+WIP on `dev` not yet released
+
+- [x] CHG: [Make listStarterkits return an array of repo objects](https://github.com/pattern-lab/patternlab-node/issues/463)
+
+<h2></h2>
+
 ###### [v2.5.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.5.1)
 September 2nd, 2016
 
