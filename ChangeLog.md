@@ -7,7 +7,7 @@ WIP on `dev` not yet released
 ###### vX.X.X
 WIP on `dev` not yet released
 
-- [x] CHG: [Make listStarterkits return an array of repo objects](https://github.com/pattern-lab/patternlab-node/issues/463)
+- [x] CHG: [Make listStarterkits return an array of repo objects](https://github.com/pattern-lab/patternlab-node/issues/463) | @raphaelokon
 - [X] FIX: [defaultPattern is not rendering on styleguide view](https://github.com/pattern-lab/patternlab-node/issues/467) | @bmuenzenmeyer
 
 <h2></h2>
@@ -15,8 +15,8 @@ WIP on `dev` not yet released
 ###### [v2.5.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.5.1)
 September 2nd, 2016
 
-- [X] REFIX: [StyleModifier included patterns pollute other pattern inclusions](https://github.com/pattern-lab/patternlab-node/commit/b0060865e633a2b011a3eee094b15235a4313cda)
-- [X] FIX: [blank page display with deep included patterns](https://github.com/pattern-lab/patternlab-node/issues/461)
+- [X] REFIX: [StyleModifier included patterns pollute other pattern inclusions](https://github.com/pattern-lab/patternlab-node/commit/b0060865e633a2b011a3eee094b15235a4313cda) | @bmuenzenmeyer
+- [X] FIX: [blank page display with deep included patterns](https://github.com/pattern-lab/patternlab-node/issues/461) | @bmuenzenmeyer
 
 <h2></h2>
 
