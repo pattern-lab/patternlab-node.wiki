@@ -2,7 +2,7 @@
 
 ##### Reference Implementation
 
-You can find the first Node plugin at https://github.com/pattern-lab/plugin-node-tab which is well-commented and covers both frontend and backend needs.
+You can find the first Node plugin at https://github.com/pattern-lab/plugin-node-tab which is well-commented and covers both frontend and backend needs. It will be used as an example throughout the rest of this page.
 
 ### Backend Plugin Anatomy
 
