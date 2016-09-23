@@ -133,6 +133,11 @@ Default: `false`
 
 Default: true
 
+##### 
+`patternlab-config.json` has a flag to control whether or not the code viewer panes are beautified before writing. Turn this off if your IDE already enforces standards.
+
+Default: `true`
+
 ##### Debug Mode
 `patternlab.json` is a file created for debugging purposes. Set `debug` to true in `patternlab-config.json` to see verbose output.
 
