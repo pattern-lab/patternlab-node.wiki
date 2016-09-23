@@ -16,4 +16,6 @@
 
 [Known Issues & Deviations from PL PHP](https://github.com/pattern-lab/patternlab-node/wiki/Known-Issues-&-Deviations-from-Pattern-Lab-PHP)
 
+[Alpha: Creating Plugins](https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins)
+
 **Deprecated:** [Running Pattern Lab Node as a Dependency](https://github.com/pattern-lab/patternlab-node/wiki/Running-Pattern-Lab-Node-as-an-npm-Dependency)
