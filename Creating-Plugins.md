@@ -91,6 +91,32 @@ function registerEvents(patternlab) {
 }
 ```
 
+`tab_loader()` does all our heavy lifting after this point.
+
+Here is a list of all current events. Search the source code for `patternlab.events.emit` is also a good bet.
+
+* `patternlab-build-pattern-start`
+  * parameters: patternlab [object]
+  * invoked: First thing inside `buildPatterns()`, which is the entry point for single builds, pattern-only builds, run singly or when watched.
+
+* `patternlab-build-global-data-end`
+  * parameters: patternlab [object]
+  * invoked: After global `data.json` and `listitems.json` are read, and the supporting patternlab templates are loaded into memory (header, footer, patternSection, patternSectionSubType, viewall). Right before patterns are iterated over to gather data about them.
+
+* `patternlab-pattern-iteration-end`
+  * parameters: patternlab [object]
+  * invoked: After patterns are iterated over to gather data about them. Right before Pattern Lab recursively builds the patterns into markup.
+
+* `patternlab-pattern-write-begin`
+  * parameters: patternlab [object], pattern [object]
+  * invoked: Right before a pattern's template, HTML, and encoded HTML files are written to their output location.
+  
+* `patternlab-pattern-write-end`
+  * parameters: patternlab [object], pattern [object]
+  * invoked: Right after a pattern's template, HTML, and encoded HTML files are written to their output location.
+
+Any more events may be considered and assed via pull request
+
 #### Special Note: Plugin-specific postinstall
 
 This plugin has a postinstall script defined in its `package.json` file because it requires user-input. Know that not all plugins will require this.
