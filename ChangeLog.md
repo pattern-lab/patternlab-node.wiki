@@ -7,7 +7,7 @@ WIP on `dev` not yet released
 ###### vX.X.X
 WIP on `dev` not yet released
 
-
+- [X] ADD: [Add ability to beautify code pane output](https://github.com/pattern-lab/patternlab-node/pull/449) | @gael-boyenval
 - [X] FIX: [defaultPattern is not rendering on styleguide view](https://github.com/pattern-lab/patternlab-node/issues/467) | @bmuenzenmeyer
 - [x] FIX: [styleModifiers are not included in pseudo patterns](https://github.com/pattern-lab/patternlab-node/issues/474) | @bmuenzenmeyer
 - [x] CHG: [Make listStarterkits return an array of repo objects](https://github.com/pattern-lab/patternlab-node/issues/463) | @raphaelokon
