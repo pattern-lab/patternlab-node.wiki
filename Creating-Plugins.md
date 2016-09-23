@@ -6,6 +6,65 @@ You can find the first Node plugin at https://github.com/pattern-lab/plugin-node
 
 ### Backend Plugin Anatomy
 
+#### Installation
+
+postinstall instructions are fed to patternlab-core to look for any plugins installed within `node_modules/`
+
+```javascript
+  //determine if any plugins are already installed
+  var plugin_manager = new pm(config, configPath);
+  var foundPlugins = plugin_manager.detect_plugins();
+
+  if (foundPlugins && foundPlugins.length > 0) {
+
+    for (var i = 0; i < foundPlugins.length; i++) {
+      console.log('Found plugin', foundPlugins[i]);
+      plugin_manager.install_plugin(foundPlugins[i]);
+    }
+  }
+```
+
+"Installing" ultimately adds an entry to the `patternlab-config.json` file, which will look like this:
+
+```javascript
+{
+...
+"plugin-node-tab": false
+...
+}
+```
+
+This config entry is also what let's us disable the plugin if we want to momentarily turn it off (by deleting this entry).
+
+#### Initialization
+
+Plugins are then loaded similarly to installation during `patternlab.js` startup:
+
+```javascript
+/**
+ * Finds and calls the main method of any found plugins.
+ * @param patternlab - global data store
+ */
+function initializePlugins(patternlab) {
+  var plugin_manager = new pm(patternlab.config, path.resolve(__dirname, '../../patternlab-config.json'));
+  var foundPlugins = plugin_manager.detect_plugins();
+
+  if (foundPlugins && foundPlugins.length > 0) {
+
+    for (var i = 0; i < foundPlugins.length; i++) {
+      var plugin = plugin_manager.load_plugin(foundPlugins[i]);
+      plugin(patternlab);
+    }
+  }
+}
+```
+
+
+#### Plugin-specific postinstall
+
+This plugin has a postinstall script defined in its `package.json` file because it requires user-input. Know that not all plugins will require this.
+
+
 
 #### Events
 
@@ -18,4 +77,33 @@ Plugins will be installed into the `public/patternlab-components/pattern-lab/` d
 
 ![Frontend plugin output](https://cloud.githubusercontent.com/assets/298435/18794189/ed8fcafc-8183-11e6-8160-4c6752c0e1f8.png)
 
+Let's discuss both files and how they got there.
 
+##### plugin-node-tab.json
+
+```
+{
+  "name": "pattern-lab/plugin-node-tab",
+  "templates": [],
+  "stylesheets": [],
+  "javascripts": [
+    "patternlab-components/pattern-lab/plugin-node-tab/js/plugin-node-tab.js"
+  ],
+  "onready": "PluginTab.init()",
+  "callback": ""
+}
+```
+
+This file is heart of the configuration. It is output here and inside the plugins array for consumption alongside other plugins.
+
+* name: The name of the plugin, (for this case) the github org and repo name
+* templates: An array of template files to load. These are expected to be mustache files. Will be available to javascript as `<<plugin-name>>-filename-template`
+* stylesheets: An array of css files to load.
+* javacripts: An array of javascript files to load. Any `callback` or `onready` functions you reference need to be defined within a file here.
+* onready: The function to be called when the plugin is finished loading all of its assets.
+* callback: The function to be called when the plugin is finished executing. _testing needed_
+
+##### plugin-node-tab.js
+
+This file is copied from the plugin's `dist/` folder and placed under `patternlab-components/pattern-lab/<<plugin-name>>/`
+Any other files or structure under `dist/` will be copied in similar fashion during plugin backend processing. This is done in the plugin's `index.js` file.
