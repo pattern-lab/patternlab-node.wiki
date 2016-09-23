@@ -59,15 +59,33 @@ function initializePlugins(patternlab) {
 }
 ```
 
-
-#### Plugin-specific postinstall
-
-This plugin has a postinstall script defined in its `package.json` file because it requires user-input. Know that not all plugins will require this.
-
-
+`plugin(patternlab)` calls the plugin's `pluginInit()` method inside `index.js`, having full access to the the `patternlab object`. It shuffles files to the frontend when needed, and most importantly, registers events.
 
 #### Events
 
+Events are registered in one place within the `index.js` file, and the following code works together:
+
+```javascript
+const tab_loader = require('./src/tab-loader');
+
+function onPatternIterate(patternlab, pattern) {
+  tab_loader(patternlab, pattern);
+}
+
+/**
+ * Define what events you wish to listen to here
+ * For a full list of events - check out https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins#events
+ * @param patternlab - global data store which has the handle to the event emitter
+   */
+function registerEvents(patternlab) {
+  //register our handler at the appropriate time of execution
+  patternlab.events.on('patternlab-pattern-write-end', onPatternIterate);
+}
+```
+
+#### Special Note: Plugin-specific postinstall
+
+This plugin has a postinstall script defined in its `package.json` file because it requires user-input. Know that not all plugins will require this.
 
 ### Frontend Plugin Anatomy
 
