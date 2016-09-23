@@ -8,6 +8,14 @@ You can find the first Node plugin at https://github.com/pattern-lab/plugin-node
 
 #### Installation
 
+To add the Tab Plugin to your project using [npm](http://npmjs.com/) type:
+
+    npm install plugin-node-tab --save
+
+Or add it directly to your project's `package.json` file and run `npm install`
+
+> if you author your own plugin, they need to be on npm or locally `npm link`ed
+
 postinstall instructions are fed to patternlab-core to look for any plugins installed within `node_modules/`
 
 ```javascript
