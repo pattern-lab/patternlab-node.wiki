@@ -151,7 +151,25 @@ This file is heart of the configuration. It is output here and inside the plugin
 * name: The name of the plugin, (for this case) the github org and repo name
 * templates: An array of template files to load. These are expected to be mustache files. Will be available to javascript as `<<plugin-name>>-filename-template`
 * stylesheets: An array of css files to load.
+
+  * > Because of the way stylesheets are programmatically loaded via plugin, you must the path carefully. Try the following (for a fictional css file included in the plugin. You won't find one in the reference implementation):
+
+    ```
+"stylesheets": [
+    "/../../../pattern-lab/plugin-node-tab/css/plugin-node-tab.css"
+  ],
+    ```
+
 * javacripts: An array of javascript files to load. Any `callback` or `onready` functions you reference need to be defined within a file here.
+
+  * > Because of the way javascripts are programmaticaly loaded via plugin, you must specify the path carefully. Try the following:
+
+    ```
+  "javascripts": [
+    "patternlab-components/pattern-lab/plugin-node-tab/js/plugin-node-tab.js"
+  ],
+    ```
+
 * onready: The function to be called when the plugin is finished loading all of its assets.
 * callback: The function to be called when the plugin is finished executing. _testing needed_
 
