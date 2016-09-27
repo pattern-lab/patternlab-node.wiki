@@ -10,6 +10,7 @@ WIP on `dev` not yet released
 - [X] ADD: [Add ability to beautify code pane output](https://github.com/pattern-lab/patternlab-node/pull/449) | @gael-boyenval
 - [X] FIX: [defaultPattern is not rendering on styleguide view](https://github.com/pattern-lab/patternlab-node/issues/467) | @bmuenzenmeyer
 - [x] FIX: [styleModifiers are not included in pseudo patterns](https://github.com/pattern-lab/patternlab-node/issues/474) | @bmuenzenmeyer
+- [X] FIX: [Alter postinstall to support editions being installed as dependencies](https://github.com/pattern-lab/patternlab-node/issues/478) | @bmuenzenmeyer
 - [x] CHG: [Make listStarterkits return an array of repo objects](https://github.com/pattern-lab/patternlab-node/issues/463) | @raphaelokon
 - [X] CHG: [Make the absence of source/_data/listitems.json a warning instead of an error](https://github.com/pattern-lab/patternlab-node/issues/475) | @bmuenzenmeyer
 
