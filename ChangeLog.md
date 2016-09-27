@@ -4,7 +4,7 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### vX.X.X
+###### v2.6.0-alpha
 WIP on `dev` not yet released
 
 - [X] ADD: [Add ability to beautify code pane output](https://github.com/pattern-lab/patternlab-node/pull/449) | @gael-boyenval
