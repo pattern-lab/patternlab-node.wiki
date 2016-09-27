@@ -4,8 +4,8 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.6.0-alpha
-WIP on `dev` not yet released
+###### [v2.6.0-alpha](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.6.0-alpha)
+September 27th, 2016
 
 - [X] ADD: [Basic support for frontend and backend plugins](https://github.com/pattern-lab/patternlab-node/issues/432) | @bmuenzenmeyer
    * Wiki: https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins
