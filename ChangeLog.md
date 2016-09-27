@@ -7,6 +7,9 @@ WIP on `dev` not yet released
 ###### v2.6.0-alpha
 WIP on `dev` not yet released
 
+- [X] ADD: [Basic support for frontend and backend plugins](https://github.com/pattern-lab/patternlab-node/issues/432) | @bmuenzenmeyer
+   * Wiki: https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins
+   * First Plugin / Reference Plugin: [Plugin Node Tab](https://github.com/pattern-lab/plugin-node-tab)
 - [X] ADD: [Add ability to beautify code pane output](https://github.com/pattern-lab/patternlab-node/pull/449) | @gael-boyenval
 - [X] FIX: [defaultPattern is not rendering on styleguide view](https://github.com/pattern-lab/patternlab-node/issues/467) | @bmuenzenmeyer
 - [x] FIX: [styleModifiers are not included in pseudo patterns](https://github.com/pattern-lab/patternlab-node/issues/474) | @bmuenzenmeyer
