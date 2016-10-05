@@ -4,6 +4,16 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### v2.6.0
+WIP on `dev` not yet released
+
+_Hacktoberfest!_
+- [X] CHG: [add jsdoc comments to core/lib/utilities.js](https://github.com/pattern-lab/patternlab-node/pull/493) | @brendanbowidas
+- [X] CHG: [Add proper javadoc comments to core/lib/starterkit_manager.js](https://github.com/pattern-lab/patternlab-node/pull/494) | @spezzino
+- [X] CHG: [Add proper javadoc comments to core/lib/pattern_exporter.js](https://github.com/pattern-lab/patternlab-node/pull/495) | @spezzino
+- [X] CHG: [Add proper javadoc comments to core/lib/style_modifier_hunter.js](https://github.com/pattern-lab/patternlab-node/pull/496) | @spezzino
+- [X] CHG: [AAdd proper javadoc comments to core/lib/plugin_manager.js](https://github.com/pattern-lab/patternlab-node/pull/497) | @spezzino
+
 ###### [v2.6.0-alpha](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.6.0-alpha)
 September 27th, 2016
 
