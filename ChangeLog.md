@@ -13,15 +13,12 @@ _Hacktoberfest!_
 - [X] CHG: [Convert list_item_hunter_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/504) | @bmuenzenmeyer
 - [X] CHG: [Convert markdown_parser_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/506) | @bmuenzenmeyer
 - [X] CHG: [Convert object_factory_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/508) | @bmuenzenmeyer
-
-
-
-- [X] CHG: [add jsdoc comments to core/lib/utilities.js](https://github.com/pattern-lab/patternlab-node/pull/493) | @brendanbowidas
-- [X] CHG: [Add proper javadoc comments to core/lib/starterkit_manager.js](https://github.com/pattern-lab/patternlab-node/pull/494) | @spezzino
-- [X] CHG: [Add proper javadoc comments to core/lib/pattern_exporter.js](https://github.com/pattern-lab/patternlab-node/pull/495) | @spezzino
-- [X] CHG: [Add proper javadoc comments to core/lib/style_modifier_hunter.js](https://github.com/pattern-lab/patternlab-node/pull/496) | @spezzino
-- [X] CHG: [Add proper javadoc comments to core/lib/plugin_manager.js](https://github.com/pattern-lab/patternlab-node/pull/497) | @spezzino
-
+- [X] CHG: [Convert parameter_hunter_tests.js to use tap/tape to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/525) | @bmuenzenmeyer
+- [X] CHG: [Add jsdoc comments to core/lib/utilities.js](https://github.com/pattern-lab/patternlab-node/pull/493) | @brendanbowidas
+- [X] CHG: [Add proper jsdoc comments to core/lib/starterkit_manager.js](https://github.com/pattern-lab/patternlab-node/pull/494) | @spezzino
+- [X] CHG: [Add proper jsdoc comments to core/lib/pattern_exporter.js](https://github.com/pattern-lab/patternlab-node/pull/495) | @spezzino
+- [X] CHG: [Add proper jsdoc comments to core/lib/style_modifier_hunter.js](https://github.com/pattern-lab/patternlab-node/pull/496) | @spezzino
+- [X] CHG: [Add proper jsdoc comments to core/lib/plugin_manager.js](https://github.com/pattern-lab/patternlab-node/pull/497) | @spezzino
 - [X] DEL: Removed Node 5 from Travis builds per my understanding of [https://github.com/nodejs/LTS](https://github.com/nodejs/LTS) | @bmuenzenmeyer
 
 
