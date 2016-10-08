@@ -14,6 +14,7 @@ _Hacktoberfest!_
 - [X] CHG: [Convert markdown_parser_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/506) | @bmuenzenmeyer
 - [X] CHG: [Convert object_factory_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/508) | @bmuenzenmeyer
 - [X] CHG: [Convert parameter_hunter_tests.js to use tap/tape to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/525) | @bmuenzenmeyer
+- [X] CHG: [Convert pattern_assembler_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/527) | @bmuenzenmeyer
 - [X] CHG: [Add jsdoc comments to core/lib/utilities.js](https://github.com/pattern-lab/patternlab-node/pull/493) | @brendanbowidas
 - [X] CHG: [Add proper jsdoc comments to core/lib/starterkit_manager.js](https://github.com/pattern-lab/patternlab-node/pull/494) | @spezzino
 - [X] CHG: [Add proper jsdoc comments to core/lib/pattern_exporter.js](https://github.com/pattern-lab/patternlab-node/pull/495) | @spezzino
