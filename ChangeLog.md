@@ -24,6 +24,11 @@ Convert pseudopattern_hunter_tests.js to use tap/tape](https://github.com/patter
 Convert style_modifier_hunter_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/531) | @bmuenzenmeyer
 - [X] CHG: [
 Convert ui_builder_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/532) | @bmuenzenmeyer
+- [X] CHG: [Convert engine_handlebars_tests.js to use tape](https://github.com/pattern-lab/patternlab-node/pull/526) | @alexbenic
+- [X] CHG: [Convert engine_mustache_tests.js to use tape
+](https://github.com/pattern-lab/patternlab-node/pull/524) | @alexbenic
+- [X] CHG: [Convert engine_twig_tests.js to use tape](https://github.com/pattern-lab/patternlab-node/pull/523) | @alexbenic
+- [X] CHG: [Convert engine_underscore_tests.js to use tape](https://github.com/pattern-lab/patternlab-node/pull/522) | @alexbenic
 - [X] CHG: [Add proper jsdoc comments to core/lib/starterkit_manager.js](https://github.com/pattern-lab/patternlab-node/pull/494) | @spezzino
 - [X] CHG: [Add proper jsdoc comments to core/lib/pattern_exporter.js](https://github.com/pattern-lab/patternlab-node/pull/495) | @spezzino
 - [X] CHG: [Add proper jsdoc comments to core/lib/style_modifier_hunter.js](https://github.com/pattern-lab/patternlab-node/pull/496) | @spezzino
