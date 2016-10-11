@@ -9,6 +9,7 @@ WIP on `dev` not yet released
 
 _Hacktoberfest!_
 - [X] ADD: [Add tap support for unit tests](https://github.com/pattern-lab/patternlab-node/pull/498) | @dbradf
+- [X] FIX: [Fix hidden pattern references across all engines](https://github.com/pattern-lab/patternlab-node/pull/509) | @geoffp
 - [X] CHG: [Convert lineage_hunter_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/502) | @bmuenzenmeyer
 - [X] CHG: [Convert list_item_hunter_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/504) | @bmuenzenmeyer
 - [X] CHG: [Convert markdown_parser_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/506) | @bmuenzenmeyer
@@ -34,7 +35,7 @@ Convert ui_builder_tests.js to use tap/tape](https://github.com/pattern-lab/patt
 - [X] CHG: [Add proper jsdoc comments to core/lib/style_modifier_hunter.js](https://github.com/pattern-lab/patternlab-node/pull/496) | @spezzino
 - [X] CHG: [Add proper jsdoc comments to core/lib/plugin_manager.js](https://github.com/pattern-lab/patternlab-node/pull/497) | @spezzino
 - [X] DEL: Removed Node 5 from Travis builds per my understanding of [https://github.com/nodejs/LTS](https://github.com/nodejs/LTS) | @bmuenzenmeyer
-
+- [X] DEL: [Removed nodeunit as a devDependency](https://github.com/pattern-lab/patternlab-node/pull/509/commits/a84292f81f363f4bf0c27e54598ac740644c2a3c) | @bmuenzenmeyer
 
 
 ###### [v2.6.0-alpha](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.6.0-alpha)
