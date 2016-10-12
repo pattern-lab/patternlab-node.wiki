@@ -9,6 +9,7 @@ WIP on `dev` not yet released
 
 _Hacktoberfest!_
 - [X] ADD: [Add tap support for unit tests](https://github.com/pattern-lab/patternlab-node/pull/498) | @dbradf
+- [X] ADD: [Added patternlab-pattern-before-data-merge event](https://github.com/pattern-lab/patternlab-node/pull/533) | @DavidEmanuelsen
 - [X] FIX: [Fix hidden pattern references across all engines](https://github.com/pattern-lab/patternlab-node/pull/509) | @geoffp
 - [X] CHG: [Convert lineage_hunter_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/502) | @bmuenzenmeyer
 - [X] CHG: [Convert list_item_hunter_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/504) | @bmuenzenmeyer
