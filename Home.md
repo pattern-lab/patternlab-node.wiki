@@ -12,6 +12,8 @@
 
 [Alpha: Creating Plugins](https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins)
 
+[Official & Community Plugins](https://github.com/pattern-lab/patternlab-node/wiki/Official-&-Community-Plugins)
+
 [Running Against Local Core](https://github.com/pattern-lab/patternlab-node/wiki/Running-an-Edition-Against-Local-Core)
 
 [Windows Issues with Node](https://github.com/pattern-lab/patternlab-node/wiki/Windows-Issues)
