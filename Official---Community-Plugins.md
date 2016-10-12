@@ -1,0 +1,12 @@
+Listed below are all the plugins that Pattern Lab maintainers host as part of the organization, or that the community has created and shared back.
+
+> Read more about how plugins work at https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins
+
+> Want to see your plugin here? Open a PR today!
+
+###### Official Plugins
+
+* [Tab Plugin](https://github.com/pattern-lab/plugin-node-tab)
+
+###### Community Plugins
+
