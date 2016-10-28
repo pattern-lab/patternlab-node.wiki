@@ -41,6 +41,7 @@ Convert ui_builder_tests.js to use tap/tape](https://github.com/pattern-lab/patt
 - [X] DEL: [Removed nodeunit as a devDependency](https://github.com/pattern-lab/patternlab-node/pull/509/commits/a84292f81f363f4bf0c27e54598ac740644c2a3c) | @bmuenzenmeyer
 - [X] DEL: [Grunt no longer needed as a devDependency](https://github.com/pattern-lab/patternlab-node/pull/537) | @bmuenzenmeyer
 
+<h2></h2>
 
 ###### [v2.6.0-alpha](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.6.0-alpha)
 September 27th, 2016
