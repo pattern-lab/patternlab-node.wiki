@@ -9,7 +9,7 @@
 
 * [Running Against Local Core](https://github.com/pattern-lab/patternlab-node/wiki/Running-an-Edition-Against-Local-Core)
 * [Working with StarterKits](https://github.com/pattern-lab/patternlab-node/wiki/Importing-Starterkits)
-[Alpha: Creating Plugins](https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins)
+* [Alpha: Creating Plugins](https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins)
 
 
 ## Community
