@@ -4,8 +4,8 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.6.0
-WIP on `dev` not yet released
+###### [v2.6.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.6.1)
+November 4th, 2016
 
 _Hacktoberfest!_
 - [X] ADD: [Add tap support for unit tests](https://github.com/pattern-lab/patternlab-node/pull/498) | @dbradf
