@@ -4,6 +4,13 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### vX.X.X
+WIP on `dev` not yet released
+
+- [X] FIX: [Fix relativeDepth check](https://github.com/pattern-lab/patternlab-node/pull/500) | @tommcc
+
+<h2></h2>
+
 ###### [v2.6.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.6.1)
 November 4th, 2016
 
