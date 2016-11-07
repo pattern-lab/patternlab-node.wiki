@@ -19,6 +19,8 @@ _Hacktoberfest!_
 - [X] ADD: [Added patternlab-pattern-before-data-merge event](https://github.com/pattern-lab/patternlab-node/pull/533) | @DavidEmanuelsen
 - [X] ADD: [Allow engines to control how output files' code is formatted](https://github.com/pattern-lab/patternlab-node/issues/541) | @geoffp
 - [X] FIX: [Fix hidden pattern references across all engines](https://github.com/pattern-lab/patternlab-node/pull/509) | @geoffp
+   - **SYNTAX CHANGE** 
+       - This means that the previous workaround to include a hidden pattern: `{{> atoms-_icon }}` may now be directly included: `{{> atoms-icon }}`
 - [X] CHG: [Better Handle Errors Thrown When Looking for a Deleted/Missing Pattern](https://github.com/pattern-lab/patternlab-node/issues/543) | @bmuenzenmeyer
 - [X] CHG: [Convert lineage_hunter_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/502) | @bmuenzenmeyer
 - [X] CHG: [Convert list_item_hunter_tests.js to use tap/tape](https://github.com/pattern-lab/patternlab-node/pull/504) | @bmuenzenmeyer
