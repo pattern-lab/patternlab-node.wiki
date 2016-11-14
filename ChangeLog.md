@@ -4,6 +4,13 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### vX.X.X
+WIP on `dev` not yet released
+
+- [X] ADD: [Add test cases for @block-partial issue in Handlebars engine](https://github.com/pattern-lab/patternlab-node/pull/548) | @teehemkay
+
+<h2></h2>
+
 ###### [v2.6.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.6.2)
 WIP on `dev` not yet released
 
