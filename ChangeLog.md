@@ -12,7 +12,7 @@ WIP on `dev` not yet released
 <h2></h2>
 
 ###### [v2.6.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.6.2)
-WIP on `dev` not yet released
+November 12th, 2016
 
 - [X] FIX: [Fix relativeDepth check](https://github.com/pattern-lab/patternlab-node/pull/500) | @tommcc
 - [X] FIX: [View All is not working on some patterns](https://github.com/pattern-lab/patternlab-node/issues/549) | @bmuenzenmeyer
