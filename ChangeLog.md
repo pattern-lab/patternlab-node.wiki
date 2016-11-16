@@ -8,6 +8,7 @@ WIP on `dev` not yet released
 WIP on `dev` not yet released
 
 - [X] ADD: [Add test cases for @block-partial issue in Handlebars engine](https://github.com/pattern-lab/patternlab-node/pull/548) | @teehemkay
+- [X] ADD: [Expose the pattern engines as a property of the patternlab object](https://github.com/pattern-lab/patternlab-node/pull/555) | @bleathem
 - [X] FIX: [Default plugins array if none found](https://github.com/pattern-lab/patternlab-node/pull/558) | @giuseppepaul
 
 <h2></h2>
