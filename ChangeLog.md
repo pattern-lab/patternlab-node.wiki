@@ -12,6 +12,7 @@ WIP on `dev` not yet released
 - [X] ADD: [Add chalk and use it to make the build and engine loading process prettier](https://github.com/pattern-lab/patternlab-node/pull/565) | @geoffp
 - [X] CHG: [Finish #565 by replacing our lo-tech color solution found within core/lib/utilities.js](https://github.com/pattern-lab/patternlab-node/pull/568) | @bmuenzenmeyer
 - [X] FIX: [Default plugins array if none found](https://github.com/pattern-lab/patternlab-node/pull/558) | @giuseppepaul
+- [X] FIX: [Fix link to help wanted and up for grabs issues](https://github.com/pattern-lab/patternlab-node/pull/574) | @scottgruber
 
 <h2></h2>
 
