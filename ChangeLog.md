@@ -7,6 +7,7 @@ WIP on `dev` not yet released
 ###### vX.X.X
 WIP on `dev` not yet released
 
+- [X] ADD: [Implement Build Algorithm for Only Changed/Affected Patterns](https://github.com/pattern-lab/patternlab-node/issues/540) | @tburny
 - [X] ADD: [Add test cases for @block-partial issue in Handlebars engine](https://github.com/pattern-lab/patternlab-node/pull/548) | @teehemkay
 - [X] ADD: [Expose the pattern engines as a property of the patternlab object](https://github.com/pattern-lab/patternlab-node/pull/555) | @bleathem
 - [X] ADD: [Add chalk and use it to make the build and engine loading process prettier](https://github.com/pattern-lab/patternlab-node/pull/565) | @geoffp
