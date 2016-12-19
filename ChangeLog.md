@@ -4,7 +4,7 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### vX.X.X
+###### v2.7.0-alpha
 WIP on `dev` not yet released
 
 - [X] ADD: [Implement Build Algorithm for Only Changed/Affected Patterns](https://github.com/pattern-lab/patternlab-node/issues/540) | @tburny
