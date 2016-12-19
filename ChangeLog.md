@@ -4,8 +4,8 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.7.0-alpha
-WIP on `dev` not yet released
+###### [v2.7.1-alpha](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.7.1-alpha)
+December 19th, 2016
 
 - [X] ADD: [Implement Build Algorithm for Only Changed/Affected Patterns](https://github.com/pattern-lab/patternlab-node/issues/540) | @tburny
 - [X] ADD: [Add test cases for @block-partial issue in Handlebars engine](https://github.com/pattern-lab/patternlab-node/pull/548) | @teehemkay
