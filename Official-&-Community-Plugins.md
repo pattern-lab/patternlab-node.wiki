@@ -2,8 +2,6 @@ Listed below are all the plugins that Pattern Lab maintainers host as part of th
 
 > Read more about how plugins work at https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins
 
-> Want to see your plugin here? Open a PR today!
-
 ###### Official Plugins
 
 * [Tab Plugin](https://github.com/pattern-lab/plugin-node-tab)
@@ -11,4 +9,6 @@ Listed below are all the plugins that Pattern Lab maintainers host as part of th
 ###### Community Plugins
 
 * [Clipboard Plugin](https://github.com/roydanenterprises/plugin-node-clipboard) | [@roydanenterprises](https://github.com/roydanenterprises)
+
+> Want to see your plugin here? Open a PR today!
 
