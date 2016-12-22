@@ -4,6 +4,13 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### v2.7.1
+WIP on `dev` not yet released
+
+- [X] CHG: [Updated repo badge to svg](https://github.com/pattern-lab/patternlab-node/pull/579) | @amilajack
+
+<h2></h2>
+
 ###### [v2.7.1-alpha](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.7.1-alpha)
 December 19th, 2016
 
