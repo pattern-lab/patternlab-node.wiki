@@ -10,5 +10,5 @@ Listed below are all the plugins that Pattern Lab maintainers host as part of th
 
 ###### Community Plugins
 
-* [Clipboard Plugin](https://github.com/roydanenterprises/plugin-node-clipboard) | @roydanenterprises
+* [Clipboard Plugin](https://github.com/roydanenterprises/plugin-node-clipboard) | [@roydanenterprises](https://github.com/roydanenterprises)
 
