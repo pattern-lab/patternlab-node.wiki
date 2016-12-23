@@ -9,6 +9,8 @@ Listed below are all the plugins that Pattern Lab maintainers host as part of th
 ###### Community Plugins
 
 * [Clipboard Plugin](https://github.com/roydanenterprises/plugin-node-clipboard) | [@roydanenterprises](https://github.com/roydanenterprises)
+* [Custom Output](https://github.com/Altinn/plugin-node-custom-output) | [@Altinn](https://github.com/Altinn)
+* [Data Inheritance](https://github.com/Altinn/plugin-node-data-inheritance) | [@Altinn](https://github.com/Altinn)
 
 > Want to see your plugin here? Open a PR today!
 
