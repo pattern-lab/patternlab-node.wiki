@@ -11,6 +11,7 @@ WIP on `dev` not yet released
 - [X] ADD: [Hide "All" nav item if JSON flag is set](https://github.com/pattern-lab/patternlab-node/pull/547) | @tommcc
   * Requires a new version of [styleguide-assets-default](https://github.com/pattern-lab/styleguidekit-assets-default)
 - [X] FIX: [Fix batch of pattenGraph bugs](https://github.com/pattern-lab/patternlab-node/pull/585) | @tburny
+- [X] FIX: [Updating an individual pattern breaks viewall page rendering](https://github.com/pattern-lab/patternlab-node/issues/586) | @tburny
 - [X] CHG: [Updated repo badge to svg](https://github.com/pattern-lab/patternlab-node/pull/579) | @amilajack
 
 <h2></h2>
