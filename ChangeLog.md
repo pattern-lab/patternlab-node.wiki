@@ -4,9 +4,8 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v2.7.1
-WIP on `dev` not yet released
-
+###### [v2.7.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.7.1)
+January 13th, 2017
 
 - [X] ADD: [Hide "All" nav item if JSON flag is set](https://github.com/pattern-lab/patternlab-node/pull/547) | @tommcc
   * Requires a new version of [styleguide-assets-default](https://github.com/pattern-lab/styleguidekit-assets-default)
