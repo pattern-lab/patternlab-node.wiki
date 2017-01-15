@@ -4,6 +4,13 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### [v2.7.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.7.2)
+January 14th, 2017
+
+- [X] ADD: [chalk must be a dependency](https://github.com/pattern-lab/patternlab-node/pull/594) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v2.7.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.7.1)
 January 13th, 2017
 
