@@ -13,6 +13,7 @@ Setting the `exportToGraphViz` configuration option to `true` will export a grap
 - Pattern Lab remembers which patterns already have been compiled via the `public/dependencyGraph.json` file, which might eventually become out of sync. A quick fix is to clean the `public` directory. **Deleting the file is not enough, because Pattern Lab will detect that the source files were not modified after the template output files in `public`.**
 -  `patternDependencyGraph.json` has an internal version. During Pattern Lab upgrades, the structure might change, which will trigger a full rebuild and a warning is shown.
 - When a file is renamed, moved or deleted, its previous output files are not deleted. As this is rarely the case during normal development, just do a full rebuild instead from time to time.
+- Changing a `data.json` file does not rebuild the whole patternlab. Temporarily use `cleanPublic=true` as a workaround.
 
 ## Reporting problems
 Please report any problems and ask questions to @tburny or the Pattern Lab team. Thanks!
