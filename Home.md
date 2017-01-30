@@ -16,6 +16,7 @@
 
 ## Community
 
+* [Official & Community PatternEngines](https://github.com/pattern-lab/patternlab-node/wiki/Official-and-Community-PatternEngines)
 * [Official & Community Plugins](https://github.com/pattern-lab/patternlab-node/wiki/Official-&-Community-Plugins)
  
 # Troubleshooting
