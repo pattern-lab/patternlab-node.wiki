@@ -10,7 +10,7 @@ Listed below are all the PatternEngines that Pattern Lab Node maintainers host a
 
 ###### Community PatternEngines
 
-* [Thymol PatternEngine](https://github.com/headissue/patternengine-node-thymol) | [@headissue](https://github.com/headissue)
+* [Thymeleaf PatternEngine](https://github.com/headissue/patternengine-node-thymol) | [@headissue](https://github.com/headissue)
 
 > Want to see your PatternEngine here? Open an issue today!
 
