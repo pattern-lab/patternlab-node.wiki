@@ -1,0 +1,36 @@
+Listed below are all the PatternEngines that Pattern Lab Node maintainers host as part of the organization, or that the community has created and shared back.
+
+###### Official Node PatternEngines
+
+* [Musatche PatternEngine](https://github.com/pattern-lab/patternengine-node-mustache) - _default_ PatternEngine
+* [Underscore PatternEngine](https://github.com/pattern-lab/patternengine-node-underscore)
+* [Handlebars PatternEngine](https://github.com/pattern-lab/patternengine-node-handlebars)
+* [Twig PatternEngine](https://github.com/pattern-lab/patternengine-node-twig) - _alpha_
+* [React PatternEngine](https://github.com/pattern-lab/patternengine-node-mustache) - _alpha_ / _help wanted_
+
+###### Community PatternEngines
+
+* [Thymol PatternEngine](https://github.com/headissue/patternengine-node-thymol) | [@headissue](https://github.com/headissue)
+
+> Want to see your PatternEngine here? Open an issue today!
+
+###### What are Pattern Engines Again?
+
+> PatternEngines are part of the [Pattern Lab Ecosystem](http://patternlab.io/docs/advanced-ecosystem-overview.html)
+
+> ![An overview of the Pattern Lab Ecosystem](http://patternlab.io/assets/pattern-lab-2-image_18-large-opt.png)
+
+This is a good place to mention that not all PatternEngines are created equal. For example, out of the boxHandlebars supports many of the features built into Pattern Lab needed to make Mustache more powerful, like [Pattern Parameters](http://patternlab.io/docs/pattern-parameters.html). Therefore, PatternEngines should describe their featureset.
+
+Example from Handlebars:
+
+> ## Supported features
+- [x] [Includes](http://patternlab.io/docs/pattern-including.html)
+- [x] Lineage
+- [x] [Hidden Patterns](http://patternlab.io/docs/pattern-hiding.html)
+- [x] [Pseudo-Patterns](http://patternlab.io/docs/pattern-pseudo-patterns.html)
+- [x] [Pattern States](http://patternlab.io/docs/pattern-states.html)
+- [ ] [Pattern Parameters](http://patternlab.io/docs/pattern-parameters.html) (Accomplished instead using [native Handlebars partial arguments](http://handlebarsjs.com/partials.html))
+- [ ] [Style Modifiers](http://patternlab.io/docs/pattern-stylemodifier.html) (Accomplished instead using [native Handlebars partial arguments](http://handlebarsjs.com/partials.html))
+
+
