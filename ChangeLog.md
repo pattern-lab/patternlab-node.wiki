@@ -4,6 +4,22 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### v3.0.0
+WIP on `dev-3.0` not yet released
+
+- [X] CHG: [Improvement to plugin installation, supporting options right on `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/8f92ec08b1b47dca32d7f4aca16024a1f732bd1f) | @bmuenzenmeyer
+- [X] CHG: [Defer pattern engine load to the caller](https://github.com/pattern-lab/patternlab-node/issues/610) | @bmuenzenmeyer
+
+
+<h2></h2>
+
+###### v2.X.X
+WIP on `dev` not yet released
+
+- [X] CHG: [Backported 3.0 improvement to plugin installation, supporting options right on `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/0b173829edf35783b8c10c539443874a0f251d8f) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v2.7.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.7.2)
 January 14th, 2017
 
