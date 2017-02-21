@@ -18,6 +18,7 @@ WIP on `dev-3.0` not yet released
 WIP on `dev` not yet released
 
 - [X] CHG: [Backported 3.0 improvement to plugin installation, supporting options right on `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/0b173829edf35783b8c10c539443874a0f251d8f) | @bmuenzenmeyer
+- [x] CHG: [Use path.sep to match omitted directories](https://github.com/pattern-lab/patternlab-node/pull/597) | @carlosliu
 
 <h2></h2>
 
