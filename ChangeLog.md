@@ -17,7 +17,8 @@ WIP on `dev-3.0` not yet released
 ###### v2.X.X
 WIP on `dev` not yet released
 
-- [X] ADD: [Option of excluding sub pattern types from the styleguide](https://github.com/pattern-lab/patternlab-node/pull/626) | @AndrewLeedham 
+- [X] ADD: [Option of excluding sub pattern types from the styleguide](https://github.com/pattern-lab/patternlab-node/pull/626) | @AndrewLeedham
+- [X] ADD: [Accept either case of styleguideExcludes ](https://github.com/pattern-lab/patternlab-node/issues/627) | @bmuenzenmeyer
 - [X] CHG: [Backported 3.0 improvement to plugin installation, supporting options right on `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/0b173829edf35783b8c10c539443874a0f251d8f) | @bmuenzenmeyer
 - [x] CHG: [Use path.sep to match omitted directories](https://github.com/pattern-lab/patternlab-node/pull/597) | @carlosliu
 
