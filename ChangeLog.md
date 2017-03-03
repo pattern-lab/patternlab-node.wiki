@@ -14,8 +14,8 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
-###### v2.8.0
-WIP on `dev` not yet released
+###### [v2.8.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.8.0)
+March 2nd, 2017
 
 - [X] ADD: [Option of excluding sub pattern types from the styleguide](https://github.com/pattern-lab/patternlab-node/pull/626) | @AndrewLeedham
 - [X] ADD: [Accept either case of styleguideExcludes ](https://github.com/pattern-lab/patternlab-node/issues/627) | @bmuenzenmeyer
