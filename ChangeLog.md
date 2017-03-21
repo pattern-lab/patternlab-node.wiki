@@ -16,6 +16,13 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
+###### v2.9.0
+WIP on `dev` not yet released
+
+- [X] CHG: [Revert JSON parsing to stock implementation](https://github.com/pattern-lab/patternlab-node/pull/639) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v2.8.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.8.0)
 March 2nd, 2017
 
