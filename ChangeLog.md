@@ -10,6 +10,7 @@ WIP on `dev-3.0` not yet released
 - [X] CHG: [Change var to const or let](https://github.com/pattern-lab/patternlab-node/pull/608) | @benhalverson
 - [X] CHG: [Improvement to plugin installation, supporting options right on `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/8f92ec08b1b47dca32d7f4aca16024a1f732bd1f) | @bmuenzenmeyer
 - [X] CHG: [Defer pattern engine load to the caller](https://github.com/pattern-lab/patternlab-node/issues/610) | @bmuenzenmeyer
+- [X] DEL: [Finally remove deprecated pattern states logic from `patternlab-config.json` in favor of markdown](https://github.com/pattern-lab/patternlab-node/pull/620) | @benhalverson 
 
 
 <h2></h2>
