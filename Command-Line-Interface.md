@@ -23,3 +23,5 @@ Editions expose their own tasks for the library.
 * [Pattern Lab/Node: Gulp Edition](https://github.com/pattern-lab/edition-node-gulp) contains info how to get started within a Gulp task running environment.
 * [Pattern Lab/Node: Grunt Edition](https://github.com/pattern-lab/edition-node-grunt) contains info how to get started within a Grunt task running environment.
 
+> There is also a legitimate [command line interface](https://github.com/pattern-lab/patternlab-node-cli) in the works.
+
