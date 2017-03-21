@@ -19,8 +19,8 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
-###### [v2.9.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.9.0)
-WIP on `dev` not yet released
+###### [v2.9.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.9.1)
+March 21st, 2017
 
 - [X] CHG: [Revert JSON parsing to stock implementation](https://github.com/pattern-lab/patternlab-node/pull/639) | @bmuenzenmeyer
 - [X] CHG: [Improved README](https://github.com/pattern-lab/patternlab-node/commit/6e10b68dcd8ce26f962d2ab7e13fea71834e0c6e) | @bmuenzenmeyer
