@@ -17,6 +17,8 @@ WIP on `dev-3.0` not yet released
 - [X] FIX: [Fix broken lineage unit test(s)](https://github.com/pattern-lab/patternlab-node/pull/640) | @kingofzeal
 - [X] DEL: [Finally remove deprecated pattern states logic from `patternlab-config.json` in favor of markdown](https://github.com/pattern-lab/patternlab-node/pull/620) | @benhalverson 
 
+<h2></h2>
+
 ###### [v2.9.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.9.2)
 April 26th, 2017
 
