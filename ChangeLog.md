@@ -19,7 +19,6 @@ WIP on `dev-3.0` not yet released
 
 ###### [v2.9.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.9.2)
 April 26th, 2017
-<h2></h2>
 
 - [X] FIX: [Fix an order of operations problem between data links and pattern processing](https://github.com/pattern-lab/patternlab-node/commit/893a05b8cdc54ebde4f5cb75ab93bd766a743652) along with a rather awesome [unit test](https://github.com/pattern-lab/patternlab-node/pull/654), the first of its kind directly on `patternlab.js` | @bmuenzenmeyer
 
