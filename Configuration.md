@@ -63,7 +63,7 @@ The current selection is as follows.
   }
 ```
 
-Users may laso specify an optional configuration entry `ishViewPortRange`
+Users may also specify an optional configuration entry `ishViewPortRange`
 
 ``` javascript
   "ishViewportRange": {
