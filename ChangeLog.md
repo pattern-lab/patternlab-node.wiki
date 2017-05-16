@@ -10,11 +10,13 @@ WIP on `dev-3.0` not yet released
 - [X] ADD: [Add code coverage output to `npm test`](https://github.com/pattern-lab/patternlab-node/pull/622) | @benhalverson @raphaelokon
 - [X] ADD: [Added coveralls support](https://coveralls.io/github/pattern-lab/patternlab-node) | @kingofzeal
 - [X] ADD: [Config access for pattern engines](https://github.com/pattern-lab/patternlab-node/pull/646) | @geoffp
+- [X] ADD: [Alter each engine to spawn its meta patterns if not found](https://github.com/pattern-lab/patternlab-node/issues/611) | @bmuenzenmeyer
 - [X] CHG: [Improved README](https://github.com/pattern-lab/patternlab-node/commit/6e10b68dcd8ce26f962d2ab7e13fea71834e0c6e) | @bmuenzenmeyer
 - [X] CHG: [Change var to const or let](https://github.com/pattern-lab/patternlab-node/pull/608) | @benhalverson
 - [X] CHG: [Improvement to plugin installation, supporting options right on `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/8f92ec08b1b47dca32d7f4aca16024a1f732bd1f) | @bmuenzenmeyer
 - [X] CHG: [Defer pattern engine load to the caller](https://github.com/pattern-lab/patternlab-node/issues/610) | @bmuenzenmeyer
 - [X] CHG: [Replace common utils](https://github.com/pattern-lab/patternlab-node/pull/659) | @raphaelokon
+- [X] CHG: [Remove excessive logs when bootstrapping core](https://github.com/pattern-lab/patternlab-node/issues/636) | @bmuenzenmeyer
 - [X] FIX: [Fix broken lineage unit test(s)](https://github.com/pattern-lab/patternlab-node/pull/640) | @kingofzeal
 - [X] DEL: [Finally remove deprecated pattern states logic from `patternlab-config.json` in favor of markdown](https://github.com/pattern-lab/patternlab-node/pull/620) | @benhalverson 
 
