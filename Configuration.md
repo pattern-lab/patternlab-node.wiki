@@ -7,7 +7,7 @@ Pattern Lab Node Editions ship with [BrowserSync](https://www.browsersync.io/) t
 ##### Configurable Paths
 Pattern Lab Node Editions ship with a particular source and public workflow intended to separate the code you work on with the code generated for consumption elsewhere. If you wish to change any paths, you may do so within `patternlab-config.json`. The contents are here:
 
-```
+``` javascript
   "paths" : {
     "source" : {
       "root": "./source/",
@@ -43,7 +43,7 @@ If you don't have a need for some of the nav-bar tools in the Pattern Lab fronte
 
 The current selection is as follows.
 
-```
+``` javascript
   "ishControlsHide": {
     "s": false,
     "m": false,
@@ -63,6 +63,21 @@ The current selection is as follows.
   }
 ```
 
+Users may laso specify an optional configuration entry `ishViewPortRange`
+
+``` javascript
+  "ishViewportRange": {
+    "s": [240, 500],
+    "m": [768, 768],
+    "l": [800, 2600]
+  },
+```
+
+The first entry in `ishViewportRange.s` is the `ishViewportMinimum`, which can now be deleted from your config.
+The second entry in `ishViewportRange.l` is the `ishViewportMaximum`, which can now be deleted from your config.
+
+If this new configuration entry is not found, behavior reverts to the hard-coded values found within https://github.com/pattern-lab/styleguidekit-assets-default.
+
 ##### Pattern States
 
 See [Pattern State Documentation on patternlab.io](http://patternlab.io/docs/pattern-states.html#node)
@@ -70,7 +85,7 @@ See [Pattern State Documentation on patternlab.io](http://patternlab.io/docs/pat
 ##### Pattern Export
 `patternlab-config.json` also has two properties that work together to export completed patterns for use in a production environment. Provide an array of patternPartials and an output directory. Pattern Lab doesn't ship with any pattern export keys, but the default directory is `"./pattern_exports/"` created inside the install directory.
 
-```
+``` javascript
 "patternExportPatternPartials": ["molecules-primary-nav", "organisms-header", "organisms-header"],
 "patternExportDirectory": "./pattern_exports/"
 ```
@@ -80,7 +95,7 @@ Coupled with exported css (much easier to extract with existing tools like [grun
 ##### cacheBust
 `patternlab-config.json` has this flag to instruct Pattern Lab to append a unique query string to Javascript and CSS assets throughout the frontend.
 
-```
+``` javascript
 "cacheBust": true
 ```
 
@@ -89,7 +104,7 @@ Default: true
 ##### defaultPatttern
 `patternlab-config.json` has an entry that allows you to specifiy a specific pattern upon launch of the main site. This pattern will not be available in the navigation, or in view all pages. The only way to get to it will be via a refresh. It works even without BrowserSync running. Set it like this:
 
-```
+``` javascript
 "defaultPattern": "pages-welcome",
 ```
 
@@ -97,7 +112,7 @@ Default: "all"
 
 If running with BrowserSync, you may also set [this BrowserSync options](https://www.browsersync.io/docs/options/#option-startPath) to achieve the same result via your Gruntfile or Gulpfile but without excluding the pattern from the navigation.
 
-```
+``` javascript
 startPath: '/?p=pages-homepage',
 ```
 
@@ -111,7 +126,7 @@ You can also exclude complete directories by prepending the directory name with 
 
 Exclude whole pattern types from the "All patterns" styleguide by adding entries to `patternlab-config.json`. This is quite useful to make rendering speedier. Here's an example:
 
-```
+``` javascript
 "styleGuideExcludes": [
 	"templates",
 	"pages"
