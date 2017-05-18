@@ -32,4 +32,6 @@ There is also a dedicated Pattern Lab channel on the [design system slack](desig
 
 Ask or answer Pattern Lab questions on Stack Overflow: http://stackoverflow.com/questions/tagged/patternlab.io
 
+#### List of Engines
 
+Check out the current list of official and community engines here: [Official and Community PatternEngines](https://github.com/pattern-lab/patternlab-node/wiki/Official-and-Community-PatternEngines)
