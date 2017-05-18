@@ -22,7 +22,7 @@ Familiar users will remember that the Pattern Lab filesystem supports a [global 
 
 #### PatternEngine Features
 
-It's important to note too that PatternEngines are not all created equal. Some enjoy more language features than others, and therefore may deviate from the default Mustache-based featureset. We attempt to report this feature comparison upfront on the README of each engine. Take a gander at the [Handlebars Engine featureset](ttps://github.com/pattern-lab/patternengine-node-handlebars ), you can see that it wholly obsoletes some of the Pattern Lab conventions created to support the Mustache language, like [pattern parameters](http://patternlab.io/docs/pattern-parameters.html).
+It's important to note too that PatternEngines are not all created equal. Some enjoy more language features than others, and therefore may deviate from the default Mustache-based featureset. We attempt to report this feature comparison upfront on the README of each engine. Take a gander at the [Handlebars Engine featureset](https://github.com/pattern-lab/patternengine-node-handlebars), you can see that it wholly obsoletes some of the Pattern Lab conventions created to support the Mustache language, like [pattern parameters](http://patternlab.io/docs/pattern-parameters.html).
 
 #### Help!
 
