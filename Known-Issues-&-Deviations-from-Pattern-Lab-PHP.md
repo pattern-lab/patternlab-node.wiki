@@ -1,3 +1,5 @@
+> This page is out of date and in need of update. [This issue will resolve it](https://github.com/pattern-lab/patternlab-node/issues/662)
+
 # Known Issues
 A known issue may or may not have an associated issue - it could just be a documented "quirk," gap, or oddity of the current system.
 * [Some keyboard shortcuts may not work, depending on browser](https://github.com/pattern-lab/patternlab-node/issues/201) 
