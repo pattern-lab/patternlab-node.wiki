@@ -22,11 +22,18 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
+###### [v2.9.3](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.9.3)
+May 19th, 2017
+
+- [X] FIX: [Multiple pattern parameters down a render tree cause issues](https://github.com/pattern-lab/patternlab-node/pull/663) | @bmuenzenmeyer
+  - Shoutout to @c1rrus for finally putting the [starterkit-mustache-acidtest](https://github.com/pattern-lab/starterkit-mustache-acidtest/issues/1) to good use.
+
+<h2></h2>
+
 ###### [v2.9.2](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.9.2)
 April 26th, 2017
 
 - [X] FIX: [Fix an order of operations problem between data links and pattern processing](https://github.com/pattern-lab/patternlab-node/commit/893a05b8cdc54ebde4f5cb75ab93bd766a743652) along with a rather awesome [unit test](https://github.com/pattern-lab/patternlab-node/pull/654), the first of its kind directly on `patternlab.js` | @bmuenzenmeyer
-
 
 <h2></h2>
 
