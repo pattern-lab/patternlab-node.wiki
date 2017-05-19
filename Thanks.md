@@ -12,13 +12,14 @@ If you find yourself here and balk and the idea of supporting open source softwa
 ❤️ to the following people for supporting the Pattern Lab Node project!
 
 ### Project Backers
+* [Katie Fritz](https://twitter.com/KatieMaeFritz)
 
 ### Premium Backers
-* Marcos Peebles
+* [Marcos Peebles](https://twitter.com/MarcosPeebles)
 
 ### Sponsors
 
 ### Dedicated Sponsors
-* Brad Frost - http://bradfrost.com/
+* [Brad Frost](https://twitter.com/brad_frost) - http://bradfrost.com/
 
 ### Premium Sponsors
