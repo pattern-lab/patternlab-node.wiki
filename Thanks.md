@@ -16,6 +16,7 @@ If you find yourself here and balk and the idea of supporting open source softwa
 
 ### Premium Backers
 * [Marcos Peebles](https://twitter.com/MarcosPeebles)
+* Susan Simkins
 
 ### Sponsors
 
