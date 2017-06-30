@@ -22,6 +22,13 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
+###### v2.X.X
+WIP on `dev`
+
+- [X] FIX: [Fixing URL in Readme](https://github.com/pattern-lab/patternlab-node/pull/666) | @EvanLovely
+
+<h2></h2>
+
 ###### [v2.9.3](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.9.3)
 May 19th, 2017
 
