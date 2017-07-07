@@ -26,6 +26,7 @@ WIP on `dev-3.0` not yet released
 WIP on `dev`
 
 - [X] FIX: [Fixing URL in Readme](https://github.com/pattern-lab/patternlab-node/pull/666) | @EvanLovely
+- [X] ADD: [Add Code of Conduct](https://github.com/pattern-lab/patternlab-node/issues/661) | @bmuenzenmeyer, with thanks to all the work Coraline Ada Ehmke does. | [Thread](http://where.coraline.codes/blog/my-year-at-github/)
 
 <h2></h2>
 
