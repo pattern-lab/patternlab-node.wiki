@@ -25,8 +25,11 @@ WIP on `dev-3.0` not yet released
 ###### v2.X.X
 WIP on `dev`
 
-- [X] FIX: [Fixing URL in Readme](https://github.com/pattern-lab/patternlab-node/pull/666) | @EvanLovely
+- [X] ADD: [Title is now read from the markdown file, overrides file name](https://github.com/pattern-lab/patternlab-node/pull/678) | @jdagerot
+- [X] ADD: [Extra pattern frontmatter added to output](https://github.com/pattern-lab/patternlab-node/pull/678) | @jdagerot
 - [X] ADD: [Add Code of Conduct](https://github.com/pattern-lab/patternlab-node/issues/661) | @bmuenzenmeyer, with thanks to all the work Coraline Ada Ehmke does. | [Thread](http://where.coraline.codes/blog/my-year-at-github/)
+- [X] FIX: [Fixing URL in Readme](https://github.com/pattern-lab/patternlab-node/pull/666) | @EvanLovely
+
 
 <h2></h2>
 
