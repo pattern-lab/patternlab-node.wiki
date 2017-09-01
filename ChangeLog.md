@@ -22,8 +22,8 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
-###### v2.X.X
-WIP on `dev`
+###### [v2.10.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.10.0)
+September 1st, 2017
 
 - [X] ADD: [Title is now read from the markdown file, overrides file name](https://github.com/pattern-lab/patternlab-node/pull/678) | @jdagerot
 - [X] ADD: [Extra pattern frontmatter added to output](https://github.com/pattern-lab/patternlab-node/pull/678) | @jdagerot
