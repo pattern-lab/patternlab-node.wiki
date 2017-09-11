@@ -22,7 +22,7 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
-###### v2.X.X
+###### [v2.11.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.11.0)
 WIP on `dev`
 
 - ADD: [Use js-yaml to parse json, yaml, and yml config files](https://github.com/pattern-lab/patternlab-node/issues/349) | @fillerwriter
