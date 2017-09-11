@@ -25,6 +25,7 @@ WIP on `dev-3.0` not yet released
 ###### v2.X.X
 WIP on `dev`
 
+- ADD: [Use js-yaml to parse json, yaml, and yml config files](https://github.com/pattern-lab/patternlab-node/issues/349) | @fillerwriter
 - CHG: [Attempt to parse the JSON to see if it is already well formed](https://github.com/pattern-lab/patternlab-node/pull/672) | @cjpete
 - FIX: [Fix verbosePartial property](https://github.com/pattern-lab/patternlab-node/pull/675) | @gergan
 
