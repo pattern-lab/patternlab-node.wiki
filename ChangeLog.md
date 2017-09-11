@@ -22,10 +22,11 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
-###### [v2.X.X]
+###### v2.X.X
 WIP on `dev`
 
 - CHG: [Attempt to parse the JSON to see if it is already well formed](https://github.com/pattern-lab/patternlab-node/pull/672) | @cjpete
+- FIX: [Fix verbosePartial property](https://github.com/pattern-lab/patternlab-node/pull/675) | @gergan
 
 ###### [v2.10.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.10.0)
 September 1st, 2017
