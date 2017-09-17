@@ -20,6 +20,7 @@ WIP on `dev-3.0` not yet released
 - [X] CHG: [Remove excessive logs when bootstrapping core](https://github.com/pattern-lab/patternlab-node/issues/636) | @bmuenzenmeyer
 - [X] FIX: [Fix broken lineage unit test(s)](https://github.com/pattern-lab/patternlab-node/pull/640) | @kingofzeal
 - [X] DEL: [Finally remove deprecated pattern states logic from `patternlab-config.json` in favor of markdown](https://github.com/pattern-lab/patternlab-node/pull/620) | @benhalverson 
+- [X] DEL: [Remove patternengine-node-mustache as shipped with core](https://github.com/pattern-lab/patternlab-node/issues/617) | @bmuenzenmeyer
 
 <h2></h2>
 
