@@ -25,6 +25,13 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
+###### [v2.11.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.11.1)
+September 19th, 2017 
+
+- FIX: [Data from listItems are not passed through in the loop](https://github.com/pattern-lab/patternlab-node/issues/685) | @bmuenzenmeyer, with report from @bramsmulders
+
+<h2></h2>
+
 ###### [v2.11.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.11.0)
 September 11th, 2017 
 
