@@ -13,7 +13,7 @@
 * [Working with PatternEngines](https://github.com/pattern-lab/patternlab-node/wiki/Working-with-PatternEngines)
 * [Installing Plugins](https://github.com/pattern-lab/patternlab-node/wiki/Installing-Plugins)
 * [Creating Plugins](https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins)
-
+* [Working with YAML Data](https://github.com/pattern-lab/patternlab-node/wiki/Working-with-YAML-Data)
 
 ## Community
 
