@@ -19,6 +19,7 @@ WIP on `dev-3.0` not yet released
 - [X] CHG: [Replace common utils](https://github.com/pattern-lab/patternlab-node/pull/659) | @raphaelokon
 - [X] CHG: [Remove excessive logs when bootstrapping core](https://github.com/pattern-lab/patternlab-node/issues/636) | @bmuenzenmeyer
 - [X] CHG: [Specify template files via configuration](https://github.com/pattern-lab/patternlab-node/issues/683) | @bmuenzenmeyer
+- [X] CHG: [Allow engines to support multple extensions](https://github.com/pattern-lab/patternlab-node/pull/694) | @bmuenzenmeyer
 - [X] FIX: [Fix broken lineage unit test(s)](https://github.com/pattern-lab/patternlab-node/pull/640) | @kingofzeal
 - [X] DEL: [Finally remove deprecated pattern states logic from `patternlab-config.json` in favor of markdown](https://github.com/pattern-lab/patternlab-node/pull/620) | @benhalverson 
 - [X] DEL: [Remove patternengine-node-mustache as shipped with core](https://github.com/pattern-lab/patternlab-node/issues/617) | @bmuenzenmeyer
