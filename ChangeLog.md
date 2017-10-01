@@ -29,23 +29,23 @@ WIP on `dev-3.0` not yet released
 ###### v2.X
 Not yet released on `dev`
 
-- ADD: [Added Stale Bot](https://github.com/pattern-lab/patternlab-node/pull/699) | @bmuenzenmeyer, [Hacktoberfest!](https://github.com/pattern-lab/patternlab-node/labels/hacktoberfest)
+- [X] ADD: [Added Stale Bot](https://github.com/pattern-lab/patternlab-node/pull/699) | @bmuenzenmeyer, [Hacktoberfest!](https://github.com/pattern-lab/patternlab-node/labels/hacktoberfest)
 
 <h2></h2>
 
 ###### [v2.11.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.11.1)
 September 19th, 2017 
 
-- FIX: [Data from listItems are not passed through in the loop](https://github.com/pattern-lab/patternlab-node/issues/685) | @bmuenzenmeyer, with report from @bramsmulders
+- [X] FIX: [Data from listItems are not passed through in the loop](https://github.com/pattern-lab/patternlab-node/issues/685) | @bmuenzenmeyer, with report from @bramsmulders
 
 <h2></h2>
 
 ###### [v2.11.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.11.0)
 September 11th, 2017 
 
-- ADD: [Use js-yaml to parse json, yaml, and yml config files](https://github.com/pattern-lab/patternlab-node/issues/349) | @fillerwriter
-- CHG: [Attempt to parse the JSON to see if it is already well formed](https://github.com/pattern-lab/patternlab-node/pull/672) | @cjpete
-- FIX: [Fix verbosePartial property](https://github.com/pattern-lab/patternlab-node/pull/675) | @gergan
+- [X] ADD: [Use js-yaml to parse json, yaml, and yml config files](https://github.com/pattern-lab/patternlab-node/issues/349) | @fillerwriter
+- [X] CHG: [Attempt to parse the JSON to see if it is already well formed](https://github.com/pattern-lab/patternlab-node/pull/672) | @cjpete
+- [X] FIX: [Fix verbosePartial property](https://github.com/pattern-lab/patternlab-node/pull/675) | @gergan
 
 <h2></h2>
 
