@@ -29,7 +29,8 @@ WIP on `dev-3.0` not yet released
 ###### v2.X
 Not yet released on `dev`
 
-- [X] ADD: [Added Stale Bot](https://github.com/pattern-lab/patternlab-node/pull/699) | @bmuenzenmeyer, [Hacktoberfest!](https://github.com/pattern-lab/patternlab-node/labels/hacktoberfest)
+- [X] ADD: [Added Stale Bot](https://github.com/pattern-lab/patternlab-node/pull/699) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
+- [X] CHG: [Update contribution guidelines](https://github.com/pattern-lab/patternlab-node/pull/690) | @prateekiiest, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 
 <h2></h2>
 
