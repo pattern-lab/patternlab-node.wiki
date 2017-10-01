@@ -29,7 +29,7 @@ WIP on `dev-3.0` not yet released
 ###### v2.X
 Not yet released on `dev`
 
-- ADD: [Added Stale Bot](https://github.com/pattern-lab/patternlab-node/pull/699) | @bmuenzenmeyer
+- ADD: [Added Stale Bot](https://github.com/pattern-lab/patternlab-node/pull/699) | @bmuenzenmeyer, [Hacktoberfest!](https://github.com/pattern-lab/patternlab-node/labels/hacktoberfest)
 
 <h2></h2>
 
