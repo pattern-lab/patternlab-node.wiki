@@ -31,6 +31,7 @@ Not yet released on `dev`
 
 - [X] ADD: [Added Stale Bot](https://github.com/pattern-lab/patternlab-node/pull/699) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 - [X] ADD: [Add a version / upgrade check](https://github.com/pattern-lab/patternlab-node/pull/697) | @gillesdemey, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
+- [X] ADD: [Pass theme from `patternlab-config.json` to client](https://github.com/pattern-lab/patternlab-node/issues/700) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 - [X] CHG: [Update contribution guidelines](https://github.com/pattern-lab/patternlab-node/pull/690) | @prateekiiest, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 - [X] FIX: [New `data_loader.js` module `loadFile` method loads the wrong file](https://github.com/pattern-lab/patternlab-node/pull/693) | @phawxby, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 
