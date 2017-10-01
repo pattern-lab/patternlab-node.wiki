@@ -26,6 +26,13 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
+###### v2.X
+Not yet released on `dev`
+
+- ADD: [Added Stale Bot](https://github.com/pattern-lab/patternlab-node/pull/699) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v2.11.1](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.11.1)
 September 19th, 2017 
 
