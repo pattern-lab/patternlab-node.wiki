@@ -26,8 +26,10 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
-###### v2.12.0
-Not yet released on `dev`
+###### [v2.12.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.11.1)
+October 1st, 2017
+
+[Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 
 - [X] ADD: [Add Stale Bot](https://github.com/pattern-lab/patternlab-node/pull/699) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 - [X] ADD: [Add a version / upgrade check](https://github.com/pattern-lab/patternlab-node/pull/697) | @gillesdemey, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
