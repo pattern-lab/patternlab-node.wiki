@@ -26,7 +26,7 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
-###### [v2.12.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.11.1)
+###### [v2.12.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.12.0)
 October 1st, 2017
 
 [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
