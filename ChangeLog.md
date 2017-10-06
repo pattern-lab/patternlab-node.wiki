@@ -26,6 +26,15 @@ WIP on `dev-3.0` not yet released
 
 <h2></h2>
 
+###### [v2.13.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.13.0)
+Unreleased on `dev`
+
+[Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
+
+- [X] ADD: [Add support for pattern parameter links](https://github.com/pattern-lab/patternlab-node/pull/708) | @dagjaneiro, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
+
+<h2></h2>
+
 ###### [v2.12.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.12.0)
 October 1st, 2017
 
