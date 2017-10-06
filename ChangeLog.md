@@ -32,6 +32,7 @@ Unreleased on `dev`
 [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 
 - [X] ADD: [Add support for pattern parameter links](https://github.com/pattern-lab/patternlab-node/pull/708) | @dagjaneiro, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
+- [X] ADD: [Add package-lock.json support](https://github.com/pattern-lab/patternlab-node/pull/710) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 - [X] CHG: [Pin all dependencies](https://github.com/pattern-lab/patternlab-node/pull/703) | @ms10398, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 
 <h2></h2>
