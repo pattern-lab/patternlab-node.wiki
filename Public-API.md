@@ -64,6 +64,8 @@ patternlab.getSupportedTemplateExtensions(); // ['.handlebars', '.hbs']
 
 build (callback, options)
 
+patternsonly(callback, options)
+
 enablePlugin
 
 disablePlugin
