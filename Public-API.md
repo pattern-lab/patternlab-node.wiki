@@ -16,7 +16,7 @@ patternlab.help();
 ```
 
 ``` javascript
-// build
+// build patterns, view all patterns, front end
 patternlab.build(callback, deletePatternDir);
 ```
 
@@ -74,9 +74,26 @@ export
 
 getSupportedTemplateExtensions renamed to getsupportedtemplateextensions
 
-serve
- - assumes watch
+
+``` javascript
+// serve locally, after initial build
+// automatically sets watch = true
+patternlab.serve(callback, options);
+```
+
 
 ### Properties
 
 events
+
+``` javascript
+patternlab.serve(...);
+
+patternlab.events.on('patternlab-asset-change', (data) => {
+  console.log(data); // {file: 'path/to/file.css', dest: 'path/to/destination'}
+})
+
+patternlab.events.on('patternlab-pattern-change', (data) => {
+  console.log(data); // {file: 'path/to/file.ext'}
+})
+```
