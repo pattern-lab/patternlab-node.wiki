@@ -60,7 +60,12 @@ patternlab.getSupportedTemplateExtensions(); // ['.handlebars', '.hbs']
 
 ### Instance Methods
 
+> All 2.X methods, except where noted below.
+
+build (callback, options)
 enablePlugin
 disablePlugin
 export
 getSupportedTemplateExtensions renamed to getsupportedtemplateextensions
+serve
+ - assumes watch
