@@ -76,3 +76,7 @@ getSupportedTemplateExtensions renamed to getsupportedtemplateextensions
 
 serve
  - assumes watch
+
+### Properties
+
+events
