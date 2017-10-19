@@ -14,7 +14,7 @@ WIP on `dev-3.0` not yet released
 - [X] ADD: [Add an `.nvmrc` file](https://github.com/pattern-lab/patternlab-node/issues/682) | @bmuenzenmeyer
 - [X] ADD: [Move watches and source to public asset copying into core](https://github.com/pattern-lab/patternlab-node/issues/706) | @bmuenzenmeyer
 - [X] ADD: [Document the public API](https://github.com/pattern-lab/patternlab-node/pull/723) | @bmuenzenmeyer
-- [X] CHG: [Improved README](https://github.com/pattern-lab/patternlab-node/commit/6e10b68dcd8ce26f962d2ab7e13fea71834e0c6e) | @bmuenzenmeyer
+- [X] CHG: [Improved README](https://github.com/pattern-lab/patternlab-node/commit/6e10b68dcd8ce26f962d2ab7e13fea71834e0c6e) and [again](https://github.com/pattern-lab/patternlab-node/pull/725) | @bmuenzenmeyer
 - [X] CHG: [Change var to const or let](https://github.com/pattern-lab/patternlab-node/pull/608) | @benhalverson
 - [X] CHG: [Improvement to plugin installation, supporting options right on `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/8f92ec08b1b47dca32d7f4aca16024a1f732bd1f) | @bmuenzenmeyer
 - [X] CHG: [Defer pattern engine load to the caller](https://github.com/pattern-lab/patternlab-node/issues/610) | @bmuenzenmeyer
