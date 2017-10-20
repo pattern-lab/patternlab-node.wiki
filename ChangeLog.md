@@ -18,6 +18,7 @@ WIP unreleased on `dev`
 - [X] ADD: [Document the public API](https://github.com/pattern-lab/patternlab-node/pull/723) | @bmuenzenmeyer
 - [X] ADD: [Add package-lock.json support](https://github.com/pattern-lab/patternlab-node/pull/710) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 - [X] ADD: [Add branching scheme to contribution guidelines](https://github.com/pattern-lab/patternlab-node/pull/696) | @tburny
+- [X] ADD: [More helpful json/yaml error messages](https://github.com/pattern-lab/patternlab-node/pull/691) | @phawxby
 - [X] feat(package): Add default theme config to patternlab-config.json #731 | @bmuenzenmeyer
 - [X] CHG: [Pin all dependencies](https://github.com/pattern-lab/patternlab-node/pull/703) | @ms10398, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 - [X] CHG: [Improved README](https://github.com/pattern-lab/patternlab-node/commit/6e10b68dcd8ce26f962d2ab7e13fea71834e0c6e) and [again](https://github.com/pattern-lab/patternlab-node/pull/725) | @bmuenzenmeyer
