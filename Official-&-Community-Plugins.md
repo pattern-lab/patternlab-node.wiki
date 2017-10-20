@@ -14,5 +14,5 @@ Listed below are all the plugins that Pattern Lab maintainers host as part of th
 * [Data Inheritance](https://github.com/Altinn/plugin-node-data-inheritance) | [@Altinn](https://github.com/Altinn)
 
 
-> Want to see your plugin here? Open a PR today!
+> Want to see your plugin here? [Open an issue](https://github.com/pattern-lab/patternlab-node/issues/new)!
 
