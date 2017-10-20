@@ -9,6 +9,7 @@ WIP on `dev-3.0` not yet released
 
 - [X] ADD: [Add code coverage output to `npm test`](https://github.com/pattern-lab/patternlab-node/pull/622) | @benhalverson @raphaelokon
 - [X] ADD: [Added coveralls support](https://coveralls.io/github/pattern-lab/patternlab-node) | @kingofzeal
+- [X] ADD: [Add coveralls badge to README)[https://github.com/pattern-lab/patternlab-node/pull/729] | @bmuenzenmeyer
 - [X] ADD: [Config access for pattern engines](https://github.com/pattern-lab/patternlab-node/pull/646) | @geoffp
 - [X] ADD: [Alter each engine to spawn its meta patterns if not found](https://github.com/pattern-lab/patternlab-node/issues/611) | @bmuenzenmeyer
 - [X] ADD: [Add an `.nvmrc` file](https://github.com/pattern-lab/patternlab-node/issues/682) | @bmuenzenmeyer
