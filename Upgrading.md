@@ -8,7 +8,7 @@ Whether or are directly consuming `patternlab-node` or using an [edition](https:
 
 To upgrade an edition, assuming no major changes have occurred, run:
 
-`npm update` or `npm update patternlab-node`
+`npm update` or `npm update @pattern-lab/patternlab-node`
 
 ### Upgrading from Pattern Lab 2.X to 3.X
 
