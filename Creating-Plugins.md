@@ -113,7 +113,19 @@ Here is a list of all current events. Search the source code for `patternlab.eve
   * parameters: patternlab [object], pattern [object]
   * invoked: Right after a pattern's template, HTML, and encoded HTML files are written to their output location.
 
-Any more events may be considered and assed via pull request
+* `patternlab-pattern-asset-change`
+  * parameters: {file: 'path/to/file.css', dest: 'path/to/destination'}
+  * invoked: When a watched asset changes. Assets include anything in `source/` that is not `['root', 'patterns', 'data', 'meta', 'annotations', 'patternlabFiles']` which are blacklisted for specific copying.
+
+* `patternlab-pattern-pattern-change`
+  * parameters: {file: 'path/to/file.ext'}
+  * invoked: When a watched pattern changes. 
+
+* `patternlab-pattern-global-change`
+  * parameters: {file: 'path/to/file.ext'}
+  * invoked: When a watched global file changes. These are files within the directories specified in `['data', 'meta']`paths.
+
+Any more events may be considered and assessed via pull request
 
 #### Special Note: Plugin-specific postinstall
 
