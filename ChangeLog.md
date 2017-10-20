@@ -7,31 +7,36 @@ WIP on `dev` not yet released
 ###### v3.0.0
 WIP unreleased on `dev`
 
-- [X] ADD: [Add code coverage output to `npm test`](https://github.com/pattern-lab/patternlab-node/pull/622) | @benhalverson @raphaelokon
-- [X] ADD: [Added coveralls support](https://coveralls.io/github/pattern-lab/patternlab-node) | @kingofzeal
-- [X] ADD: [Add coveralls badge to README)[https://github.com/pattern-lab/patternlab-node/pull/729] | @bmuenzenmeyer
+**BREAKING CHANGES**
+- [X] ADD: [Move watches and source to public asset copying into core](https://github.com/pattern-lab/patternlab-node/issues/706) | @bmuenzenmeyer
+- [X] CHG: [Specify template files via configuration](https://github.com/pattern-lab/patternlab-node/issues/683) | @bmuenzenmeyer
+- [X] DEL: [Remove patternengine-node-mustache as shipped with core](https://github.com/pattern-lab/patternlab-node/issues/617) | @bmuenzenmeyer
+
+**INTERNAL**
 - [X] ADD: [Config access for pattern engines](https://github.com/pattern-lab/patternlab-node/pull/646) | @geoffp
 - [X] ADD: [Alter each engine to spawn its meta patterns if not found](https://github.com/pattern-lab/patternlab-node/issues/611) | @bmuenzenmeyer
-- [X] ADD: [Add an `.nvmrc` file](https://github.com/pattern-lab/patternlab-node/issues/682) | @bmuenzenmeyer
-- [X] ADD: [Move watches and source to public asset copying into core](https://github.com/pattern-lab/patternlab-node/issues/706) | @bmuenzenmeyer
-- [X] ADD: [Add support for pattern parameter links](https://github.com/pattern-lab/patternlab-node/pull/708) | @dagjaneiro, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
+- [X] ADD: [Add support for pattern parameter links](https://github.com/pattern-lab/patternlab-node/pull/708) | @dagjaneiro, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)\
 - [X] ADD: [Document the public API](https://github.com/pattern-lab/patternlab-node/pull/723) | @bmuenzenmeyer
-- [X] ADD: [Add package-lock.json support](https://github.com/pattern-lab/patternlab-node/pull/710) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
-- [X] ADD: [Add branching scheme to contribution guidelines](https://github.com/pattern-lab/patternlab-node/pull/696) | @tburny
 - [X] ADD: [More helpful json/yaml error messages](https://github.com/pattern-lab/patternlab-node/pull/691) | @phawxby
 - [X] feat(package): Add default theme config to patternlab-config.json #731 | @bmuenzenmeyer
-- [X] CHG: [Pin all dependencies](https://github.com/pattern-lab/patternlab-node/pull/703) | @ms10398, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
-- [X] CHG: [Improved README](https://github.com/pattern-lab/patternlab-node/commit/6e10b68dcd8ce26f962d2ab7e13fea71834e0c6e) and [again](https://github.com/pattern-lab/patternlab-node/pull/725) | @bmuenzenmeyer
 - [X] CHG: [Change var to const or let](https://github.com/pattern-lab/patternlab-node/pull/608) | @benhalverson
 - [X] CHG: [Improvement to plugin installation, supporting options right on `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/8f92ec08b1b47dca32d7f4aca16024a1f732bd1f) | @bmuenzenmeyer
 - [X] CHG: [Defer pattern engine load to the caller](https://github.com/pattern-lab/patternlab-node/issues/610) | @bmuenzenmeyer
 - [X] CHG: [Replace common utils](https://github.com/pattern-lab/patternlab-node/pull/659) | @raphaelokon
 - [X] CHG: [Remove excessive logs when bootstrapping core](https://github.com/pattern-lab/patternlab-node/issues/636) | @bmuenzenmeyer
-- [X] CHG: [Specify template files via configuration](https://github.com/pattern-lab/patternlab-node/issues/683) | @bmuenzenmeyer
 - [X] CHG: [Allow engines to support multple extensions](https://github.com/pattern-lab/patternlab-node/pull/694) | @bmuenzenmeyer
 - [X] FIX: [Fix broken lineage unit test(s)](https://github.com/pattern-lab/patternlab-node/pull/640) | @kingofzeal
 - [X] DEL: [Finally remove deprecated pattern states logic from `patternlab-config.json` in favor of markdown](https://github.com/pattern-lab/patternlab-node/pull/620) | @benhalverson 
-- [X] DEL: [Remove patternengine-node-mustache as shipped with core](https://github.com/pattern-lab/patternlab-node/issues/617) | @bmuenzenmeyer
+
+**TOOLING / META**
+- [X] ADD: [Add code coverage output to `npm test`](https://github.com/pattern-lab/patternlab-node/pull/622) | @benhalverson @raphaelokon
+- [X] ADD: [Added coveralls support](https://coveralls.io/github/pattern-lab/patternlab-node) | @kingofzeal
+- [X] ADD: [Add coveralls badge to README)[https://github.com/pattern-lab/patternlab-node/pull/729] | @bmuenzenmeyer
+- [X] ADD: [Add an `.nvmrc` file](https://github.com/pattern-lab/patternlab-node/issues/682) | @bmuenzenmeyer
+- [X] ADD: [Add package-lock.json support](https://github.com/pattern-lab/patternlab-node/pull/710) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
+- [X] CHG: [Pin all dependencies](https://github.com/pattern-lab/patternlab-node/pull/703) | @ms10398, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
+- [X] ADD: [Add branching scheme to contribution guidelines](https://github.com/pattern-lab/patternlab-node/pull/696) | @tburny
+- [X] CHG: [Improved README](https://github.com/pattern-lab/patternlab-node/commit/6e10b68dcd8ce26f962d2ab7e13fea71834e0c6e) and [again](https://github.com/pattern-lab/patternlab-node/pull/725) | @bmuenzenmeyer
 
 <h2></h2>
 
