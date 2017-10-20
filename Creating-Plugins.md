@@ -117,11 +117,11 @@ Here is a list of all current events. Search the source code for `patternlab.eve
   * parameters: {file: 'path/to/file.css', dest: 'path/to/destination'}
   * invoked: When a watched asset changes. Assets include anything in `source/` that is not `['root', 'patterns', 'data', 'meta', 'annotations', 'patternlabFiles']` which are blacklisted for specific copying.
 
-* `patternlab-pattern-pattern-change`
+* `patternlab-pattern-change`
   * parameters: {file: 'path/to/file.ext'}
   * invoked: When a watched pattern changes. 
 
-* `patternlab-pattern-global-change`
+* `patternlab-global-change`
   * parameters: {file: 'path/to/file.ext'}
   * invoked: When a watched global file changes. These are files within the directories specified in `['data', 'meta']`paths.
 
