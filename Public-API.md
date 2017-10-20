@@ -1,5 +1,46 @@
 # Pattern Lab Node Public API
 
+## Pattern Lab Node 3.X API
+
+### Instance Methods
+
+> All 2.X methods, except where noted below.
+
+build (callback, options)
+
+patternsonly(callback, options)
+
+enablePlugin
+
+disablePlugin
+
+export
+
+getSupportedTemplateExtensions renamed to getsupportedtemplateextensions
+
+
+``` javascript
+// serve locally, after initial build
+// automatically sets watch = true
+patternlab.serve(callback, options);
+```
+
+### Properties
+
+events - exposed same way as [plugin usage](https://github.com/pattern-lab/patternlab-node/wiki/Creating-Plugins#events)
+
+``` javascript
+patternlab.serve(...);
+
+patternlab.events.on('patternlab-asset-change', (data) => {
+  console.log(data); // {file: 'path/to/file.css', dest: 'path/to/destination'}
+})
+
+patternlab.events.on('patternlab-pattern-change', (data) => {
+  console.log(data); // {file: 'path/to/file.ext'}
+})
+```
+
 ## Pattern Lab Node 2.X API
 
 ### Instance Methods
@@ -54,46 +95,4 @@ patternlab.installplugin(pluginname); // void
 ``` javascript
 // returns all file extensions supported by installed PatternEngines
 patternlab.getSupportedTemplateExtensions(); // ['.handlebars', '.hbs']
-```
-
-## Pattern Lab Node 3.X API
-
-### Instance Methods
-
-> All 2.X methods, except where noted below.
-
-build (callback, options)
-
-patternsonly(callback, options)
-
-enablePlugin
-
-disablePlugin
-
-export
-
-getSupportedTemplateExtensions renamed to getsupportedtemplateextensions
-
-
-``` javascript
-// serve locally, after initial build
-// automatically sets watch = true
-patternlab.serve(callback, options);
-```
-
-
-### Properties
-
-events
-
-``` javascript
-patternlab.serve(...);
-
-patternlab.events.on('patternlab-asset-change', (data) => {
-  console.log(data); // {file: 'path/to/file.css', dest: 'path/to/destination'}
-})
-
-patternlab.events.on('patternlab-pattern-change', (data) => {
-  console.log(data); // {file: 'path/to/file.ext'}
-})
 ```
