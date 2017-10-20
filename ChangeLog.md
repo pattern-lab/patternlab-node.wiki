@@ -5,7 +5,7 @@ WIP on `dev` not yet released
 --> 
 
 ###### v3.0.0
-WIP on `dev-3.0` not yet released
+WIP unreleased on `dev`
 
 - [X] ADD: [Add code coverage output to `npm test`](https://github.com/pattern-lab/patternlab-node/pull/622) | @benhalverson @raphaelokon
 - [X] ADD: [Added coveralls support](https://coveralls.io/github/pattern-lab/patternlab-node) | @kingofzeal
@@ -14,7 +14,10 @@ WIP on `dev-3.0` not yet released
 - [X] ADD: [Alter each engine to spawn its meta patterns if not found](https://github.com/pattern-lab/patternlab-node/issues/611) | @bmuenzenmeyer
 - [X] ADD: [Add an `.nvmrc` file](https://github.com/pattern-lab/patternlab-node/issues/682) | @bmuenzenmeyer
 - [X] ADD: [Move watches and source to public asset copying into core](https://github.com/pattern-lab/patternlab-node/issues/706) | @bmuenzenmeyer
+- [X] ADD: [Add support for pattern parameter links](https://github.com/pattern-lab/patternlab-node/pull/708) | @dagjaneiro, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 - [X] ADD: [Document the public API](https://github.com/pattern-lab/patternlab-node/pull/723) | @bmuenzenmeyer
+- [X] ADD: [Add package-lock.json support](https://github.com/pattern-lab/patternlab-node/pull/710) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
+- [X] CHG: [Pin all dependencies](https://github.com/pattern-lab/patternlab-node/pull/703) | @ms10398, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 - [X] CHG: [Improved README](https://github.com/pattern-lab/patternlab-node/commit/6e10b68dcd8ce26f962d2ab7e13fea71834e0c6e) and [again](https://github.com/pattern-lab/patternlab-node/pull/725) | @bmuenzenmeyer
 - [X] CHG: [Change var to const or let](https://github.com/pattern-lab/patternlab-node/pull/608) | @benhalverson
 - [X] CHG: [Improvement to plugin installation, supporting options right on `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/8f92ec08b1b47dca32d7f4aca16024a1f732bd1f) | @bmuenzenmeyer
@@ -26,17 +29,6 @@ WIP on `dev-3.0` not yet released
 - [X] FIX: [Fix broken lineage unit test(s)](https://github.com/pattern-lab/patternlab-node/pull/640) | @kingofzeal
 - [X] DEL: [Finally remove deprecated pattern states logic from `patternlab-config.json` in favor of markdown](https://github.com/pattern-lab/patternlab-node/pull/620) | @benhalverson 
 - [X] DEL: [Remove patternengine-node-mustache as shipped with core](https://github.com/pattern-lab/patternlab-node/issues/617) | @bmuenzenmeyer
-
-<h2></h2>
-
-###### [v2.13.0](https://github.com/pattern-lab/patternlab-node/releases/tag/v2.13.0)
-Unreleased on `dev`
-
-[Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
-
-- [X] ADD: [Add support for pattern parameter links](https://github.com/pattern-lab/patternlab-node/pull/708) | @dagjaneiro, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
-- [X] ADD: [Add package-lock.json support](https://github.com/pattern-lab/patternlab-node/pull/710) | @bmuenzenmeyer, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
-- [X] CHG: [Pin all dependencies](https://github.com/pattern-lab/patternlab-node/pull/703) | @ms10398, [Hacktoberfest!](https://hacktoberfest.digitalocean.com/)
 
 <h2></h2>
 
