@@ -1,11 +1,15 @@
 <!--
-###### vX.X.X
+###### v3.X.X
 WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v3.0.0
-WIP unreleased on `dev`
+###### v3.X.X
+WIP on `dev` not yet released
+<h2></h2>
+
+###### [v3.0.0-alpha.3](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.3)
+October 20th, 2017
 
 **BREAKING CHANGES**
 - [X] ADD: [Move watches and source to public asset copying into core](https://github.com/pattern-lab/patternlab-node/issues/706) | @bmuenzenmeyer
