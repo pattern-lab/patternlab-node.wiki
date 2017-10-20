@@ -2,6 +2,22 @@
 
 To upgrade the Node version of Pattern Lab do the following:
 
+## 3.X Instructions
+
+Whether or are directly consuming `patternlab-node` or using an [edition](https://github.com/pattern-lab/patternlab-node#editions), the upgrade steps are the same.
+
+To upgrade an edition, assuming no major changes have occurred, run:
+
+`npm update` or `npm update patternlab-node`
+
+### Upgrading from Pattern Lab 2.X to 3.X
+
+There is no automated upgrade path from Pattern Lab `2.X` to `3.X`.
+
+* `patternlab-config.json` is altered to [specify template files via configuration](https://github.com/pattern-lab/patternlab-node/issues/683)
+* You may now be missing `patternengine-node-mustache`, as this is not shipped with core any longer. Suggest installing [https://github.com/pattern-lab/patternengine-node-mustache/releases/tag/v2.0.0-alpha.1] or greater. `npm install @pattern-lab/patternengine-node-mustache#2.0.0-alpha.1` or whichever is most current.
+* Since core is now responsible for asset copying and watches, any Edition tasks you have can likely be gutted. Use the [API documentation](https://github.com/pattern-lab/patternlab-node/wiki/Public-API) as a guide. 
+
 ## 2.X Instructions
 
 It's highly recommended to use an [edition](https://github.com/pattern-lab?utf8=%E2%9C%93&query=edition-node) of Pattern Lab Node, which comes prepackaged with all dependencies, including this core library, and should enable simple core library upgrades.
