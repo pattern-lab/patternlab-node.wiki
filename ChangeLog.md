@@ -4,8 +4,12 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v3.X.X
+###### v3.0.0-alpha.4
 WIP on `dev` not yet released
+
+- ADD: [Adding better traverse for pattern engines](https://github.com/pattern-lab/patternlab-node/pull/736) | @raphaelokon
+
+
 <h2></h2>
 
 ###### [v3.0.0-alpha.3](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.3)
