@@ -4,8 +4,13 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v3.0.0-alpha.4
+###### v3.X.X-alpha.X 
 WIP on `dev` not yet released
+
+<h2></h2>
+
+###### [v3.0.0-alpha.4](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.4)
+October 24th, 2017
 
 - ADD: [Adding better traverse for pattern engines](https://github.com/pattern-lab/patternlab-node/pull/736) | @raphaelokon
 - CHG: [Change Travis CI to use scoped @pattern-lab PatternEngines](https://github.com/pattern-lab/patternlab-node/commit/c511e7d06e4303ebfb8d0ef844ad4e196a823720) | @bmuenzenmeyer
