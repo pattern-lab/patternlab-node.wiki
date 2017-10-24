@@ -7,6 +7,8 @@ WIP on `dev` not yet released
 ###### v3.X.X-alpha.X 
 WIP on `dev` not yet released
 
+CHG: [Refactor the root Pattern Lab build into a proper class](https://github.com/pattern-lab/patternlab-node/pull/742) | @geoffp
+
 <h2></h2>
 
 ###### [v3.0.0-alpha.4](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.4)
