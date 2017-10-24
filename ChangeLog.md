@@ -8,7 +8,7 @@ WIP on `dev` not yet released
 WIP on `dev` not yet released
 
 - ADD: [Adding better traverse for pattern engines](https://github.com/pattern-lab/patternlab-node/pull/736) | @raphaelokon
-
+- CHG: [Change Travis CI to use scoped @pattern-lab PatternEngines](https://github.com/pattern-lab/patternlab-node/commit/c511e7d06e4303ebfb8d0ef844ad4e196a823720) | @bmuenzenmeyer
 
 <h2></h2>
 
