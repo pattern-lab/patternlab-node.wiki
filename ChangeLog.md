@@ -7,8 +7,8 @@ WIP on `dev` not yet released
 ###### v3.X.X-alpha.X 
 WIP on `dev` not yet released
 
-CHG: [Refactor the root Pattern Lab build into a proper class](https://github.com/pattern-lab/patternlab-node/pull/742) | @geoffp
-CHG: [Improve Logging](https://github.com/pattern-lab/patternlab-node/pull/743) | @bmuenzenmeyer
+- CHG: [Refactor the root Pattern Lab build into a proper class](https://github.com/pattern-lab/patternlab-node/pull/742) | @geoffp
+- CHG: [Improve Logging](https://github.com/pattern-lab/patternlab-node/pull/743) | @bmuenzenmeyer
 
 <h2></h2>
 
