@@ -1,1 +1,1 @@
-goodbye
+Moved to http://patternlab.io/docs/advanced-config-options.html#node
