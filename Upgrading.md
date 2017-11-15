@@ -21,6 +21,7 @@ There is no automated upgrade path from Pattern Lab `2.X` to `3.X`.
 * `patternlab-config.json` is altered to [specify template files via configuration](https://github.com/pattern-lab/patternlab-node/issues/683)
 * You may now be missing `patternengine-node-mustache`, as this is not shipped with core any longer. Suggest installing [https://github.com/pattern-lab/patternengine-node-mustache/releases/tag/v2.0.0-alpha.1] or greater. `npm install @pattern-lab/patternengine-node-mustache` or whichever is most current.
 * Since core is now responsible for asset copying and watches, any Edition tasks you have can likely be gutted. Use the [API documentation](https://github.com/pattern-lab/patternlab-node/wiki/Public-API) as a guide. 
+* The first parameter for `build` and `patternsonly`, a callback function, is removed in favor of them both returning promises.
 
 ## 2.X Instructions
 
