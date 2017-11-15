@@ -7,6 +7,9 @@ WIP on `dev` not yet released
 ###### v3.X.X-alpha.X 
 WIP on `dev` not yet released
 
+###### [v3.0.0-alpha.5](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.5)
+November 15th, 2017
+
 - ADD: [Add getDefaultConfig function to core](https://github.com/pattern-lab/patternlab-node/pull/750) | @raphaelokon
 - CHG [Add jsdoc comments to annotation_exporter](https://github.com/pattern-lab/patternlab-node/pull/740) | @nielsonm
 - CHG [Add jsdoc comments to pattern_engines](https://github.com/pattern-lab/patternlab-node/pull/739) | @nielsonm
