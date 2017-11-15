@@ -15,6 +15,7 @@ WIP on `dev` not yet released
 - CHG: [Refactor the root Pattern Lab build into a proper class](https://github.com/pattern-lab/patternlab-node/pull/742) | @geoffp
 - CHG: [Improve Logging](https://github.com/pattern-lab/patternlab-node/pull/743) | @bmuenzenmeyer
 - FIX: [Prevent pseudopatterns polluting their base patterns](https://github.com/pattern-lab/patternlab-node/pull/744) | @bmuenzenmeyer
+- DEL: [Remove the callback from `build` and `patternsonly` in favor of the promise](https://github.com/pattern-lab/patternlab-node/pull/753) | @bmuenzenmeyer 
 
 <h2></h2>
 
