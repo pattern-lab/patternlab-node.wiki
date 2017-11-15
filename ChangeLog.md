@@ -8,6 +8,8 @@ WIP on `dev` not yet released
 WIP on `dev` not yet released
 
 - ADD: [Add getDefaultConfig function to core](https://github.com/pattern-lab/patternlab-node/pull/750) | @raphaelokon
+- CHG [Add jsdoc comments to annotation_exporter](https://github.com/pattern-lab/patternlab-node/pull/740) | @nielsonm
+- CHG [Add jsdoc comments to pattern_engines](https://github.com/pattern-lab/patternlab-node/pull/739) | @nielsonm
 - CHG: [Alphabetize and set defaults for `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/9b8bf2e5d02410f454acefc192fe5be9be6fdfc0) | @bmuenzenmeyer
 - CHG: [Update link to configuration documentation in README](https://github.com/pattern-lab/patternlab-node/pull/748) | @raphaelokon
 - CHG: [Refactor the root Pattern Lab build into a proper class](https://github.com/pattern-lab/patternlab-node/pull/742) | @geoffp
