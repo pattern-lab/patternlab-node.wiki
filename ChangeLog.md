@@ -7,6 +7,7 @@ WIP on `dev` not yet released
 ###### v3.X.X-alpha.X 
 WIP on `dev` not yet released
 
+- ADD: [Add getDefaultConfig function to core](https://github.com/pattern-lab/patternlab-node/pull/750) | @raphaelokon
 - CHG: [Update link to configuration documentation in README](Updating readme entry for config wiki) | @raphaelokon
 - CHG: [Refactor the root Pattern Lab build into a proper class](https://github.com/pattern-lab/patternlab-node/pull/742) | @geoffp
 - CHG: [Improve Logging](https://github.com/pattern-lab/patternlab-node/pull/743) | @bmuenzenmeyer
