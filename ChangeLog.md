@@ -4,13 +4,15 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v3.X.X-alpha.X 
+###### v3.0.0-alpha.6 
 WIP on `dev` not yet released
+
+- DEL: [Remove `postinstall.js`](https://github.com/pattern-lab/patternlab-node/pull/757) | @raphaelokon
 
 ###### [v3.0.0-alpha.5](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.5)
 November 15th, 2017
 
-- ADD: [Add getDefaultConfig function to core](https://github.com/pattern-lab/patternlab-node/pull/750) | @raphaelokon
+- ADD:[Add getDefaultConfig function to core](https://github.com/pattern-lab/patternlab-node/pull/750) | @raphaelokon
 - CHG [Add jsdoc comments to annotation_exporter](https://github.com/pattern-lab/patternlab-node/pull/740) | @nielsonm
 - CHG [Add jsdoc comments to pattern_engines](https://github.com/pattern-lab/patternlab-node/pull/739) | @nielsonm
 - CHG: [Alphabetize and set defaults for `patternlab-config.json`](https://github.com/pattern-lab/patternlab-node/commit/9b8bf2e5d02410f454acefc192fe5be9be6fdfc0) | @bmuenzenmeyer
