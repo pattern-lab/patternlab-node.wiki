@@ -13,6 +13,7 @@ If you find yourself here and balk and the idea of supporting open source softwa
 
 ### Project Backers
 * [Katie Fritz](https://twitter.com/KatieMaeFritz)
+* [Stefan Nitzsche](https://twitter.com/stn1978)
 
 ### Premium Backers
 * [Marcos Peebles](https://twitter.com/MarcosPeebles)
