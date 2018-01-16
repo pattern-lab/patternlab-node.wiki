@@ -14,6 +14,7 @@ WIP on `dev` not yet released
    - `patternlab.js` now only contains the class
    - `index.js` will contain a cleaner public entry point.
 - FIX: [Fix directory duplication when serving files](https://github.com/pattern-lab/patternlab-node/pull/768) | @raphaelokon, @danwhite85 for issue report
+- FIX: [Use patterns created by processMetaPattern for rendering](https://github.com/pattern-lab/patternlab-node/pull/770) | @danwhite85
 - DEL: [Remove `postinstall.js`](https://github.com/pattern-lab/patternlab-node/pull/757) | @raphaelokon
 
 ###### [v3.0.0-alpha.5](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.5)
