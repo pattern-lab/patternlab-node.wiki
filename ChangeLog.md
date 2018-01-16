@@ -12,6 +12,7 @@ WIP on `dev` not yet released
 - CHG: [Separate `patternlab.js` into two files](https://github.com/pattern-lab/patternlab-node/commit/86233ca5e3ba3c81e88f8d582fec2455d8403ec5) | @bmuenzenmeyer
    - `patternlab.js` now only contains the class
    - `index.js` will contain a cleaner public entry point.
+- FIX: [Fix directory duplication when serving files](https://github.com/pattern-lab/patternlab-node/pull/768) | @raphaelokon, @danwhite85 for issue report
 - DEL: [Remove `postinstall.js`](https://github.com/pattern-lab/patternlab-node/pull/757) | @raphaelokon
 
 ###### [v3.0.0-alpha.5](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.5)
