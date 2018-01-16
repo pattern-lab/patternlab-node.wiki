@@ -4,8 +4,8 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
-###### v3.0.0-alpha.6 
-WIP on `dev` not yet released
+###### [v3.0.0-alpha.6](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.6)
+January 16th, 2018
 
 - ADD: [First couple of unit tests for the React engine](https://github.com/pattern-lab/patternlab-node/pull/774) | @geoffp
 - CHG: **[Support Async Rendering](https://github.com/pattern-lab/patternlab-node/pull/764)** | @bmuenzenmeyer
