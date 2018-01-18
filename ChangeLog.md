@@ -8,6 +8,7 @@ WIP on `dev` not yet released
 WIP on `dev` not yet released
 
 - ADD: [Add Prettier](https://github.com/pattern-lab/patternlab-node/pull/777) | @bmuenzenmeyer
+- ADD: [Add standard-version](https://github.com/pattern-lab/patternlab-node/pull/778) | @bmuenzenmeyer
 
 <h2></h2>
 
