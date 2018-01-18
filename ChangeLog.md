@@ -4,6 +4,13 @@ WIP on `dev` not yet released
 <h2></h2>
 --> 
 
+###### v3.X.X
+WIP on `dev` not yet released
+
+- ADD: [Add Prettier](https://github.com/pattern-lab/patternlab-node/pull/777) | @bmuenzenmeyer
+
+<h2></h2>
+
 ###### [v3.0.0-alpha.6](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.6)
 January 16th, 2018
 
@@ -16,6 +23,8 @@ January 16th, 2018
 - FIX: [Fix directory duplication when serving files](https://github.com/pattern-lab/patternlab-node/pull/768) | @raphaelokon, @danwhite85 for issue report
 - FIX: [Use patterns created by processMetaPattern for rendering](https://github.com/pattern-lab/patternlab-node/pull/770) | @danwhite85
 - DEL: [Remove `postinstall.js`](https://github.com/pattern-lab/patternlab-node/pull/757) | @raphaelokon
+
+<h2></h2>
 
 ###### [v3.0.0-alpha.5](https://github.com/pattern-lab/patternlab-node/releases/tag/v3.0.0-alpha.5)
 November 15th, 2017
