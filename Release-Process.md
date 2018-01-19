@@ -14,7 +14,7 @@
    * If changes need be made, delete and re-tag.
 
 5. Push to `master`
-6. `npm publish --access public
+6. `npm publish --access public`
 7. Create new Github Release Notes. Tag should already exist now
 8. Copy previous release's release notes into the draft.
 9. Update summary, Changelog, Travis and Coveralls stats 
