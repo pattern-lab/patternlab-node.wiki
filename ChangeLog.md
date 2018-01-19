@@ -1,14 +1,6 @@
-<!--
-###### v3.X.X
-WIP on `dev` not yet released
-<h2></h2>
---> 
+The changelog has moved to https://github.com/pattern-lab/patternlab-node/blob/master/CHANGELOG.md
 
-###### v3.X.X
-WIP on `dev` not yet released
-
-- ADD: [Add Prettier](https://github.com/pattern-lab/patternlab-node/pull/777) | @bmuenzenmeyer
-- ADD: [Add standard-version](https://github.com/pattern-lab/patternlab-node/pull/778) | @bmuenzenmeyer
+Released prior to those covered in the above file are included below.
 
 <h2></h2>
 
