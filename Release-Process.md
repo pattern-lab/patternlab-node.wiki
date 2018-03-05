@@ -8,16 +8,21 @@
 3. `git fetch`
 4. `git pull`
 
+
+# BE CERTAIN WE SHOULD RELEASE!
+
+
+
 **WHILE IN PRE-RELEASE MODE ONLY**
 
 ```
-lerna publish --allow-branch dev --skip-npm --conventional-commits --preid=alpha --independent --cd-version prerelease
+lerna publish --conventional-commits --preid=alpha --independent --cd-version prerelease
 ```
 
 **AFTER STABLE**
 
 ```
-lerna publish --skip-npm --conventional-commits --independent
+lerna publish --conventional-commits --independent
 ```
 5. push tags to origin if they and the CHANGELOGs look right
 6. `npm publish` each package
