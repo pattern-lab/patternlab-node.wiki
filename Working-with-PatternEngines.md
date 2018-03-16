@@ -9,7 +9,7 @@ The mustache engine has its limits however, and users can reach that limit natur
 First, we install the new engine. You can add it directly into your `package.json` file and run `npm install` or, run
 
 ```
-npm install --save patternengine-node-handlebars
+npm install @pattern-lab/engine-handlebars
 ``` 
 
 PatternEngines can technically coexist, along with patterns of different languages, but it's important to note that these are parallel streams on the big river of life - they never cross. So yes, you could have a mixed pattern tree, but you cannot include a mustache pattern inside a handlebars pattern. It's best not to even attempt this, and I mention it only out of a sense of completeness.
@@ -18,11 +18,11 @@ PatternEngines can technically coexist, along with patterns of different languag
 
 Familiar users will remember that the Pattern Lab filesystem supports a [global head and foot pattern](http://patternlab.io/docs/pattern-header-footer.html), which, in our scenario is still likely mustache. We are working on allowing engines to [spawn these files themselves](https://github.com/pattern-lab/patternlab-node/issues/611) for each engine, but until that ships, be mindful that this is a place you will likely need to alter or add. 
 
-> For Handlebars, you can see the meta files here: https://github.com/pattern-lab/patternengine-node-handlebars/tree/dev/_meta
+> For Handlebars, you can see the meta files here: https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-handlebars/_meta
 
 #### PatternEngine Features
 
-It's important to note too that PatternEngines are not all created equal. Some enjoy more language features than others, and therefore may deviate from the default Mustache-based featureset. We attempt to report this feature comparison upfront on the README of each engine. Take a gander at the [Handlebars Engine featureset](https://github.com/pattern-lab/patternengine-node-handlebars), you can see that it wholly obsoletes some of the Pattern Lab conventions created to support the Mustache language, like [pattern parameters](http://patternlab.io/docs/pattern-parameters.html).
+It's important to note too that PatternEngines are not all created equal. Some enjoy more language features than others, and therefore may deviate from the default Mustache-based featureset. We attempt to report this feature comparison upfront on the README of each engine. Take a gander at the [Handlebars Engine featureset](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-handlebars#supported-features), you can see that it wholly obsoletes some of the Pattern Lab conventions created to support the Mustache language, like [pattern parameters](http://patternlab.io/docs/pattern-parameters.html).
 
 #### Help!
 
