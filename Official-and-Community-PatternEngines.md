@@ -2,11 +2,14 @@ Listed below are all the PatternEngines that Pattern Lab Node maintainers host a
 
 ###### Official Node PatternEngines
 
-* [Musatche PatternEngine](https://github.com/pattern-lab/patternengine-node-mustache) - _default_ PatternEngine
-* [Underscore PatternEngine](https://github.com/pattern-lab/patternengine-node-underscore)
-* [Handlebars PatternEngine](https://github.com/pattern-lab/patternengine-node-handlebars)
-* [Twig PatternEngine](https://github.com/pattern-lab/patternengine-node-twig) - _alpha_
-* [React PatternEngine](https://github.com/pattern-lab/patternengine-node-mustache) - _alpha_ / _help wanted_
+* [Mustache PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-mustache) - _default_ PatternEngine
+* [Handlebars PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-handlebars)
+* [Underscore PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-underscore)
+* [Liquid PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-liquid) - _alpha_
+* [Nunjucks PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-nunjucks)
+* [React PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-react) - _alpha_ / _help wanted_
+* [Twig PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-twig) - _alpha_ / _help wanted_
+
 
 ###### Community PatternEngines
 
