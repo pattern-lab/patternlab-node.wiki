@@ -12,11 +12,11 @@ Conscious decisions that are different. Because it's okay to be different. Patte
 * Pattern States are applied through `config.json` and not specified by changing file names.
 * Pattern Parameter values that are a string are expected to be wrapped in quotes under most circumstances.
 * Pattern Lab Node allows for verbose partials. To be documented better...
-* Pattern Lab Node supports a [baseurl](https://github.com/pattern-lab/patternlab-node#baseurl)
+* ~~Pattern Lab Node supports a [baseurl](https://github.com/pattern-lab/patternlab-node#baseurl)~~
 
 
 # Deviations from Style Guide Assets Default
 A place to document things to reconcile with [the target repository](https://github.com/pattern-lab/styleguidekit-assets-default)
 
-* baseurl
+* ~~baseurl~~
 * [defaultPattern](https://github.com/pattern-lab/patternlab-node/pull/270)
