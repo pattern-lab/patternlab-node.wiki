@@ -6,7 +6,7 @@ Listed below are all the PatternEngines that Pattern Lab Node maintainers host a
 * [Handlebars PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-handlebars)
 * [Underscore PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-underscore)
 * [Liquid PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-liquid) - _alpha_
-* [Nunjucks PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-nunjucks)
+* [Nunjucks PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-nunjucks) - _alpha_
 * [React PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-react) - _alpha_ / _help wanted_
 * [Twig PatternEngine](https://github.com/pattern-lab/patternlab-node/tree/master/packages/engine-twig) - _alpha_ / _help wanted_
 
