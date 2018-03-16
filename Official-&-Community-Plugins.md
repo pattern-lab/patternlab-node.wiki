@@ -4,7 +4,7 @@ Listed below are all the plugins that Pattern Lab maintainers host as part of th
 
 ###### Official Plugins
 
-* [Tab Plugin](https://github.com/pattern-lab/plugin-node-tab)
+* [Tab Plugin](https://github.com/pattern-lab/patternlab-node/tree/master/packages/plugin-tab)
 * [UI Extension Plugin](https://github.com/bmuenzenmeyer/plugin-node-uiextension) | [@bmuenzenmeyer](https://github.com/bmuenzenmeyer)
 
 ###### Community Plugins
