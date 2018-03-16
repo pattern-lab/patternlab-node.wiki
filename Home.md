@@ -7,7 +7,6 @@
 ## Advanced
 
 * [Incremental Builds](https://github.com/pattern-lab/patternlab-node/wiki/Incremental-Builds)
-* [Running Against Local Core](https://github.com/pattern-lab/patternlab-node/wiki/Running-an-Edition-Against-Local-Core)
 * [Working with StarterKits](https://github.com/pattern-lab/patternlab-node/wiki/Importing-Starterkits)
 * [Working with PatternEngines](https://github.com/pattern-lab/patternlab-node/wiki/Working-with-PatternEngines)
 * [Installing Plugins](https://github.com/pattern-lab/patternlab-node/wiki/Installing-Plugins)
