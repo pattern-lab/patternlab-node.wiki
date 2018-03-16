@@ -1,6 +1,6 @@
 ##### Reference Implementation
 
-You can find the first Node plugin at https://github.com/pattern-lab/plugin-node-tab which is well-commented and covers both frontend and backend needs. It will be used as an example throughout the rest of this page.
+You can find the first Node plugin at https://github.com/pattern-lab/patternlab-node/tree/master/packages/plugin-tab which is well-commented and covers both frontend and backend needs. It will be used as an example throughout the rest of this page.
 
 ### Backend Plugin Anatomy
 
@@ -91,39 +91,7 @@ function registerEvents(patternlab) {
 
 `tab_loader()` does all our heavy lifting after this point.
 
-Here is a list of all current events. Search the source code for `patternlab.events.emit` is also a good bet.
-
-* `patternlab-build-pattern-start`
-  * parameters: patternlab [object]
-  * invoked: First thing inside `buildPatterns()`, which is the entry point for single builds, pattern-only builds, run singly or when watched.
-
-* `patternlab-build-global-data-end`
-  * parameters: patternlab [object]
-  * invoked: After global `data.json` and `listitems.json` are read, and the supporting patternlab templates are loaded into memory (header, footer, patternSection, patternSectionSubType, viewall). Right before patterns are iterated over to gather data about them.
-
-* `patternlab-pattern-iteration-end`
-  * parameters: patternlab [object]
-  * invoked: After patterns are iterated over to gather data about them. Right before Pattern Lab recursively builds the patterns into markup.
-
-* `patternlab-pattern-write-begin`
-  * parameters: patternlab [object], pattern [object]
-  * invoked: Right before a pattern's template, HTML, and encoded HTML files are written to their output location.
-  
-* `patternlab-pattern-write-end`
-  * parameters: patternlab [object], pattern [object]
-  * invoked: Right after a pattern's template, HTML, and encoded HTML files are written to their output location.
-
-* `patternlab-pattern-asset-change`
-  * parameters: {file: 'path/to/file.css', dest: 'path/to/destination'}
-  * invoked: When a watched asset changes. Assets include anything in `source/` that is not `['root', 'patterns', 'data', 'meta', 'annotations', 'patternlabFiles']` which are blacklisted for specific copying.
-
-* `patternlab-pattern-change`
-  * parameters: {file: 'path/to/file.ext'}
-  * invoked: When a watched pattern changes. 
-
-* `patternlab-global-change`
-  * parameters: {file: 'path/to/file.ext'}
-  * invoked: When a watched global file changes. These are files within the directories specified in `['data', 'meta']`paths.
+The list of events emitted can be found [here](https://github.com/pattern-lab/patternlab-node/blob/master/packages/core/docs/events.md).
 
 Any more events may be considered and assessed via pull request
 
@@ -133,7 +101,7 @@ This plugin has a postinstall script defined in its `package.json` file because 
 
 ### Frontend Plugin Anatomy
 
-Plugins need to output their configuration and files to the Pattern Lab frontend in order to be found and initialized. Study  [plugin-loader.js](https://github.com/pattern-lab/styleguidekit-assets-default/blob/master/src/js/plugin-loader.js) to better understand how to load templates, stylesheets, and javascript from your plugin.
+Plugins need to output their configuration and files to the Pattern Lab frontend in order to be found and initialized. Study  [plugin-loader.js](https://github.com/pattern-lab/patternlab-node/blob/master/packages/uikit-workshop/src/js/plugin-loader.js) to better understand how to load templates, stylesheets, and javascript from your plugin.
 
 Plugins will be installed into the `public/patternlab-components/pattern-lab/` directory.
 
