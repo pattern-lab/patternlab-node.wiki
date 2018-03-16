@@ -4,7 +4,7 @@ To upgrade the Node version of Pattern Lab do the following:
 
 ## 3.X Instructions
 
-Whether or are directly consuming `@pattern-lab/patternlab-node` or using an [edition](https://github.com/pattern-lab/patternlab-node#editions), the upgrade steps are the same.
+Whether or are directly consuming `@pattern-lab/patternlab-node` or using an [edition](https://github.com/pattern-lab/patternlab-node/blob/master/packages/core/README.md#editions), the upgrade steps are the same.
 
 To upgrade an edition, assuming no major changes have occurred, run:
 
