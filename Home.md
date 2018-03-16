@@ -1,7 +1,6 @@
 # Pattern Lab Node
 
 * [Configuration](https://github.com/pattern-lab/patternlab-node/wiki/Configuration)
-* [Command Line Interface](https://github.com/pattern-lab/patternlab-node/wiki/Command-Line-Interface)
 * [ChangeLog](https://github.com/pattern-lab/patternlab-node/wiki/ChangeLog) 
 * [Upgrade Instructions](https://github.com/pattern-lab/patternlab-node/wiki/Upgrading)
 
