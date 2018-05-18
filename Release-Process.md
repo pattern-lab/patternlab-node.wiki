@@ -9,9 +9,13 @@
 4. `git pull`
 
 
-# BE CERTAIN WE SHOULD RELEASE!
+# BE CERTAIN WE SHOULD RELEASE! EXPERIMENT WITH BELOW
 
-
+5. `git branch release-next`
+5. `lerna-changelog`
+6. Update `CHANGELOG.md`
+7. PR that final changeset
+8. 2,3,4 again
 
 **WHILE IN PRE-RELEASE MODE ONLY**
 
@@ -24,11 +28,7 @@ lerna publish --conventional-commits --preid=alpha --independent --cd-version pr
 ```
 lerna publish --conventional-commits --independent
 ```
-5. push tags to origin if they and the CHANGELOGs look right
-6. `npm publish` each package
-
-Evaluate if we can remove `--skip-npm`
-
+9. push tags to origin if they and the CHANGELOGs look right
 
 
 
