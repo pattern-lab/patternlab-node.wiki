@@ -11,7 +11,7 @@
 
 # BE CERTAIN WE SHOULD RELEASE! EXPERIMENT WITH BELOW
 
-5. `git branch release-next`
+5. `git checkout -b release-next`
 5. `lerna-changelog`
 6. Update `CHANGELOG.md`
 7. PR that final changeset
