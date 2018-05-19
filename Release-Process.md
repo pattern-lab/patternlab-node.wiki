@@ -12,7 +12,7 @@
 # BE CERTAIN WE SHOULD RELEASE! EXPERIMENT WITH BELOW
 
 5. `git checkout -b release-next`
-5. `lerna-changelog`
+5. `npm run changelog`
 6. Update `CHANGELOG.md`
 7. PR that final changeset
 8. 2,3,4 again
