@@ -9,13 +9,9 @@
 4. `git pull`
 
 
-# BE CERTAIN WE SHOULD RELEASE! EXPERIMENT WITH BELOW
+# BE CERTAIN WE SHOULD RELEASE!
 
-5. `git checkout -b release-next`
-5. `npm run changelog`
-6. Update `CHANGELOG.md`
-7. PR that final changeset
-8. 2,3,4 again
+
 
 **WHILE IN PRE-RELEASE MODE ONLY**
 
