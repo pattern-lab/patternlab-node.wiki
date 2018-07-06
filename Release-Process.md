@@ -16,7 +16,7 @@
 **WHILE IN PRE-RELEASE MODE ONLY**
 
 ```
-lerna publish --conventional-commits --preid=alpha --independent --cd-version prerelease
+lerna publish --conventional-commits --preid=alpha --cd-version prerelease
 ```
 
 **AFTER STABLE**
