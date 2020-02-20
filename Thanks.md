@@ -15,6 +15,7 @@ If you find yourself here and balk and the idea of supporting open source softwa
 * [Stefan Nitzsche](https://twitter.com/stn1978)
 
 ### Premium Backers
+* Jan Ditze
 * [Marcos Peebles](https://twitter.com/MarcosPeebles)
 * [Maximilian Franzke](https://twitter.com/maedmaex)
 * [Susan Simkins](https://twitter.com/SusanMSimkins)
