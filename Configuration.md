@@ -1,1 +1,1 @@
-Moved to http://patternlab.io/docs/advanced-config-options.html#node
+Moved to https://patternlab.io/docs/editing-the-configuration-options/
