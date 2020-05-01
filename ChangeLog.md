@@ -1,4 +1,4 @@
-The changelog has moved to https://github.com/pattern-lab/patternlab-node/blob/master/CHANGELOG.md
+The changelog has been moved to [the repository](https://github.com/pattern-lab/patternlab-node/blob/dev/CHANGELOG.md)
 
 Releases prior to those covered in the above file are included below.
 
