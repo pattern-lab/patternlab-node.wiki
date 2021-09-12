@@ -1,1 +1,1 @@
-Documentation has moved to http://patternlab.io/docs/advanced-starterkits.html
+Documentation has moved to https://patternlab.io/docs/starterkits/
