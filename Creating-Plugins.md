@@ -132,21 +132,21 @@ This file is heart of the configuration. It is output here and inside the plugin
 
   * > Because of the way stylesheets are programmatically loaded via plugin, you must the path carefully. Try the following (for a fictional css file included in the plugin. You won't find one in the reference implementation):
 
-    ```
-"stylesheets": [
+  ```
+  "stylesheets": [
     "/../../../pattern-lab/plugin-node-tab/css/plugin-node-tab.css"
   ],
-    ```
+  ```
 
-* javacripts: An array of javascript files to load. Any `callback` or `onready` functions you reference need to be defined within a file here.
+* javascripts: An array of javascript files to load. Any `callback` or `onready` functions you reference need to be defined within a file here.
 
   * > Because of the way javascripts are programmaticaly loaded via plugin, you must specify the path carefully. Try the following:
 
-    ```
+  ```
   "javascripts": [
     "patternlab-components/pattern-lab/plugin-node-tab/js/plugin-node-tab.js"
   ],
-    ```
+  ```
 
 * onready: The function to be called when the plugin is finished loading all of its assets.
 * callback: The function to be called when the plugin is finished executing. _testing needed_
